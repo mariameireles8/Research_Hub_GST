@@ -11,7 +11,7 @@ Definitions the Hub may use. `definition_status` says how far to trust each one:
 | Stake factor | A multiplier applied to default betting limits (1.0 is default, 50.0 for VIPs, 0.01 for limited customers) | from_source | Risk tasks walkthrough notes, 2026-10-16 (AI meeting notes) |
 | Delay betting (also written "delay beating") | Betting ahead of a feed, taking advantage of a delay (the risk interviewee describes it as "getting ahead of a feed"). The auto-generated transcript and the old synthesis write "delay beating". The research owner reads it as "delay betting". Spelling to confirm | from_source | Price History Interview: Risk Team, 2026-05-27 (transcript) |
 | BIR delay | The delay applied to bets placed while an event is in play before they are accepted ("BIR" is in-running betting) | general_unvalidated | General industry meaning |
-| Liability | The amount the sportsbook stands to pay out (its exposure) on an outcome if it wins | general_unvalidated | General industry meaning |
+| Liability | The amount the sportsbook stands to pay out (its exposure) on an outcome if it wins. In Portuguese, keep "liability" or say "exposição". It is not "liquidez" (liquidity) | general_unvalidated | General industry meaning |
 | SGP | Same game parlay: a multi-leg bet where all legs are from one game | general_unvalidated | General industry meaning |
 | SGx | Not defined in the Hub sources. Appears as "SGx (60%+ of bet mix)" in the 2026 report | needed | |
 | OBP | Not defined in the Hub sources. Appears as "linked outcomes (OBP)" in the 2026 report | needed | |

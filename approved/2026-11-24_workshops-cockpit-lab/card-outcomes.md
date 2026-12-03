@@ -1,12 +1,13 @@
 # Task card outcomes (workshop sheets, 24 and 25 Nov 2026)
 
-> Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml). How each task card was sorted on the keep, fix and kill sheets, next to the friction rating that the **task analysis** gave the same card (researcher judgement, not measured). The sheets were read by AI from photographed handwriting: counts can have errors. One placement is one card on one sheet. 'Sheets' is how many sheets placed the card. The task analysis friction label was printed on the cards the pairs worked with, so agreement is **not** independent. Column meanings (research owner, 2026-12-03): keep means keep it manual, fix means a task they want to correct, kill means automate. This was the framing in all three sessions. FanDuel risk and trading sheet 3, the football sheet and some added items were free text and are not in this table.
+> Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml). How each task card was sorted on the keep, fix and kill sheets, next to the friction rating that the **task analysis** gave the same card (researcher judgement, not measured). The sheets were read by AI from photographed handwriting: counts can have errors. One placement is one card on one sheet. 'Sheets' is how many sheets placed the card. The task analysis friction label was printed on the cards the pairs worked with, so agreement is **not** independent. Column meanings (research owner, 2026-12-03): keep means keep it manual, fix means a task they want to correct, kill means automate. This was the framing in all three sessions. FanDuel risk and trading sheet 3, the football sheet and some added items were free text. They are not in the card-by-card list but are listed in the section "Items written freehand, not on a card" at the end.
 
 ## Quick answers
 
 - **Cards that went to fix on every sheet that placed them (placed by 2 or more sheets):** R1, R3, T13. Of these, R3 (verify an account's location and devices) is rated smooth in the task analysis.
 - **Cards that went to keep on every sheet that placed them (placed by 2 or more sheets):** O8, T1, T7, T8, T9.
 - **Cards that went to kill on every sheet that placed them (placed by 2 or more sheets):** none.
+- **Kill items that were not on a card (9):** football 4 (price boosts for lower-tier games, daily settlement plan, corners loading, player stat accumulators), FanDuel risk and trading sheet 1 had 4 (bulk tagging of bets and customers, flows on common customers, price management customer information, a note that the pricing UI is not easy to use), and FanDuel operations sheet 2 had 1 (the weekend soccer check, which no longer applies). Together with the 16 card placements in kill, that makes 25 items in kill across the 13 sheets, so a list of kill that uses cards only leaves out more than a third of what was put there.
 - **Cards sorted differently by different pairs:** O2, O4, O5, R2, R4, R5, R6, R7, T2, T3, T4, T5, T6, T10, T11, T12, T14, T15.
 - **Card R3** is the task "Verify an account's location and devices" (FanDuel risk). All three sheets that placed it put it in fix. Only one of the three has a note asking for an alert when the location changes or a new device is added. Another asks for a link to the customer risk UI, and the third has no note. "Fix" means a task they want to correct (research owner). The notes do not say more about what is wrong with R3 than one alert request and one link request.
 
@@ -113,3 +114,30 @@
 
 
 Football used free text, not cards (no football cards in the deck). Cards with no desk in the room: all 19 UKI racing cards (U1 to U19). Card deck: 81 cards (R 7, O 8, T 15, G 14, U 19, K 14, C 3, A 1).
+
+## Items written freehand, not on a card
+
+These were written by the pairs in their own words, so they have no card number and no friction rating. Reading of handwriting by AI, approximate. Column is as written on the sheet.
+
+### Football (all items were freehand; the desk had no cards)
+- **Keep:** narrative markets creation; retail and SSBTs; outright management.
+- **Fix:** site checks; trading matches live and offering stat specials; manually pricing, re-pricing and tracking affiliate request-a-bets (noted as being worked on within football); cross-match boost (the current tool is not fit for purpose).
+- **Kill (automate):** manually creating price boosts for lower-tier games (marked automate); daily settlement plan; corners loading; player stat accumulators.
+
+### FanDuel risk and trading, sheet 1 (partly illegible)
+- **Fix:** retrospective customer reporting; GAM and GRAC integration with "double alerting"; an extra card R8, moving prices on sharp bets.
+- **Kill:** bulk tagging of bets and customers; flows on common customers; price management customer information; a note that PCUI is not an easy UI to use.
+
+### FanDuel risk and trading, sheet 2 (added tasks, column not stated)
+- Feed-provider event timestamps; golf accumulator limits (a weekly task in DA); a GRAC check for missed events; manual limit changes plus suspending or undisplaying targeted events.
+
+### FanDuel risk and trading, sheet 3 (all items were freehand)
+- **Keep:** NBA pricing prop app; rota opportunity.
+- **Fix:** Global Fieldbook, more visibility on top liabilities and more levers to highlight sharp-customer bets; GAM and GRAC, being able to dismiss alerts as part of a more consistent flow; Global Fieldbook, more of a flow to see the price journey of a price, maybe a graph; site-sweeper tools for futures.
+
+### FanDuel operations, sheet 2
+- **Kill:** the weekend soccer check no longer applies (this is a step of card O8, so card O8 stays in keep).
+
+### UKI Central risk
+- **Keep:** SNL and biggest-payout checks (not one of the cards).
+
