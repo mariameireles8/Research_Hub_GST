@@ -1,6 +1,6 @@
 # Task card outcomes (workshop sheets, 24 and 25 Nov 2026)
 
-> Status: pending_review. How each task card was sorted on the keep, fix and kill sheets, next to the friction rating that the **task analysis** gave the same card (researcher judgement, not measured). The sheets were read by AI from photographed handwriting: counts can have errors. One placement is one card on one sheet. 'Sheets' is how many sheets placed the card. The task analysis friction label was printed on the cards the pairs worked with, so agreement is **not** independent. Kill meant automate in every session (research owner). FanDuel risk and trading sheet 3, the football sheet and some added items were free text and are not in this table.
+> Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml). How each task card was sorted on the keep, fix and kill sheets, next to the friction rating that the **task analysis** gave the same card (researcher judgement, not measured). The sheets were read by AI from photographed handwriting: counts can have errors. One placement is one card on one sheet. 'Sheets' is how many sheets placed the card. The task analysis friction label was printed on the cards the pairs worked with, so agreement is **not** independent. Kill meant automate in every session (research owner). FanDuel risk and trading sheet 3, the football sheet and some added items were free text and are not in this table.
 
 ## Quick answers
 

@@ -1,6 +1,6 @@
 # Cockpit Lab and Flow Day: plan deck (full text)
 
-> Text extracted from the planning deck made before the workshops, content not rewritten. It states the plan and the commitments made to traders, not what happened. Status: pending_review.
+> Text extracted from the planning deck made before the workshops, content not rewritten. It states the plan and the commitments made to traders, not what happened. Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml).
 
 FLUTTER
 

@@ -3,10 +3,11 @@ date: 2026-07-14
 method: slack-feedback
 evidence_type: reported            # one person, direct messages
 collected_by: "designer (received as direct message)"
-status: pending_review
-reviewed_by: ""
-review_basis: ""
-reviewed_on: ""
+status: approved
+reviewed_by: "research owner"
+review_basis: "Original message (messages.md) read and compared with the synthesis. The quotes match. Names replaced by roles."
+reviewed_on: 2026-12-03
+second_reviewer: "none (only designer with access yet)"
 sample:
   n: 1
   brands: []                       # to confirm

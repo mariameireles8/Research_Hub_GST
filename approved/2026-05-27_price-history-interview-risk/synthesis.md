@@ -1,7 +1,7 @@
 # Interview Synthesis: Price History (PCUI), Risk Team
 
-> Status: pending_review | Evidence: reported | n = 2 | Date of study: 2026-05-27
-> Converted from the AI-generated synthesis in the old Hub (generated from the transcript). Names replaced by participant ids and roles. Strength ratings and "must-have / should-have" labels are judgement of the AI synthesis, not validated by a reviewer. Quotes were lightly cleaned (filler removed, nearby lines joined, ellipses used). A spot check of four of them against `transcript.vtt` found them consistent, but the rest are not checked. Check before treating any of them as verbatim.
+> Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml) | Evidence: reported | n = 2 | Date of study: 2026-05-27
+> Converted from the AI-generated synthesis in the old Hub (generated from the transcript). Names replaced by participant ids and roles. Strength ratings and "must-have / should-have" labels are judgement of the AI synthesis, not checked one by one by the reviewer. Quotes were lightly cleaned (filler removed, nearby lines joined, ellipses used). A spot check of four of them against `transcript.vtt` found them consistent, but the rest are not checked. Check before treating any of them as verbatim.
 
 ## Business context summary
 

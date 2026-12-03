@@ -1,6 +1,6 @@
 # Slack Feedback Log: Price History (EVO), CXO Perspective
 
-> Status: pending_review | Evidence: reported | n = 1 (S01, CXO staff) | Date: 2026-07-14
+> Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml) | Evidence: reported | n = 1 (S01, CXO staff) | Date: 2026-07-14
 > Converted from the AI-generated log in the old Hub. Names replaced by roles. "Signal strength" is the AI log's judgement: "Confirmed" means the item agrees with earlier studies, it does not mean validated by a reviewer. The quotes below match the original message in `messages.md`.
 
 ## Business context summary

@@ -1,6 +1,6 @@
 # 2026 Research Report: change log v1 to v2 (full text)
 
-> Machine conversion of the original HTML, content not rewritten. Status: pending_review.
+> Machine conversion of the original HTML, content not rewritten. Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml).
 
 # Change log: 2026 research report, v2
 

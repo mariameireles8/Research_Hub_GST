@@ -3,10 +3,11 @@ date: 2026-05-27
 method: semi-structured interview + design feedback
 evidence_type: reported            # researcher to confirm
 collected_by: "research owner (moderator)"
-status: pending_review
-reviewed_by: ""
-review_basis: ""
-reviewed_on: ""
+status: approved
+reviewed_by: "research owner"
+review_basis: "Attended the session as moderator. 4 of 25 quotes checked against the transcript, the other 21 not checked. Quotes were lightly cleaned by the AI synthesis."
+reviewed_on: 2026-12-03
+second_reviewer: "none (only designer with access yet)"
 duration: ~20 min
 recruitment: "recruited via Slack by the research owner"
 interview_guide: "used (location to confirm)"

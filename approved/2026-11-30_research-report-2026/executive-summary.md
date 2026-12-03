@@ -1,6 +1,6 @@
 # 2026 Research Report: executive summary (full text)
 
-> Machine conversion of the original HTML, content not rewritten. Status: pending_review.
+> Machine conversion of the original HTML, content not rewritten. Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml).
 
 FLUTTER
 

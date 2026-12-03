@@ -1,7 +1,7 @@
 # Workshop Synthesis: Cockpit Lab (24 and 25 November 2026)
 
-> Status: pending_review | Evidence: workshop (co-design output: drawn, not tested, not observed work, not usage data) | 3 sessions, six desks
-> Written from: the research owner's deck, her workbook notes, the planning deck, the deck of all 81 task cards, and a reading of 32 of the 44 workshop images (13 keep, fix and kill sheets, 12 silent sketches, 7 paper cockpits). Card by card results are in `card-outcomes.md`. The images are NOT in the Hub. **The reading of the photographed handwriting is an AI reading and can contain errors**, especially on the rotated sheets of the risk and trading desk. Nobody has checked it yet.
+> Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml) | Evidence: workshop (co-design output: drawn, not tested, not observed work, not usage data) | 3 sessions, six desks
+> Written from: the research owner's deck, her workbook notes, the planning deck, the deck of all 81 task cards, and a reading of 32 of the 44 workshop images (13 keep, fix and kill sheets, 12 silent sketches, 7 paper cockpits). Card by card results are in `card-outcomes.md`. The images are NOT in the Hub. **The reading of the photographed handwriting is an AI reading and can contain errors**, especially on the rotated sheets of the risk and trading desk. The research owner approved the item on 2026-12-03 without checking the reading card by card.
 > **No quotes, on purpose.** The plan told traders: "Desk groups only, never names. Traders see any quote first and can remove it." Handwriting was paraphrased. No quote belongs in the Hub until traders have seen it.
 > **Not read:** 2 room photos and 4 screenshots (the screenshots may show shared canvases that traders were told were private).
 

@@ -1,6 +1,6 @@
 # 2026 Service Blueprints (full text)
 
-> Machine conversion of the original HTML (print view of all blueprints), content not rewritten. Status: pending_review.
+> Machine conversion of the original HTML (print view of all blueprints), content not rewritten. Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml).
 
 R1 · Watch and detect · Risk expert (FanDuel)
 

@@ -1,6 +1,6 @@
 # Design is how we listen: 20-minute deck (full text)
 
-> Slide text from the research owner's deck (the file is plain text with a .pptx extension). Content not rewritten. Status: pending_review. The workshop raw sheets and sketches are NOT in the Hub: this deck is the only workshop source here.
+> Slide text from the research owner's deck (the file is plain text with a .pptx extension). Content not rewritten. Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml). The workshop raw sheets and sketches are NOT in the Hub: this deck is the only workshop source here.
 
 ## Slide 1
 

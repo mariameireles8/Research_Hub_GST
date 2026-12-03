@@ -4,10 +4,11 @@ date_note: "Workshops took place on 24 and 25 Nov 2026 (per the deck). Deck date
 method: "presentation of research, including workshop outputs (keep, fix, kill sheets; silent sketches; paper cockpits)"
 evidence_type: workshop           # for the workshop slides. The other slides repeat the report.
 collected_by: "research owner"
-status: pending_review
-reviewed_by: ""
-review_basis: ""
-reviewed_on: ""
+status: approved
+reviewed_by: "research owner"
+review_basis: "Author of the original deck. The conversion to text was not compared line by line."
+reviewed_on: 2026-12-03
+second_reviewer: "none (only designer with access yet)"
 synthesis: pending
 sample:
   notes:

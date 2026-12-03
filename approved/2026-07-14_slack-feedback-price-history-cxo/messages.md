@@ -1,6 +1,6 @@
 # Slack messages: Price History (EVO), CXO perspective (original text)
 
-> Direct message to a designer, 2026-07-14, from a CXO colleague (S01). The text below is the original message. Only names were replaced by roles in square brackets. Status: pending_review.
+> Direct message to a designer, 2026-07-14, from a CXO colleague (S01). The text below is the original message. Only names were replaced by roles in square brackets. Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml).
 
 Hey [designer],
 

@@ -4,10 +4,11 @@ date_note: "Sessions held on 24 and 25 November 2026. Folder date is the first d
 method: "paper co-design workshop (keep-fix-kill sheets, silent sketch, paper cockpit canvas, discussion)"
 evidence_type: workshop           # co-design output: drawn, not tested
 collected_by: "research owner (facilitator)"
-status: pending_review
-reviewed_by: ""
-review_basis: ""
-reviewed_on: ""
+status: approved
+reviewed_by: "research owner"
+review_basis: "Facilitator, in the room. The synthesis and card-outcomes.md are an AI reading of the photographed sheets, sketches and cockpits and were not checked card by card. Counts are approximate."
+reviewed_on: 2026-12-03
+second_reviewer: "none (only designer with access yet)"
 synthesis: converted              # written from the deck, workbook notes, plan, card deck and an AI reading of 32 of 44 images (sheets, sketches, cockpits). card-outcomes.md lists every card.
 sample:
   n: "3 sessions, six desks"

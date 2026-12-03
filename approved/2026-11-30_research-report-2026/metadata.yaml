@@ -4,10 +4,11 @@ date_note: "Report is dated November 2026. Exact day to confirm. Counts below co
 method: "synthesis report (survey + interviews + task walkthroughs + workshops)"
 evidence_type: synthesis_report   # researcher synthesis of several sources, with its own evidence labels inside
 collected_by: "research owner"
-status: pending_review
-reviewed_by: ""
-review_basis: ""
-reviewed_on: ""
+status: approved
+reviewed_by: "research owner"
+review_basis: "Author of the original report. The conversion to text was not compared line by line, and interactive views were flattened."
+reviewed_on: 2026-12-03
+second_reviewer: "none (only designer with access yet)"
 synthesis: pending                # full text only. A standard synthesis.md still has to be written.
 sample:
   notes:
