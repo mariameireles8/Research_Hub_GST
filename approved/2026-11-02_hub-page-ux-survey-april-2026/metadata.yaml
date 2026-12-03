@@ -10,7 +10,7 @@ review_basis: ""
 reviewed_on: ""
 synthesis: pending             # only full-text.md exists. A standard synthesis.md still has to be written.
 sample:
-  n: unknown                   # not stated in the source text. To fill by the research owner
+  n: "96 analysed, 99 collected"   # per the 2026 report: the first 96 of 99 rows, three responses from 8 July left out on purpose. To confirm with the research owner
   brands: []
   skew_note: "See the limits below and the source page."
 source_files:

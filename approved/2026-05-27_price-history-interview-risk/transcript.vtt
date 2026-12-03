@@ -1,0 +1,909 @@
+WEBVTT
+
+1
+00:00:03.660 --> 00:00:06.629
+P03: Yeah, let me just get a tennis match open here.
+
+2
+00:00:07.160 --> 00:00:11.119
+P03: When we talk about price history, do we mean, like, the open bet equivalent of price history? So, like…
+
+3
+00:00:11.240 --> 00:00:11.690
+Researcher: Yeah, yeah, yeah.
+
+4
+00:00:11.690 --> 00:00:13.679
+P03: Contrue at a selection level, or whatever, yeah.
+
+5
+00:00:13.840 --> 00:00:14.919
+Researcher: Exactly. That one.
+
+6
+00:00:16.730 --> 00:00:24.999
+P03: So, if you did catch up with [colleague] yesterday, he's probably a better place in terms of, like, the operational side of it, but, like, just from myself, in terms of price history, like.
+
+7
+00:00:25.110 --> 00:00:27.920
+P03: This information's all really important for…
+
+8
+00:00:28.200 --> 00:00:37.880
+P03: For us in risk anyway, just to understand, changes in price. So, this might be for when we review a customer, when we review a market, we'd want to understand…
+
+9
+00:00:38.840 --> 00:00:41.190
+P03: Has the price changed much since?
+
+10
+00:00:42.120 --> 00:00:46.689
+P03: it, you know what I mean? So it's… it's definitely really important for us. I think…
+
+11
+00:00:47.250 --> 00:00:50.470
+P03: Everything included in this screen for, like, a…
+
+12
+00:00:50.870 --> 00:00:56.200
+P03: A market that is just price-dependent is fine. So, i.e.
+
+13
+00:00:56.560 --> 00:01:04.950
+P03: both prices will just… the price will just change in the life cycle of the event. I think where it could probably be improved, and I might struggle to find,
+
+14
+00:01:05.640 --> 00:01:09.560
+P03: an example of what I'm trying to do, but it's just like a handicap market, where…
+
+15
+00:01:10.320 --> 00:01:13.740
+P03: The handicap line isn't included on the…
+
+16
+00:01:15.860 --> 00:01:19.519
+P03: on the price history, tennis might not be the best example. Maybe.
+
+17
+00:01:20.440 --> 00:01:21.520
+P04: Baskortune.
+
+18
+00:01:21.820 --> 00:01:23.439
+P03: Yeah, basketball's probably easier, isn't it?
+
+19
+00:01:24.510 --> 00:01:27.030
+P03: How possible have we had the Uruguayan?
+
+20
+00:01:27.920 --> 00:01:29.080
+P04: Yeah, what's the last name?
+
+21
+00:01:29.850 --> 00:01:31.080
+P03: Yeah, it was a class match, wasn't it, Rich?
+
+22
+00:01:31.080 --> 00:01:32.210
+P04: Well, that's pretty good.
+
+23
+00:01:32.810 --> 00:01:37.949
+P03: So this first quarter handicap, if we click into this selection and go to View Price History.
+
+24
+00:01:38.410 --> 00:01:43.070
+P03: While this one doesn't look all that bad, what can happen is when the line changes.
+
+25
+00:01:43.770 --> 00:01:47.870
+P03: The price, you don't know what the handicap was at the time of the…
+
+26
+00:01:48.960 --> 00:02:02.700
+P03: the price, if that makes sense, so I think what a useful piece of information would be, like, having the line as a column here, so you can see that, okay, at this time, the price was $173 and the handicap was, I don't know, minus 5.
+
+27
+00:02:03.460 --> 00:02:06.919
+P03: And then in this time here, it was 183, but the line was minus 4.
+
+28
+00:02:06.980 --> 00:02:12.790
+P03: Just so that you know that it's not just the same line that's changing price, rather you know that the line has changed so that…
+
+29
+00:02:12.840 --> 00:02:24.710
+P03: the price taken, say if you're reviewing a customer, and you're looking at a bet being placed, and maybe you want to see where they delay beating or something like that, you'll look at the next price, and you'll see, okay, just before they bet, the line has changed, where
+
+30
+00:02:24.710 --> 00:02:37.510
+P03: today, you would just see that the price has changed, but you'd have to drill further in to understand, has the line changed as well? So, it's just an extra step that would be required today, so I think a nice-to-have would be if the handicap lines were included in
+
+31
+00:02:37.730 --> 00:02:38.720
+P03: DM…
+
+32
+00:02:39.550 --> 00:02:40.349
+P03: In there, yeah.
+
+33
+00:02:40.750 --> 00:02:44.380
+Researcher: Yeah, that's something that [colleague] also talked about yesterday.
+
+34
+00:02:44.500 --> 00:02:53.670
+Researcher: About having that information, too. I was also curious about something. The price change, the link, do you usually use it? Do you know any kind of, like.
+
+35
+00:02:53.670 --> 00:02:56.600
+P03: I've… I've never used this,
+
+36
+00:02:56.730 --> 00:02:59.509
+P03: I don't even know what it does, to be honest.
+
+37
+00:02:59.760 --> 00:03:03.500
+P03: not something I've ever used myself, to be honest with you.
+
+38
+00:03:04.110 --> 00:03:07.599
+P03: So, I'd have to say no. I certainly don't ever use that.
+
+39
+00:03:08.190 --> 00:03:09.099
+P04: Where'd that come from?
+
+40
+00:03:10.340 --> 00:03:12.370
+P04: Oh, okay.
+
+41
+00:03:12.370 --> 00:03:16.690
+P03: this link here, I don't even know what you'd fill in here, is it just… You're checking…
+
+42
+00:03:16.910 --> 00:03:19.910
+P04: I think it's just another way to do retro price change.
+
+43
+00:03:20.170 --> 00:03:21.160
+P03: Oh, is it okay?
+
+44
+00:03:21.880 --> 00:03:24.260
+P03: Yeah, not something… not something we use anyway.
+
+45
+00:03:24.260 --> 00:03:25.020
+P04: No.
+
+46
+00:03:25.840 --> 00:03:28.689
+Researcher: Okay, do you have information about who might use it?
+
+47
+00:03:28.850 --> 00:03:33.699
+Researcher: Or do you kind of, like, know who might… who this might be useful to?
+
+48
+00:03:33.700 --> 00:03:46.579
+P03: The only one I could think of is, like, the operational teams who deal with, like, error reporting, retrospective, repricing, voiding, debiting, that type of side of it, and [UKNI ops lead] from a UKNI perspective, would be the best POC there.
+
+49
+00:03:46.940 --> 00:03:47.880
+Researcher: [name], sorry.
+
+50
+00:03:47.880 --> 00:03:50.030
+P03: [UKNI ops lead]. [UKNI ops lead].
+
+51
+00:03:50.370 --> 00:03:54.730
+P03: I'm sure he'll point you to one of his… the managers and his team that'll go through it with you, but… yeah.
+
+52
+00:03:54.730 --> 00:04:00.670
+Researcher: Awesome, I will talk to him. Yeah, just for us to know, because they also, yesterday, they told us that they don't use it.
+
+53
+00:04:00.900 --> 00:04:07.650
+Researcher: So we're kind of, like, trying to understand who uses and why, so we can also, like, be mindful of that.
+
+54
+00:04:07.920 --> 00:04:13.399
+Researcher: Okay, do you have any kind of, like, use cases, anything else that you might be…
+
+55
+00:04:13.930 --> 00:04:19.959
+Researcher: Using this for, or something that might be missing here for you, to make your life easier, of course.
+
+56
+00:04:20.410 --> 00:04:29.220
+P03: Emm… Nothing top of my head jumping out as outside of the handicap line piece.
+
+57
+00:04:29.700 --> 00:04:30.300
+Researcher: Okay.
+
+58
+00:04:32.990 --> 00:04:35.100
+P03: Nothing obvious jumping out, anyway.
+
+59
+00:04:36.320 --> 00:04:36.840
+Researcher: Okay.
+
+60
+00:04:36.840 --> 00:04:41.740
+P03: As to, like, you know, like, to improve it or whatever, or to add anything else to it.
+
+61
+00:04:42.220 --> 00:04:44.350
+P04: Would color be of any benefit?
+
+62
+00:04:45.410 --> 00:04:49.379
+P03: To look, like, see if it's shortened or, like, Gotten bigger or whatever?
+
+63
+00:04:49.680 --> 00:04:50.410
+P04: Yeah.
+
+64
+00:04:50.410 --> 00:04:53.880
+P03: I feel like in this example, like, you'd just be looking at a rainbow then, like, it's going flip-flop.
+
+65
+00:04:53.880 --> 00:04:54.550
+P04: I'm a trainer.
+
+66
+00:04:54.820 --> 00:04:55.619
+Researcher: Which is good.
+
+67
+00:04:55.960 --> 00:04:57.020
+P03: busy.
+
+68
+00:04:57.020 --> 00:04:57.460
+P04: Yeah.
+
+69
+00:04:57.460 --> 00:05:16.520
+Researcher: Yeah. Something that they talked about yesterday is, like, if we're able to have the handicap to show, like, we have an audit now to show, like, a background a bit different on the, like, if it was changed, the handicap or the price, like, to have the difference, to be able to see where the change happened, if we have the handicap information there.
+
+70
+00:05:16.520 --> 00:05:16.880
+P03: Yeah.
+
+71
+00:05:17.670 --> 00:05:29.540
+Researcher: But that would not be… just be, like, a small, like, a very light gray for you to be able to know. It wouldn't be, like, very… a lot of colors going… going around. Yeah. So I'm going to… sorry, sorry, yeah.
+
+72
+00:05:29.890 --> 00:05:36.070
+P04: Just cause I just wouldn't… One thing to throw in here, like, the… you talked about Like…
+
+73
+00:05:37.020 --> 00:05:42.449
+P04: Having the line, the higher lower, or the handicap value present,
+
+74
+00:05:42.660 --> 00:05:48.089
+P04: I fully agree, this was always, and it always used to annoying me when you're trying to, like, match up the two together, and…
+
+75
+00:05:48.410 --> 00:05:49.200
+P04: M.
+
+76
+00:05:49.960 --> 00:05:56.320
+P04: if… If, like… The price doesn't change.
+
+77
+00:05:56.830 --> 00:05:58.960
+P04: But the handicap line does change.
+
+78
+00:05:59.910 --> 00:06:01.440
+P04: Do you think it will be…
+
+79
+00:06:02.730 --> 00:06:10.309
+P04: beneficial to be trying to, like, include those updates in here as well. So, the price remains at $183,
+
+80
+00:06:10.770 --> 00:06:13.470
+P04: But the hand half goes from minus 6 to minus 7.
+
+81
+00:06:14.340 --> 00:06:17.149
+P04: That, like, even though it's not an actual…
+
+82
+00:06:17.800 --> 00:06:20.940
+P04: It's not a natural selection price change.
+
+83
+00:06:21.500 --> 00:06:24.149
+P04: But trying to include those in the audit here.
+
+84
+00:06:25.280 --> 00:06:30.089
+P04: That would be kind of bringing everything together into one place, where you can actually look at, like, the…
+
+85
+00:06:31.330 --> 00:06:39.049
+P04: It was… even if you did have the line in brackets, handicap, or the parallel or line.
+
+86
+00:06:39.350 --> 00:06:41.369
+P04: You still wouldn't have the full picture.
+
+87
+00:06:41.990 --> 00:06:44.990
+P04: But you could have a scenario where the…
+
+88
+00:06:44.990 --> 00:06:45.560
+P03: Yeah.
+
+89
+00:06:45.560 --> 00:06:48.630
+P04: Red line moved, but you don't know it from looking at this audit.
+
+90
+00:06:49.730 --> 00:07:05.130
+P03: Yeah, I fully agree with you. I think, like, rugby's a good example of that, where, like, the line is always… well, not always, but it's almost always, like, you know, 183 both sides, and it's just the points that change, you know, so in that scenario, you'd want to see that the handicap has changed, even though the price might not have.
+
+91
+00:07:07.120 --> 00:07:13.750
+P04: That is bringing, effectively, the market characteristic into… Like a market change.
+
+92
+00:07:13.860 --> 00:07:16.239
+P04: in here. I don't know how…
+
+93
+00:07:16.670 --> 00:07:18.470
+P04: feasible that is, but I think that…
+
+94
+00:07:19.100 --> 00:07:24.130
+P04: If you're trying to decide what good looks like, that's… That's what it would be.
+
+95
+00:07:26.050 --> 00:07:28.909
+Researcher: Can you say that again? Sorry, I couldn't hear very well.
+
+96
+00:07:29.640 --> 00:07:39.780
+P04: So… This list of, of… Of changes here, only… it's only showing times when the actual selection price changed.
+
+97
+00:07:40.550 --> 00:07:46.620
+P04: Whereas what we were saying, that if we were going to put the handicap, or higher, lower, value alongside.
+
+98
+00:07:47.450 --> 00:07:51.219
+P04: If… if that changes, but the price doesn't change.
+
+99
+00:07:51.650 --> 00:07:54.149
+P04: that wouldn't be shown here. So it…
+
+100
+00:07:54.530 --> 00:08:05.530
+P04: If there was a scenario in this market where the handicap changed from minus 4 to minus 5, but the price remained the same, there wouldn't be any audit generated here.
+
+101
+00:08:06.170 --> 00:08:11.199
+P04: Okay. What I'm saying is that, like, I think being able to… to show…
+
+102
+00:08:12.200 --> 00:08:15.659
+P04: To show those within the order as well would mean that
+
+103
+00:08:16.510 --> 00:08:24.319
+P04: You are giving somebody one place to look at, which shows all the changes in one place, and that will be valuable change.
+
+104
+00:08:25.560 --> 00:08:26.230
+P04: Does that make sense?
+
+105
+00:08:26.660 --> 00:08:27.830
+P04: That sounds good.
+
+106
+00:08:28.070 --> 00:08:37.700
+Researcher: Yeah, that makes sense. I think we're using kind of the same logic on the BMUI when we're showing, like, per, like, the changes on price. We're only showing, like, the actual…
+
+107
+00:08:37.780 --> 00:08:49.919
+Researcher: impactful, changes to the price, like a placement, or then promos, if that impacts the price and settles, and all of that. So yeah, it makes sense if it's not, like, useful information for price change, yeah.
+
+108
+00:08:50.420 --> 00:08:58.190
+Researcher: So I'm going to show you what we're thinking about in terms of, like, design. I don't know if you have anything to add, sorry.
+
+109
+00:08:59.180 --> 00:09:04.439
+P03: No, I think that's for me anyway. I think what P04 mentioned there would be a really good addition as well. I think,
+
+110
+00:09:04.930 --> 00:09:10.849
+P03: Yeah, today it's a bit cumbersome trying to find that information and marry up the different audits together, or…
+
+111
+00:09:10.990 --> 00:09:13.280
+P03: So it just makes life a lot easier, for sure.
+
+112
+00:09:14.360 --> 00:09:29.420
+Researcher: Let me show you. There are many things on, like, the design side, like, now we have this for instance, by instance. So this is, like, an example with a lot of them. So Nair, she's been working on this, she's on holidays now, otherwise she would be the one presenting this part.
+
+113
+00:09:29.420 --> 00:09:47.429
+Researcher: But, like, she's thinking about having, like, here on the price, having, like, a button where you click and it opens, like, something similar to what we have on OpenBed, because we're still, like, trying to find out the information. She was working more, like, how can we show this? And I was working more, like, what information could make sense.
+
+114
+00:09:47.430 --> 00:09:50.960
+Researcher: So she kind of, like, did this study of, like, how we could show…
+
+115
+00:09:50.960 --> 00:09:59.339
+Researcher: Like, the different changes, and you can see the most recent one on top, like, with its components. And we can add more information here if it's possible.
+
+116
+00:09:59.340 --> 00:10:11.129
+Researcher: And then our idea, because we have this, like, all the instances, is if it's, like, you just click, you open, and then you can open more, and see an entire page with, like, all the information.
+
+117
+00:10:11.390 --> 00:10:18.039
+Researcher: And my main question is, like, does this make sense to you? Is this useful? Do you need any kind of, like.
+
+118
+00:10:18.040 --> 00:10:32.140
+Researcher: export, any kind of screenshot that you take here, because I know there was some use cases of people, like, taking information from here and putting someone else. So, is this useful? Is this enough for you? I mean, how do you feel about this part of, like.
+
+119
+00:10:32.260 --> 00:10:41.659
+Researcher: Being able to, like, not only click and have information by instance, of course, but also to be able to, like, open and see a bit more about the price history.
+
+120
+00:10:45.110 --> 00:10:45.620
+Researcher: Yeah.
+
+121
+00:10:46.040 --> 00:10:47.560
+P03: That makes sense for me, anyway.
+
+122
+00:10:48.840 --> 00:10:52.599
+P04: Yeah, that's good. Reality Roundup.
+
+123
+00:10:52.620 --> 00:10:53.930
+Researcher: Of course, oh, sorry.
+
+124
+00:10:53.930 --> 00:11:11.529
+Technical contributor: Yeah, yes, just one question. I'm not sure if it's very easy to have the price change information here, because if we are looking at catalog, I don't believe that we have this information flowing to the selection. What was the base of the price change?
+
+125
+00:11:11.970 --> 00:11:13.330
+Technical contributor: I think so.
+
+126
+00:11:13.790 --> 00:11:18.630
+Technical contributor: So, not sure if this is feasible, but we can check.
+
+127
+00:11:21.560 --> 00:11:24.340
+Researcher: Feasible to be here, the information?
+
+128
+00:11:24.340 --> 00:11:28.660
+Technical contributor: To be at selection level on the catalog, because
+
+129
+00:11:29.000 --> 00:11:38.360
+Technical contributor: you are applying a price change, you are changing a price on the selection, but I don't think we are saving at the catalog side, at least.
+
+130
+00:11:39.070 --> 00:11:53.759
+Technical contributor: what was the primary action for changing that price, if it feeds, or if it's retro, at least on the selection itself. Maybe it's different information on the audit of the retro prices?
+
+131
+00:11:53.760 --> 00:11:54.979
+Researcher: The link here.
+
+132
+00:11:56.150 --> 00:12:00.560
+Technical contributor: Yes, and what that link that we've seen, yeah.
+
+133
+00:12:00.730 --> 00:12:14.560
+Researcher: The thing is, like, Naeem, she was doing, like, a study of, like, what is happening right now on OpenBet, and what the conclusion came up is, like, the price changed, the link goes to Retro Prices, that's why she named it Retro Price.
+
+134
+00:12:14.560 --> 00:12:16.150
+Technical contributor: Okay. That's the thing.
+
+135
+00:12:16.150 --> 00:12:35.340
+Researcher: Like, this… I know it's, like, it says retro price, but, like, it's basically a retro price change. But that's the thing. That's why she added retro price, it's just because, like, right now, like P03 was showing, like, when you click here, it opens this, but we can still have just link to make it clear that it's… it's just that…
+
+136
+00:12:35.340 --> 00:12:35.860
+Technical contributor: Inc.
+
+137
+00:12:35.970 --> 00:12:38.590
+Technical contributor: Link to what the thing is.
+
+138
+00:12:38.590 --> 00:12:46.440
+Researcher: Yes, we should… if it's, like, if this goes to the right price of the selection, maybe it can be the same thing as we have… what is it?
+
+139
+00:12:47.750 --> 00:12:59.719
+Researcher: it can be the link to… like, they have… because that link goes to do a retro price, so on retro prices, what we have is… I think, yeah.
+
+140
+00:12:59.880 --> 00:13:06.750
+Researcher: So, on the selection, you have retro… Apply Retro Prices… Retro Price History. If you click Apply Retro Prices.
+
+141
+00:13:07.030 --> 00:13:12.960
+Researcher: It goes to this page, which is basically the retro prices action with the context of the selection.
+
+142
+00:13:13.620 --> 00:13:20.079
+Researcher: So I think it would be something like this, because this is what is being done right now. It's this one.
+
+143
+00:13:20.580 --> 00:13:26.550
+Researcher: unopened, but it just goes to, like, this action of retro… Changes.
+
+144
+00:13:26.550 --> 00:13:27.130
+P03: Yeah.
+
+145
+00:13:28.120 --> 00:13:36.059
+Researcher: In context of the selection. So I think it would be the same thing. It would go just like you click there. It could be the same thing as this link here.
+
+146
+00:13:36.060 --> 00:13:36.650
+Technical contributor: Yeah.
+
+147
+00:13:37.130 --> 00:13:38.119
+Researcher: What is that correct?
+
+148
+00:13:39.140 --> 00:13:43.869
+P04: Can I throw in one more possible suggestion, which,
+
+149
+00:13:44.740 --> 00:13:53.579
+P04: One… one thing that's always been kind of tricky, selection, suspension, status,
+
+150
+00:13:53.790 --> 00:13:57.739
+P04: So, I know that the auditor will tell us when a selection is suspended.
+
+151
+00:13:58.430 --> 00:14:01.720
+P04: However, what it won't tell us is…
+
+152
+00:14:02.070 --> 00:14:10.070
+P04: When a selection is unavailable due to a higher level, suspension in the catalogue.
+
+153
+00:14:10.300 --> 00:14:20.599
+P04: So, if we're looking to understand if a customer is beating a… eating a BR today, like…
+
+154
+00:14:20.860 --> 00:14:24.360
+P04: betting before… before an event is suspended, or whatever.
+
+155
+00:14:24.890 --> 00:14:27.120
+P04: It can be tricky to… to…
+
+156
+00:14:27.490 --> 00:14:31.729
+P04: To see from an audit if the selection was actually available or not.
+
+157
+00:14:32.110 --> 00:14:38.429
+P04: Because the selection might be down as active in an audit, but it was actually unavailable because
+
+158
+00:14:38.860 --> 00:14:42.170
+P04: Either the market or, more likely, the event was suspended.
+
+159
+00:14:42.920 --> 00:14:52.750
+P04: And that's… Expanded version of the price of the selection… Selection orders.
+
+160
+00:14:53.760 --> 00:14:59.280
+P04: They're active, inactive. Again, that's just the selection status, I guess, if that's what that is?
+
+161
+00:15:00.810 --> 00:15:01.460
+Researcher: Yeah.
+
+162
+00:15:01.460 --> 00:15:08.590
+P04: Yeah, I wonder if it's possible that we could, like, have… you know.
+
+163
+00:15:09.020 --> 00:15:14.339
+P04: That's obviously good to have, that status, but also to have, like, an availability,
+
+164
+00:15:15.510 --> 00:15:18.139
+P04: An availability column, which essentially tells…
+
+165
+00:15:18.290 --> 00:15:26.579
+P04: A trader if a selection was actually available or not available at a certain time, and if it's not available, the reason why.
+
+166
+00:15:27.110 --> 00:15:32.309
+P04: maybe I'm going too far here, I don't want to run on that kind of sounds or something which would be useful, but…
+
+167
+00:15:33.070 --> 00:15:33.860
+P04: like…
+
+168
+00:15:34.010 --> 00:15:42.159
+P04: If you're trying to understand if a bet was almost late, you're, again, having to look at various orders to try and understand
+
+169
+00:15:42.280 --> 00:15:47.549
+P04: But was the event suspended? Was the market suspended? Was even the subclass suspended, potentially?
+
+170
+00:15:48.880 --> 00:15:49.900
+P04: For the event type.
+
+171
+00:15:50.400 --> 00:15:56.850
+P03: Yeah, I think that makes sense. And then, to add to that, P04, when you started to explain that, it got me thinking. On the status one here.
+
+172
+00:15:57.250 --> 00:16:07.190
+P03: For example, on… let me take an example here, maybe not the best flow here, but on one of them where it says active at 10 o'clock on the 18th.
+
+173
+00:16:07.340 --> 00:16:22.290
+P03: at price 12, it then says it's inactive on the 19th at 11, and then reactive again then on the 20th at half 9. But at some point in between the 19th and the 20th, between 11 and 9.30 in the morning, that selection could have been made active.
+
+174
+00:16:22.920 --> 00:16:28.090
+P03: If that makes sense, it's just saying that the price changed, and the selection was active, but equally.
+
+175
+00:16:28.680 --> 00:16:34.610
+P03: You know, the unsuspension of that selection could have happened earlier than… the…
+
+176
+00:16:35.020 --> 00:16:40.139
+P03: next message where the price changed, and it was… happened to be active at that time? Does that make sense?
+
+177
+00:16:40.690 --> 00:16:42.220
+P03: Am I explained that right?
+
+178
+00:16:42.790 --> 00:16:46.530
+P04: That's confusing to me, so…
+
+179
+00:16:46.530 --> 00:16:50.990
+P03: Hmm… When the price changes there from 15 to 20.
+
+180
+00:16:51.130 --> 00:16:55.240
+P03: On line 2 and 3 in the column that… or the sheet that you can see there?
+
+181
+00:16:55.340 --> 00:16:58.780
+P03: At some point, that selection could have been active before
+
+182
+00:16:59.070 --> 00:17:02.319
+P03: The message where the price changed to 20th? To the 20th?
+
+183
+00:17:03.140 --> 00:17:07.480
+P03: 0.0 price, so the selection could have been active at 15…
+
+184
+00:17:08.130 --> 00:17:08.880
+P04: Okay.
+
+185
+00:17:09.470 --> 00:17:11.079
+P03: But we don't know…
+
+186
+00:17:11.280 --> 00:17:17.579
+P03: Was that selection active by this audit. So, to your point, P04, around, like, availability or selection availability.
+
+187
+00:17:19.130 --> 00:17:21.560
+P03: that's the same type of problem, right? Where…
+
+188
+00:17:21.680 --> 00:17:31.250
+P03: Someone could have backed it on the… you know what I mean? It says inactive there, so if you're looking to look at a customer, you're like, how'd they get the 15 price when the selection was inactive here?
+
+189
+00:17:31.730 --> 00:17:38.840
+P03: Where in reality, that selection could have unsuspended in between that. Now, I'm not suggesting that we put in every single suspension, that would be quite busy as well, wouldn't it?
+
+190
+00:17:39.940 --> 00:17:41.910
+P03: Or suspension and suspension.
+
+191
+00:17:42.230 --> 00:17:45.809
+P04: But I guess you're kind of like, if you're trying to give the full picture of everything, then…
+
+192
+00:17:46.600 --> 00:17:50.940
+P04: You kind of need to see price history and availability together.
+
+193
+00:17:50.940 --> 00:17:51.550
+P03: Yeah.
+
+194
+00:17:53.510 --> 00:18:07.189
+P03: summary, just to, like, summarize, my… where the price is 15.0, and the selection is… the status is inactive. In theory, the selection could have been unact… or, like, suspended, unsuspended, suspended, unsuspended a million times in between…
+
+195
+00:18:07.350 --> 00:18:10.259
+P03: Line 2 and 3 in that message there in the table?
+
+196
+00:18:10.460 --> 00:18:13.910
+P03: And I think that would be useful for a trader to see, okay.
+
+197
+00:18:14.240 --> 00:18:19.499
+P03: The customer was able to bet at that time, they got that price, and, you know, it did suspend
+
+198
+00:18:19.770 --> 00:18:24.479
+P03: Two seconds later, even though the price didn't change, it's suspended 2 seconds later, which would be useful for…
+
+199
+00:18:24.720 --> 00:18:29.310
+P03: to P04's point around, like, potential delay beating, or getting ahead of a feed, or whatever it might be.
+
+200
+00:18:31.450 --> 00:18:33.839
+Researcher: Okay, we can take a look at that.
+
+201
+00:18:37.550 --> 00:18:44.579
+P03: And then just one other question as well, when you brought up the previous table here, sorry, if you scroll up just one, yeah, this one here.
+
+202
+00:18:44.720 --> 00:18:51.220
+P03: This is a subclass, event type, event market selection. Is this just by brand?
+
+203
+00:18:51.340 --> 00:18:57.850
+P03: So, is it, like, will… Skybet have this same flow? Will Betford have its own flow? Will…
+
+204
+00:18:58.120 --> 00:19:02.840
+P03: I suppose Fanjuels have their own flow for this view. Is that correct, yeah?
+
+205
+00:19:03.460 --> 00:19:04.210
+Researcher: Yeah, yeah.
+
+206
+00:19:04.210 --> 00:19:05.810
+P03: Yeah, yeah, grand, okay, yeah, just making sure.
+
+207
+00:19:06.450 --> 00:19:09.909
+P04: You can either have a separate view to Thando, then Blake.
+
+208
+00:19:10.830 --> 00:19:16.000
+P04: Paddy Power, Beth Air, and Skylar will all be in the one… The wooden screen.
+
+209
+00:19:17.430 --> 00:19:19.600
+P03: Okay, so in terms of…
+
+210
+00:19:19.980 --> 00:19:27.660
+P03: Oh, so instead of, like, Arizona, New York, New Jersey, it would just say Paddy Power, Skybet, Beth Air, whatever. Yeah, gotcha, cool, yeah, not as perfect, yeah.
+
+211
+00:19:27.660 --> 00:19:32.200
+Researcher: Example here, but it would be, yeah, I think… we have examples with that, but yeah.
+
+212
+00:19:32.440 --> 00:19:33.809
+P03: Yeah, cool. No, that's perfect.
+
+213
+00:19:34.510 --> 00:19:35.130
+Researcher: Okay.
+
+214
+00:19:37.230 --> 00:19:52.860
+Researcher: And, yeah, that's… that's it for us, like, we're in early stage of, like, the design, just to show you and start the conversation, so we're going to, like, work with your feedback. If you remember anything else, just send us a message, and we're going to work on that, and then show you, like.
+
+215
+00:19:52.860 --> 00:19:58.890
+Researcher: What we have, actually, like, more… a bit more… with a bit more work, and with your feedback also included.
+
+216
+00:19:59.220 --> 00:20:01.929
+Researcher: So, thank you so much. I don't know if you have anything else…
+
+217
+00:20:01.930 --> 00:20:07.079
+P03: Researcher, just before we go, last one, sorry, just, I think you mentioned it already, but just the idea of exporting?
+
+218
+00:20:07.100 --> 00:20:22.050
+P03: I think would be really useful, so, like, that table where you… this one here, the price history, like, exporting that would be very beneficial, just for, like, times where we're doing big cleanups, and you're trying to get, like, the audit history, or the price history of a selection over a… could be over an hour, over two hours, and you're, like, trying to…
+
+219
+00:20:22.500 --> 00:20:29.950
+P03: work out cash-outs and voids and debits, it's useful just to be able to, like, get it into an Excel sheet or a CSV or whatever, so, I'd be interested.
+
+220
+00:20:29.950 --> 00:20:30.300
+Researcher: I agree.
+
+221
+00:20:30.300 --> 00:20:31.550
+P03: Been able to export that.
+
+222
+00:20:31.800 --> 00:20:33.990
+Researcher: Just everything on the price history, right?
+
+223
+00:20:33.990 --> 00:20:38.749
+P03: just everything in that screen, and then we can filter in Excel to whatever we want to look at, but yeah, I think that would be useful.
+
+224
+00:20:39.360 --> 00:20:41.339
+Researcher: Okay, thank you so much.
+
+225
+00:20:42.650 --> 00:20:47.230
+Researcher: I don't know if anyone has any questions, they want to add… anything else?
+
+226
+00:20:47.750 --> 00:20:52.360
+Researcher: Thank you so much, everyone, and you get 6 minutes back, so… Cheers.
+
+227
+00:20:52.360 --> 00:20:52.930
+Technical contributor: Ice?

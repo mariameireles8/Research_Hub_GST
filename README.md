@@ -14,7 +14,7 @@ Research on internal users of risk and trading tools (traders, risk, operations)
 
 - `approved/` is what the Hub reads: one folder per item, `YYYY-MM-DD_slug/`, plus `index.md` and `glossary.md`. Each folder has `metadata.yaml` and one or more of `synthesis.md` (standard summary), `full-text.md` (faithful conversion of the original), `transcript.vtt` (pseudonymised).
 - `inbox/`: raw or not-yet-ready material. The Hub does not read it.
-- `sources/`: original files (HTML reports, original transcripts with names). The Hub does not read it. Keep names out of `approved/`.
+- `sources/`: original HTML reports. The Hub does not read it. Original transcripts with names are NOT copied into this repo: they stay in the old repo (archive) or with the research owner. Only pseudonymised transcripts go into `approved/`.
 - `tools/`: helper scripts (for example `pseudonymise_vtt.py`).
 
 ## Rules
@@ -26,6 +26,10 @@ Research on internal users of risk and trading tools (traders, risk, operations)
 - Numbers from what people said are "stated, not measured".
 - The `tool_context` block in `metadata.yaml` was deduced by the research owner. It is not what participants said.
 
+## Uploading many files
+
+With branch protection on, uploading files in the browser does not write to `main`: GitHub opens a branch and a pull request. The Hub Project reads `main`, so nothing changes for the Hub until the pull request is merged. Merge it, then press **Sync** on the Hub Project. If several uploads are waiting, merge them oldest first, or close them and make one clean upload.
+
 ## After every merge
 
 The Hub Project keeps its own copy of the files and there is no automatic sync on our plan. After a merge, a designer presses **Sync** on the Hub Project. Until then the Hub does not see the change. Tested: sync adds, changes and removes files. A GitHub Action updates `hub_content_as_of` in `approved/index.md` after each merge to `main`, so an answer always states how fresh its content is. If the branch is protected, the bot's push needs an exception for `github-actions`.
@@ -35,3 +39,4 @@ The Hub Project keeps its own copy of the files and there is no automatic sync o
 | Date | What | Why | Who decided |
 |---|---|---|---|
 | 2026-12-03 | First batch pushed to `main` before branch protection and without a second reviewer | No other designer available to review yet. Content stays `pending_review` | Research owner |
+| 2026-12-03 | Content updates merged by the research owner with administrator bypass, or with protection switched off during uploads | Uploads through the browser create pull requests when the branch is protected, and no other designer has access yet to review them | Research owner |

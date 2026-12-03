@@ -39,8 +39,10 @@ feedback_items:                    # signal_strength is researcher judgement
 related_studies:
   - 2026-05-26_price-history-interview
   - 2026-05-27_price-history-interview-risk
+synthesis: converted             # synthesis.md exists (names removed). Quotes match messages.md.
 source_files:
-  - "Old repo: research/2026-07-14_slack-feedback-price-history-cxo/"
+  - "Old repo: research/2026-07-14_slack-feedback-price-history-cxo/ (slack-messages.md original, with names)"
+  - "messages.md in this folder: the same message with names replaced by roles"
 limits:
   - "n = 1, written messages, no session"
   - "The timezone request has no prior research behind it. Treat as a new, unvalidated signal."

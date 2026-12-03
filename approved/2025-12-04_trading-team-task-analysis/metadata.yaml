@@ -10,8 +10,9 @@ reviewed_on: ""
 duration: ~51 min
 recruitment: "recruited via Slack by the research owner"
 interview_guide: "used (location to confirm)"
-transcript: "transcript.vtt exists in the old repo (seen). To be copied and pseudonymised before it goes into approved/."
-synthesis_method: "AI-generated (Copilot) from the transcript. Quotes must be checked against the transcript before they are treated as verbatim."
+transcript: "Not in the Hub. The old repo holds only a 3-line stub of transcript.vtt marked as preserved in the original file. The original recording and transcript are held by the research owner (to confirm where)."
+synthesis: converted             # synthesis.md exists (names removed)
+synthesis_method: "AI-generated (Copilot) from the transcript (to confirm). Quotes cannot be checked in the Hub because the transcript is not here."
 sample:
   n: 2
   brands: [FanDuel]

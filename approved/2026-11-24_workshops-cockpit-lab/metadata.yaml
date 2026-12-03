@@ -1,0 +1,31 @@
+title: "Cockpit Lab workshops (24 and 25 November 2026)"
+date: 2026-11-24
+date_note: "Sessions held on 24 and 25 November 2026. Folder date is the first day."
+method: "paper co-design workshop (keep-fix-kill sheets, silent sketch, paper cockpit canvas, discussion)"
+evidence_type: workshop           # co-design output: drawn, not tested
+collected_by: "research owner (facilitator)"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+synthesis: converted              # written from the deck, workbook notes, plan, card deck and an AI reading of 32 of 44 images (sheets, sketches, cockpits). card-outcomes.md lists every card.
+sample:
+  n: "3 sessions, six desks"
+  desks: [tennis, golf, football, "UKI risk (Global Sports)", "FanDuel risk and trading", "FanDuel operations"]
+  outputs: ["13 keep-fix-kill sheets", "12 sketches", "7 paper cockpits"]
+  skew_note: "FanDuel and tennis heavy. Drawn, not tested. Every number is stated, not measured."
+participants_note: "Desk groups only, never names. Some joined remotely."
+consent_note: "Plan says traders see any quote first and can remove it. No quote is used here. Whether data-protection checks were done is not verified."
+source_files:
+  - "design-is-how-we-listen deck, workshop slides (in 2026-11-30_design-is-how-we-listen-deck)"
+  - "Cockpit Lab analysis workbook (research owner's notes, partly filled)"
+  - "Plan deck: plan-full-text.md in this folder"
+  - "Deck of all 81 task cards (every desk): used for card-outcomes.md. The card deck itself is not in the Hub."
+  - "Photos of sheets, sketches and cockpits: with the research owner, NOT in the Hub. 32 of 44 images read for the synthesis (AI reading of handwriting). 4 screenshots and 2 room photos not read."
+  - "Workshop transcripts: with the research owner, NOT in the Hub (names, partial, mostly the facilitator's voice)"
+limits:
+  - "Images read by AI, not checked by anyone who was in the room. Handwriting reading can be wrong."
+  - "Four screenshots (possible private canvases) and two room photos not read."
+  - "Transcripts are partial. No quote does not mean not discussed."
+  - "No quotes without trader sign-off."
+tags: [workshops, cockpit, keep-fix-kill, silent-sketch, automation, tools, desks]
