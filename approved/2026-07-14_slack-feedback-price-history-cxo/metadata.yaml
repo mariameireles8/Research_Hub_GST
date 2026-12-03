@@ -1,0 +1,48 @@
+title: "Slack Feedback: Price History (EVO), CXO Perspective"
+date: 2026-07-14
+method: slack-feedback
+evidence_type: reported            # one person, direct messages
+collected_by: "designer (received as direct message)"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+sample:
+  n: 1
+  brands: []                       # to confirm
+  skew_note: "One CXO staff member reacting to a screenshot of the new view. A single voice, not a pattern."
+tool_context:                  # typical profile of the tool's users, deduced by the research owner, NOT stated by the participants
+  tool_name: Price History (EVO)
+  tool_type: Trading platform feature
+  primary_users: "CXO (Customer Experience Operations), traders, risk analysts"
+  user_expertise_level: expert
+  usage_frequency: daily
+  time_pressure: "variable (post-event investigations to live-event troubleshooting)"
+  risk_level: "low (read-only feature; the investigations it supports are higher-risk)"
+participants:
+  - id: S01
+    role: CXO staff (Customer Experience Operations)
+    brand: ""
+feedback_items:                    # signal_strength is researcher judgement
+  - title: "Colour indicators for price and handicap changes (positive)"
+    type: positive feedback
+    signal_strength: confirmed
+  - title: "Colour indicators for Active and Suspended status changes"
+    type: feature request
+    signal_strength: confirmed
+  - title: "Timezone toggle (local time and US Eastern Time)"
+    type: feature request
+    signal_strength: new signal
+  - title: "CXO access to test or production environment"
+    type: workflow observation
+    signal_strength: confirmed
+related_studies:
+  - 2026-05-26_price-history-interview
+  - 2026-05-27_price-history-interview-risk
+source_files:
+  - "Old repo: research/2026-07-14_slack-feedback-price-history-cxo/"
+limits:
+  - "n = 1, written messages, no session"
+  - "The timezone request has no prior research behind it. Treat as a new, unvalidated signal."
+  - "'Confirmed' in signal_strength means the item agrees with earlier studies. It does not mean validated by a reviewer."
+tags: [price-history, EVO-migration, handicap, color-coding, suspension, availability, timezone, cxo, incident-reporting, audit]

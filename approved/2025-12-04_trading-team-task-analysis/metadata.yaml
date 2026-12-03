@@ -1,0 +1,75 @@
+title: "Trading Team Task Analysis: OpenBet TI, OpenBet Admin and MSPM"
+date: 2025-12-04
+method: task analysis (semi-structured task walkthrough with screen sharing)
+evidence_type: observed            # live walkthrough on production tools; some tasks described, not shown
+collected_by: "research owner (moderator)"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+duration: ~51 min
+recruitment: "recruited via Slack by the research owner"
+interview_guide: "used (location to confirm)"
+transcript: "transcript.vtt exists in the old repo (seen). To be copied and pseudonymised before it goes into approved/."
+synthesis_method: "AI-generated (Copilot) from the transcript. Quotes must be checked against the transcript before they are treated as verbatim."
+sample:
+  n: 2
+  brands: [FanDuel]
+  skew_note: "Two traders from the FanDuel US trading team. One session. Other brands may have different flows."
+tool_context:                  # typical profile of the tool's users, deduced by the research owner, NOT stated by the participants
+  tool_name: OpenBet TI, OpenBet Admin, MSPM
+  tool_type: Suite of backoffice tools for sports trading (verification, troubleshooting, configuration, investigation)
+  primary_users: Sports traders (FanDuel US trading team)
+  user_expertise_level: expert
+  usage_frequency: "daily (varies by task: some seasonal, some per trade)"
+  time_pressure: high
+  risk_level: high
+participants:
+  - id: P05
+    role: trader
+    brand: FanDuel
+  - id: P06
+    role: trader
+    brand: FanDuel
+research_questions:
+  - What tasks do traders perform in OpenBet TI, Admin and MSPM?
+  - What are the pain points and friction in each task flow?
+  - Where do traders need to context-switch between tools?
+  - What information is missing or hard to find?
+tasks_analyzed:
+  - Verify event availability and settlement
+  - Look up IDs (ramp, market, market type)
+  - Troubleshoot SportX mapping
+  - View price history
+  - View audit history
+  - Verify margin charts and over-rounds
+  - View combined margination
+  - Manage and verify BIR delays
+  - Investigate customer betting patterns
+  - Validate catalog (MSPM)
+  - Manage OBP and risk overrides (MSPM)
+  - Set link type restrictions
+  - Check BIR delay overrides (Admin view)
+known_pain_points:
+  - No cross-state holistic view for any task
+  - No export capability for price history, margins or BIR delay data
+  - BIR delay overrides nearly invisible (italics indicator)
+  - Non-intuitive field labelling
+  - No alerting for SportX mapping failures
+  - Per-state setup required for link type restrictions
+  - Catalog validation error messages sometimes inaccurate
+  - Redundant or unused columns in audit history
+  - Navigation requires insider knowledge
+related_studies:
+  - 2026-05-26_price-history-interview
+  - 2026-05-27_price-history-interview-risk
+source_files:
+  - "Old repo: research/2025-12-04_trading-team-task-analysis/"
+limits:
+  - "Self-reported and demonstrated workflow. Participants may have omitted obvious steps."
+  - "FanDuel US context only"
+  - "Both participants are experts. Novice and onboarding friction not captured."
+  - "Some tasks (SportX mapping, link type restrictions) were described rather than fully demonstrated, because of live production constraints."
+  - "Tasks mentioned but not walked through: block settlement, kill switch, activity log, backup bet monitors."
+  - "Participant ids P05 and P06 come from a study dated before P01 to P04. The order of the ids does not follow the dates."
+tags: [openbet-ti, openbet-admin, mspm, trading, settlement, price-history, audit-history, bir-delay, margin-charts, sportx-mapping, export, cross-state, multi-state, task-analysis, fanduel]
