@@ -3,14 +3,15 @@ date: 2026-05-26
 method: semi-structured interview + design feedback
 evidence_type: reported            # researcher to confirm
 collected_by: "research owner (moderator)"
-status: pending_review
-reviewed_by: ""
-review_basis: ""
-reviewed_on: ""
+status: approved
+reviewed_by: "research owner"
+review_basis: "Attended the session (moderator). The transcript is lost (the recordings were held by a designer who has since left), so the quotes in the synthesis cannot be checked and must not be treated as verbatim. The synthesis is AI-generated."
+reviewed_on: 2026-12-03
+second_reviewer: "none (only designer with access yet)"
 duration: ~15 min
 recruitment: "recruited via Slack by the research owner"
 interview_guide: "used (location to confirm)"
-transcript: "Not in the Hub. The old repo has no transcript file for this study. The original is held by the research owner (to confirm where)."
+transcript: "Not available. The recordings were held by a designer who has since left, and the research owner has no copy (2026-12-03). Quotes cannot be checked against a transcript."
 synthesis: converted             # synthesis.md exists (names removed). Quotes to be checked against the transcript.
 synthesis_method: "AI-generated (Copilot) from the transcript. Quotes must be checked against the transcript before they are treated as verbatim."
 sample:
@@ -52,6 +53,7 @@ related_studies:
 source_files:
   - "Old repo: research/2026-05-26_price-history-interview/"
 limits:
+  - "The transcript is lost. Quotes in the synthesis come from an AI-generated synthesis and cannot be checked. Do not present them as verbatim."
   - "n = 2, single session"
   - "Synthesis is AI-generated from the transcript. Check quotes against the transcript."
 tags: [price-history, handicap, audit, EVO-migration, PCUI, traders]

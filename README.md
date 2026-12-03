@@ -31,6 +31,14 @@ Research on internal users of risk and trading tools (traders, risk, operations)
 | Date | Decision | Alternatives (including rejected) | Why | Open |
 |---|---|---|---|---|
 | 2026-12-03 | Seven items approved by the research owner alone: CXO Slack feedback, risk interview 27/05, 2026 report, task analysis 2026, blueprints, the deck, and the workshops | (a) Approve six and check five workshop cards first (R3, T10, O4, O5, K8): rejected by the research owner. (b) Keep everything pending until other designers have access: rejected | The Hub needs approved content to be useful to PMs and leadership, and no other designer has access yet | The workshop synthesis rests on an AI reading of handwriting that was not checked card by card. Objection recorded once. Re-raise if new evidence appears. Bases and limits are in each `metadata.yaml` |
+| 2026-12-03 | Two more items approved by the research owner alone, without a transcript: the traders' price history interview (26/05) and the trading team task analysis (December) | (a) Keep both pending: recommended by me for December, rejected by the research owner. (b) Approve and rewrite the quotes as paraphrase: rejected | Both transcripts are lost (the recordings were held by a designer who has left). Much of the 26/05 content is confirmed by the 27/05 interview, which has a transcript | The December task analysis (BIR delay, SportX mapping, link types) rests on a single source that cannot be checked. Objection recorded once. Re-raise if new evidence appears |
+
+## Corrections after approval
+
+| Date | File | What changed | Why |
+|---|---|---|---|
+| 2026-12-03 | `approved/2026-11-24_workshops-cockpit-lab/card-outcomes.md` and `synthesis.md` | Card notes for R1, R2, T13, T10 and T5 now say which sheet each note comes from. Column meanings added (keep manual, fix = a task to correct, kill = automate). T13 mixed notes from a sketch with notes from the sheets | The research owner clarified what "fix" means, and the re-reading of the notes for the unanimous cards showed the note for T13 mixed sources |
+| 2026-12-03 | `approved/2026-11-24_workshops-cockpit-lab/card-outcomes.md` and `synthesis.md` | Card R3: only one of three sheets asks for a location or device alert. Smooth tasks went to fix 9 times across seven cards, not three tasks | The Hub's own test answer flagged that the alert request might not appear on all three sheets. I had written it too broadly |
 
 ## Uploading many files
 
@@ -45,5 +53,5 @@ The Hub Project keeps its own copy of the files and there is no automatic sync o
 | Date | What | Why | Who decided |
 |---|---|---|---|
 | 2026-12-03 | First batch pushed to `main` before branch protection and without a second reviewer | No other designer available to review yet. Content stays `pending_review` | Research owner |
-| 2026-12-03 | Seven items approved without a second reviewer | No other designer has access yet | Research owner |
+| 2026-12-03 | Nine items approved without a second reviewer | No other designer has access yet | Research owner |
 | 2026-12-03 | Content updates merged by the research owner with administrator bypass, or with protection switched off during uploads | Uploads through the browser create pull requests when the branch is protected, and no other designer has access yet to review them | Research owner |

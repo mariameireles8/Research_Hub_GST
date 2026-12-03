@@ -1,7 +1,7 @@
 # Task Analysis: Trading Team, OpenBet TI, OpenBet Admin and MSPM
 
-> Status: pending_review | Evidence: observed (live walkthrough with screen sharing; some tasks described, not shown) | n = 2 (P05, P06, both FanDuel US traders) | Date of study: 2025-12-04
-> Converted from the AI-generated synthesis in the old Hub. Names replaced by participant ids. Evidence strength and any "high / medium" pain ratings are judgement of the AI synthesis, not validated by a reviewer. Quotes were taken from the old synthesis. The Hub holds no full transcript for this study, so they cannot be checked here. Check them against the original recording or transcript before treating them as verbatim.
+> Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml) | Evidence: observed (live walkthrough with screen sharing; some tasks described, not shown) | n = 2 (P05, P06, both FanDuel US traders) | Date of study: 2025-12-04
+> Converted from the AI-generated synthesis in the old Hub. Names replaced by participant ids. Evidence strength and any "high / medium" pain ratings are judgement of the AI synthesis, not validated by a reviewer. **The transcript is lost** (the recordings were held by a designer who has since left). Quotes were taken from the old AI-generated synthesis and cannot be checked. Do not treat them as verbatim.
 
 ## Business Context Summary
 

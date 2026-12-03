@@ -1,0 +1,2308 @@
+WEBVTT
+
+10:01:27 --> 10:01:28
+Researcher: Hello.
+
+10:01:28 --> 10:01:30
+P07: Ai, Researcher, [name].
+
+10:01:30 --> 10:01:31
+Researcher: I'm good than you.
+
+10:01:31 --> 10:01:35
+P07: Não quero chegar.
+
+10:01:36 --> 10:01:37
+Designer: Alô.
+
+10:01:38 --> 10:01:39
+P07: Ai, ai.
+
+10:01:39 --> 10:01:41
+Designer: Pronto.
+
+10:01:42 --> 10:01:59
+Researcher: Thanks so much for your time. I know I sent you the Slack message before, but the main thing for us is we want to understand the current state of your main tasks, the main things you do, and the goals of the tasks.
+
+10:01:59 --> 10:02:18
+Researcher: And see how it's currently going, basically. Just try to evaluate that, because we want to, like, give new suggestions and try to find opportunities and places where we can improve. And it's mainly for that, the… that I booked this time for us. If you could show us, like, some of the tasks. I'm going to ask just a few questions, but most of it, I think, is just…
+
+10:02:18 --> 10:02:21
+Researcher: as seeing the tasks. I don't know.
+
+10:02:19 --> 10:02:21
+P07: Of course, yeah.
+
+10:02:21 --> 10:02:22
+Researcher: to… to recall.
+
+10:02:21 --> 10:02:22
+P07: and.
+
+10:02:23 --> 10:02:25
+P07: Sorry?
+
+10:02:25 --> 10:02:30
+Researcher: If it's okay to record for us to see. Thank you.
+
+10:02:27 --> 10:02:30
+P07: Oh, of course. Yeah, of course. Yeah.
+
+10:02:30 --> 10:02:37
+P07: Um, just remind me again what team… like, what team you're a part of, what tools you own.
+
+10:02:30 --> 10:02:32
+Researcher: Okay, I got that.
+
+10:02:37 --> 10:02:47
+Researcher: We we are as we're more focused right now on GVP. Yeah, more focus on that. But we are looking also at like the overall GST tools too.
+
+10:02:41 --> 10:02:42
+P07: Okay.
+
+10:02:47 --> 10:02:48
+P07: Okay.
+
+10:02:47 --> 10:02:57
+Researcher: Yeah, so we're trying to understand, like, what kind of environment we can, like, bring it all together, basically. So, that's why I said the main task, not just focus on GBP.
+
+10:02:56 --> 10:03:01
+P07: Okay. Okay, perfect. Let me log into it.
+
+10:03:02 --> 10:03:04
+Researcher: Thank you.
+
+10:03:09 --> 10:03:10
+P07: So…
+
+10:03:10 --> 10:03:22
+P07: Just for context, there was a restructure within Fangio [FanDuel] Risk and Trading in the last few months. I'm sure [a colleague] has probably mentioned it.
+
+10:03:13 --> 10:03:14
+Researcher: Mm-hmm.
+
+10:03:22 --> 10:03:28
+P07: The risk and trading functions were brought into the same pillar.
+
+10:03:28 --> 10:03:37
+P07: They're still… they're still quite separate, but that just means that both Risk and Trading teams will be.
+
+10:03:37 --> 10:03:38
+P07: Doing both.
+
+10:03:38 --> 10:03:49
+P07: what used to be Risk and Trading tasks. That doesn't mean they're still Risk tasks, it's just that both teams will end up doing them. Um, I'm from the old Risk team, so…
+
+10:03:50 --> 10:04:04
+P07: So, the best person to, like, talk to on this, but, um, I would suggest to, if you haven't, maybe reach out to, like, [a colleague] or someone in the Dublin side on the… on trading, and he'll be able to give you more of the trading run-through, because…
+
+10:04:04 --> 10:04:08
+P07: There there's a big there's a decent separation between the two. There you go.
+
+10:04:04 --> 10:04:05
+Researcher: Any…
+
+10:04:07 --> 10:04:13
+Researcher: No, I was just asking if you can send me the names later. Yeah, thank you.
+
+10:04:10 --> 10:04:12
+P07: Yeah, of course. Yeah.
+
+10:04:12 --> 10:04:17
+P07: Yeah, I will do. Okay.
+
+10:04:38 --> 10:04:44
+P07: I'm working off the one screen in my remote setup, so not maybe not the most ideal, but.
+
+10:04:45 --> 10:04:47
+P07: Try to make it work.
+
+10:04:47 --> 10:04:49
+P07: Um, are you able to see…
+
+10:04:49 --> 10:04:55
+P07: my screen okay here? It's… you don't… you don't need me to go any further? Okay. So…
+
+10:04:50 --> 10:04:52
+Researcher: Yeah, ma'am.
+
+10:04:55 --> 10:04:59
+P07: At the very beginning, one of the…
+
+10:04:59 --> 10:05:05
+P07: What Risk would have spent most of their time doing is bet management.
+
+10:05:05 --> 10:05:09
+P07: And customer management. All of this is done through…
+
+10:05:09 --> 10:05:11
+P07: That monitors, which is the…
+
+10:05:11 --> 10:05:17
+P07: global rep monitor tool through, uh, the GTH… GTC, sorry, uh, the GTC Hub.
+
+10:05:17 --> 10:05:20
+P07: Um… used to be true, IAP.
+
+10:05:20 --> 10:05:22
+P07: So…
+
+10:05:22 --> 10:05:23
+P07: The goal of this.
+
+10:05:23 --> 10:05:28
+P07: There's a few goals from vet management here. The first one is.
+
+10:05:28 --> 10:05:38
+P07: Air management, so this is the first sports call for us seeing bets come through, the bets coming through on this screen air instance, so the second, the millisecond, their place, they'll come through, or, well…
+
+10:05:38 --> 10:05:46
+P07: a few milliseconds of a lag to come through on our screen. So, it's the first chance we have of spotting any…
+
+10:05:47 --> 10:05:53
+P07: bad prices are bets that shouldn't, um, be coming through. So…
+
+10:05:54 --> 10:06:03
+P07: We have so much content on our site that it's impossible for everything to be at the correct price.
+
+10:06:03 --> 10:06:12
+P07: So, a risk goal is to make sure that if we don't have something at the correct price, that we are as quick as possible to.
+
+10:06:12 --> 10:06:17
+P07: Correct that. So there's a few actions we might take here.
+
+10:06:17 --> 10:06:19
+P07: let's say we…
+
+10:06:19 --> 10:06:38
+P07: I'll actually run through the columns and just run through what every single one of them mean just as a quick run through. I think that ID is pretty self-explanatory. Location ID, for us, that's just the state or the province that they're in. FanDuel is just in the US and Canada, so we're in about 25 US states.
+
+10:06:38 --> 10:06:47
+P07: two Canadian provinces. Um, bet type just simply means what kind of bet it is, so you can have a single bet, which is just a bet with one.
+
+10:06:39 --> 10:06:40
+Researcher: Mmhm.
+
+10:06:47 --> 10:07:01
+P07: Um, event in it. Um, you can have a double, which is 2, triple, 3, and then I think from then on it just says accumulator, which is essentially 4, 4 plus, so that's what these, um, suggest here. Um…
+
+10:07:01 --> 10:07:06
+P07: Each account has a unique customer identifier.
+
+10:07:06 --> 10:07:08
+P07: Which comes through here, we don't have any…
+
+10:07:08 --> 10:07:18
+P07: like, personal information come through here. We… we aren't… we… we can't, um, for legal reasons, so everything has to come through in, like, in a unique identifier.
+
+10:07:18 --> 10:07:19
+P07: Um, so…
+
+10:07:19 --> 10:07:27
+P07: we also have what's called a customer nickname. So if we have a customer that is notable, um, for us, for any reason, whether they are…
+
+10:07:27 --> 10:07:41
+P07: particularly good at catching pricing errors, or the traders want to use them to improve their own pricing, we will add nicknames to them. That comes through in this column.
+
+10:07:41 --> 10:07:45
+P07: Do interrupt me if there's any of this that you already know and I don't need to go into.
+
+10:07:46 --> 10:07:48
+P07: A customer's take factor that…
+
+10:07:49 --> 10:07:54
+P07: decides that customers that limit. Um, so if you…
+
+10:07:54 --> 10:07:59
+P07: Open up a new account today with Paddy Power, Fanjo [FanDuel], or whoever.
+
+10:07:59 --> 10:08:02
+P07: You will have it at that limit. That's…
+
+10:08:02 --> 10:08:04
+P07: Estate Factor 1.
+
+10:08:04 --> 10:08:13
+P07: Um, if we… if we decide we want to take on more of your business, we might increase that to 2. That means that.
+
+10:08:13 --> 10:08:19
+P07: you will get double the default limit. So instead of a $500.
+
+10:08:19 --> 10:08:24
+P07: Betting [name] that's now going to be 1000.
+
+10:08:24 --> 10:08:29
+P07: As you can see here, we have a stick factor 50.
+
+10:08:29 --> 10:08:40
+P07: they're a… it would be a VIP on the FanDuel side, so that means that they can get 50 times the normal planning limit. It's obviously quite high, but because of that, we're quite comfortable with their business.
+
+10:08:40 --> 10:08:44
+P07: On the opposite side, then, we can decide if…
+
+10:08:44 --> 10:08:59
+P07: a customer… if a customer has business that isn't particularly profitable for the business, um, we can decide to limit that. So, you can see here, if you, like, 0.1, 0.05, um, 0.01.
+
+10:08:59 --> 10:09:04
+P07: That, again, works as a multiplier. So you could have a…
+
+10:09:04 --> 10:09:15
+P07: a customer at 0.01, that means that they're gonna get 1% of the normal, um, betting limit. And you can see here that their total is, like, 7… it's Canadian dollars, but $7, uh, $12.
+
+10:09:15 --> 10:09:21
+P07: It's quite low in comparison to the regular bedding.
+
+10:09:21 --> 10:09:23
+P07: Uh, [name].
+
+10:09:23 --> 10:09:25
+P07: Um…
+
+10:09:25 --> 10:09:31
+P07: we group customers together in liability groupings. This kind of gives you a quick.
+
+10:09:31 --> 10:09:32
+P07: um…
+
+10:09:33 --> 10:09:47
+P07: a quick and easy way of seeing what the customer is like without having to dive too deeply into them. So, you can see the most that we're seeing now are either, like, arbors, so they engage in what's called arbitrage betting, which is.
+
+10:09:47 --> 10:09:58
+P07: betting all sides of an outcome and guaranteeing yourself a profit. We have high risk, which means that they have high risk business.
+
+10:09:58 --> 10:10:02
+P07: to find you. Um, and then you have…
+
+10:10:02 --> 10:10:17
+P07: VIPs, Low Risk, Super Wholes, which is kind of like a super VIP. That just gives us a pretty clear identifier as to what the customer is like. I think customer bet count is pretty self-explanatory.
+
+10:10:17 --> 10:10:24
+P07: The max bets, that just tells us how much, what percentage of their max they're betting.
+
+10:10:24 --> 10:10:28
+P07: It's quite useful for us. If, uh…
+
+10:10:28 --> 10:10:36
+P07: if a VIP or low-risk customer is running close to their vetting limit, it's not great customer experience, it also means that we're leaving money.
+
+10:10:36 --> 10:10:43
+P07: Um, there's potential for additional revenue, um, so we would look at…
+
+10:10:43 --> 10:10:46
+P07: potentially increasing their stake factor.
+
+10:10:47 --> 10:10:59
+P07: Total stake, self explanatory. And the rest, I think, across here are pretty. Yeah, this is all just betting information from the competition to events, market and selection.
+
+10:10:59 --> 10:11:02
+P07: So, this gives us…
+
+10:11:02 --> 10:11:03
+P07: Pretty much…
+
+10:11:03 --> 10:11:08
+P07: This gives us a lot of what we want to know at that level.
+
+10:11:08 --> 10:11:10
+P07: So, there's a few actions…
+
+10:11:11 --> 10:11:14
+P07: we will take from here. Um…
+
+10:11:14 --> 10:11:17
+P07: The first one we might take is that if we see.
+
+10:11:17 --> 10:11:19
+P07: a loss of…
+
+10:11:19 --> 10:11:25
+P07: Um, restricted business, so that the customers are coming through and raised.
+
+10:11:25 --> 10:11:28
+P07: Um, up the stake factor column here.
+
+10:11:28 --> 10:11:31
+P07: We might pass that information on to trading. Um…
+
+10:11:31 --> 10:11:38
+P07: And the traders are the ones who manage the prices that come through in this column. So they might decide.
+
+10:11:38 --> 10:11:45
+P07: They should adjust their pricing from a risk point of view.
+
+10:11:45 --> 10:11:51
+P07: we are… we look to profile these customers. So, for example, um…
+
+10:11:52 --> 10:11:56
+P07: Let's say…
+
+10:11:58 --> 10:12:02
+P07: So this, for example, I'm going to stare at this for now.
+
+10:12:02 --> 10:12:03
+P07: Um…
+
+10:12:03 --> 10:12:11
+P07: So, um, this is a VIP. You can only stake back to one, but it's a VIP who's hitting, um…
+
+10:12:11 --> 10:12:16
+P07: 84% of its max, the 250 is because of an overlay model that we have.
+
+10:12:16 --> 10:12:18
+P07: Um…
+
+10:12:18 --> 10:12:23
+P07: So the first thing I'm going to look at here is their…
+
+10:12:23 --> 10:12:27
+P07: Sorry. Let me check.
+
+10:12:28 --> 10:12:29
+P07: I'm gonna click this one.
+
+10:12:30 --> 10:12:36
+P07: The first thing I'm going to do is I'm going to go into their Customer Risk UI page.
+
+10:12:36 --> 10:12:38
+P07: Here.
+
+10:12:38 --> 10:12:43
+P07: Um, just takes us directly to their… to their page. Um…
+
+10:12:43 --> 10:12:47
+P07: So this is the Customer Risk UI within the FanDuel Hub.
+
+10:12:45 --> 10:12:46
+Researcher: Mm-hmm.
+
+10:12:47 --> 10:12:49
+P07: um…
+
+10:12:49 --> 10:12:59
+P07: This gives us, quickly, like, we have the… we have this information in the monitor already, but it gives us our current state factor, the current liability group, the current BIR delay factor, so…
+
+10:13:00 --> 10:13:03
+P07: That the BIR delay factor is.
+
+10:13:03 --> 10:13:13
+P07: that decides how long it takes them to get bet on when an event is live. So, if you go to bet currently, um, and an event has started, let's say a soccer game is…
+
+10:13:13 --> 10:13:15
+P07: as…
+
+10:13:15 --> 10:13:16
+P07: It's half an hour.
+
+10:13:16 --> 10:13:21
+P07: Um, after a kickoff, um, you place a bet on it.
+
+10:13:21 --> 10:13:22
+P07: It might take…
+
+10:13:22 --> 10:13:33
+P07: anything from 3 to 8 seconds to confirm. Um, whereas if you place that before the event has started, it will be instant. The reason for that is that.
+
+10:13:24 --> 10:13:25
+Researcher: Okay.
+
+10:13:33 --> 10:13:34
+P07: um…
+
+10:13:34 --> 10:13:38
+P07: Everything is constantly changing when it matches live, so.
+
+10:13:38 --> 10:13:41
+P07: It's a safeguard to stop…
+
+10:13:41 --> 10:13:56
+P07: people from being able to take advantage of events happening that might change the prices very quickly. So, for example, like a goal would change the price in a soccer game very quickly.
+
+10:13:56 --> 10:13:58
+P07: Um…
+
+10:13:58 --> 10:14:02
+P07: So, we go in here, and we can see…
+
+10:14:02 --> 10:14:04
+P07: Thus.
+
+10:14:05 --> 10:14:14
+P07: the first thing we look at tends to be their customer metrics, so this gives us a view of their customer lifetime metrics. Um, so we can see…
+
+10:14:15 --> 10:14:20
+P07: They have a lot of vets, so it's a good sample for us to work off.
+
+10:14:20 --> 10:14:23
+P07: Their trading margin is strong.
+
+10:14:24 --> 10:14:25
+P07: There's not.
+
+10:14:25 --> 10:14:37
+P07: trade margin isn't the only thing we look at, um, but it is one. Um, and then we've other metrics, like their future expected margin, um, that's based off a number of inputs, um, that tries to predict.
+
+10:14:37 --> 10:14:41
+P07: what their business would be like in the future.
+
+10:14:42 --> 10:14:49
+P07: They're being intrinsic. That essentially just means how often they.
+
+10:14:49 --> 10:15:04
+P07: how often their bets align with those high-risk customers that we saw on the monitors earlier. Um, and then some other, like, how often are they hitting their limits, and what their usual average stake is, how much of their stake comes from those single bets.
+
+10:15:04 --> 10:15:15
+P07: Um, and how much of their sale comes from their plan. Um, we can also go into risk metrics here and get a breakdown. Um, so, you know, we can see what they were like in the last month completely.
+
+10:15:15 --> 10:15:18
+P07: Or we want to go back to.
+
+10:15:18 --> 10:15:22
+P07: Lifetime, we can also see what they're like on jokes.
+
+10:15:21 --> 10:15:30
+Researcher: Okay. So you basically look at all of this before you perform any action on the customer setting, like changing the BRI delay and all of that?
+
+10:15:22 --> 10:15:24
+P07: Tennis, for example.
+
+10:15:30 --> 10:15:31
+Researcher: Okay.
+
+10:15:31 --> 10:15:36
+P07: Yes, yeah, yeah, you want, yeah, so you want to look at…
+
+10:15:36 --> 10:15:43
+P07: You want to look at all their metrics, you want to look at the note that they already have, so these are notes that are left on.
+
+10:15:43 --> 10:15:49
+P07: on the customer by… by risk already, um, or trading. Um…
+
+10:15:49 --> 10:15:55
+P07: And this this just gives us this adds to the decision.
+
+10:15:56 --> 10:16:02
+P07: This gives us more confidence in the decision, because we know that the customer's already been, like, looked at, and the customer's already…
+
+10:16:02 --> 10:16:06
+P07: been evaluated even if their state factor hasn't been changed.
+
+10:16:06 --> 10:16:13
+P07: Um, so we might have a note in here, for example, from, let's say, from me or something that might say.
+
+10:16:13 --> 10:16:23
+P07: do not change the customer stake factor. We might have increased it for a reason, and we don't want someone else to go in and change it. There might be high-level VIP that are…
+
+10:16:23 --> 10:16:37
+P07: some some other exception. So we would have it. We would have that note in here, but also just we have commentary on certain bets like you can see.
+
+10:16:35 --> 10:16:36
+Researcher: No.
+
+10:16:38 --> 10:16:43
+P07: You can see [a colleague]'s already given commentary back in…
+
+10:16:43 --> 10:16:48
+P07: over a year ago now on on this and on this bike particularly.
+
+10:16:48 --> 10:16:49
+P07: Um…
+
+10:16:49 --> 10:16:51
+P07: So…
+
+10:16:51 --> 10:17:00
+P07: We also have automated models that might change the date factor and liability goes for us and that lands in here too.
+
+10:17:00 --> 10:17:12
+P07: Just in case we saw… just in case they were already at State Factory 2, we saw no reason why they… why they were to their customer notes. We would just check here, just to make sure that it was definitely an automated model. We could also check the… the audits here.
+
+10:17:12 --> 10:17:15
+P07: Um, we can also…
+
+10:17:15 --> 10:17:18
+P07: Check that we also do check their bed history as well.
+
+10:17:18 --> 10:17:22
+P07: Um, a big one for this is to try and check it.
+
+10:17:22 --> 10:17:24
+P07: Let's say we had a customer who…
+
+10:17:24 --> 10:17:28
+P07: Had a best that was.
+
+10:17:28 --> 10:17:33
+P07: a bit more, like, that was high risk. Um, and we wanted to try and make sure.
+
+10:17:33 --> 10:17:35
+P07: that it was…
+
+10:17:36 --> 10:17:37
+P07: um…
+
+10:17:38 --> 10:17:47
+P07: a coincidence or flows within their normal betting behaviors. We could also look at their bet history. It's not the only reason why we would look at their bet history. We could also look at.
+
+10:17:47 --> 10:17:50
+P07: If we look at this customer, for example.
+
+10:17:50 --> 10:17:53
+P07: Um, we can see…
+
+10:17:53 --> 10:18:02
+P07: We wouldn't just increase limits just based off one bet. This is the bet that we came across. Yeah, I think so.
+
+10:18:02 --> 10:18:13
+P07: So, what we would look at is we would look at… we would try to see if the customer is actually close to hitting their limits a lot, um, so we can see that this is all their business from this morning so far, and we have a lot of bets that are near.
+
+10:18:13 --> 10:18:18
+P07: or above that 100%, and we can see it in red. So…
+
+10:18:18 --> 10:18:27
+P07: This gives us more of an indication, and we can… we could go through their business here, and we can see all the information, um, and we can see whether or not.
+
+10:18:27 --> 10:18:34
+P07: This again adds to our decision making. So let's. Yep.
+
+10:18:29 --> 10:18:31
+Researcher: So…
+
+10:18:31 --> 10:18:41
+Researcher: Just one question on on the previous on the previous screen. What kind of information do you look at when you you go and analyze just to?
+
+10:18:42 --> 10:18:45
+Researcher: Or like what kind of information you look at?
+
+10:18:43 --> 10:18:45
+P07: Yep. Um…
+
+10:18:48 --> 10:18:51
+P07: Yeah, so, at the moment.
+
+10:18:51 --> 10:18:53
+P07: Like, we would look at…
+
+10:18:54 --> 10:19:05
+P07: So, there's two things. So, if the bet was placed before the event started, we would look at what's called the closing price, so that's the price at all.
+
+10:19:05 --> 10:19:15
+P07: for us, that is important, because that is when the prices are at its most efficient. Um, so if someone placed a bet, um, a week before an event.
+
+10:19:08 --> 10:19:10
+Researcher: Yep.
+
+10:19:15 --> 10:19:19
+P07: We could see whether or not they got.
+
+10:19:19 --> 10:19:24
+P07: what their expected value was off the bat just from that.
+
+10:19:24 --> 10:19:33
+P07: If it's in play, we want to see if there's any immediate price movement after the bet, because I was talking about how.
+
+10:19:33 --> 10:19:35
+P07: You know, you could be…
+
+10:19:36 --> 10:19:39
+P07: Uh, delays within…
+
+10:19:39 --> 10:19:43
+P07: Within an event that's live, and we could see if…
+
+10:19:44 --> 10:19:55
+P07: If a customer placed a bet just as a big event in play was happening before the odds had a chance to adjust, we should be able to see here, um, this price at off column is…
+
+10:19:55 --> 10:20:07
+P07: 5 seconds after bear placements in play. That should… it doesn't always, but that should give us an indication of whether or not they beat a significant price move. So that would be one of the… I think one of the bigger things we'd check.
+
+10:20:07 --> 10:20:17
+P07: We're also checking, like, if we're looking to up… in this example, if we're looking to up factor, if we're looking to increase the customer's take factor, um, we're looking to make sure that they are hitting limits.
+
+10:20:17 --> 10:20:19
+P07: loss.
+
+10:20:19 --> 10:20:20
+P07: Um…
+
+10:20:20 --> 10:20:25
+P07: So we can see… we look at the max spec column for that. We want to see that the…
+
+10:20:25 --> 10:20:30
+P07: That their betting history is pretty consistent, and it's not just one bet out.
+
+10:20:30 --> 10:20:38
+P07: They've, um, stakes much bigger than average. We could see their… we can go back and see their average bet anyways, but if we wanted to see…
+
+10:20:38 --> 10:20:44
+P07: sometimes accounts can… can change hands, so you might have a betting account, for example. I might…
+
+10:20:44 --> 10:20:49
+P07: you know, ask you to deposit into it, and I might start using it, because…
+
+10:20:49 --> 10:20:52
+P07: I'm stake factored already on my own account.
+
+10:20:52 --> 10:20:56
+P07: You might be — you could be able to see, okay, well, this account's betting.
+
+10:20:56 --> 10:21:00
+P07: I was betting four… I was betting four of your four daughters.
+
+10:21:00 --> 10:21:07
+P07: average, and all of a sudden, about 2,000. That's easy to see within a betting history here, and you can see.
+
+10:21:08 --> 10:21:11
+P07: Um, okay, well, they placed this, but…
+
+10:21:11 --> 10:21:17
+P07: Today, the last Better Place before this was three months ago.
+
+10:21:17 --> 10:21:18
+P07: So…
+
+10:21:19 --> 10:21:23
+P07: There is a few things.
+
+10:21:23 --> 10:21:28
+P07: You should be able to get a lot of that information from Risk Metrics and from…
+
+10:21:28 --> 10:21:35
+P07: aggregated views, but sometimes looking at the individual bets can be very useful as well.
+
+10:21:33 --> 10:21:35
+Researcher: Okay. Okay.
+
+10:21:36 --> 10:21:38
+Researcher: Makes sense.
+
+10:21:40 --> 10:21:42
+P07: Um…
+
+10:21:42 --> 10:21:44
+P07: If…
+
+10:21:44 --> 10:21:49
+P07: We decide here, okay, we want to increase this customer stick factor.
+
+10:21:49 --> 10:21:52
+P07: What we would do is we would…
+
+10:21:52 --> 10:21:54
+P07: Literally…
+
+10:21:54 --> 10:22:03
+P07: go from 1 to 2 here, and we have a, like, straight back to ladder, so we go 1, 2, 4, 8, 12, like, this is something that's…
+
+10:22:03 --> 10:22:12
+P07: we have internally in risk. Um, so the next step for us would be to, um, and we would change them to low risk. We make no adjustment to BIR factor.
+
+10:22:12 --> 10:22:15
+P07: Um, so what we do here, we…
+
+10:22:15 --> 10:22:20
+P07: Whatever change we make in one state, we just apply to all, um…
+
+10:22:21 --> 10:22:26
+P07: barring some exceptional circumstances. So we'll just apply changes here to all.
+
+10:22:26 --> 10:22:28
+P07: Save changes, and then…
+
+10:22:28 --> 10:22:33
+P07: We also would put, leave an account not saying what we did, so.
+
+10:22:33 --> 10:22:35
+P07: Customer.
+
+10:22:35 --> 10:22:37
+P07: My name is [name].
+
+10:22:39 --> 10:22:40
+P07: Bye.
+
+10:22:40 --> 10:22:42
+P07: um…
+
+10:22:50 --> 10:22:56
+P07: That just gives someone, if someone comes back next week, sees the account, wonders why they were increased to…
+
+10:22:56 --> 10:23:04
+P07: the effect of the increase or two. I've just given a clear indication in there as to why we've done that, and then save changes.
+
+10:23:04 --> 10:23:11
+P07: and submit to make sure that all goes through. I'm gonna leave that how it was and just see if someone else.
+
+10:23:11 --> 10:23:15
+P07: Set up in real time, but that is essentially how we would do that.
+
+10:23:15 --> 10:23:16
+P07: So that is…
+
+10:23:17 --> 10:23:19
+P07: We would do that.
+
+10:23:20 --> 10:23:31
+P07: I don't know how… I don't actually have to figure it out, but we do that, like, 40, 50 times… 40 to 100 times a day as a team, depending on… or more, probably, depending on the day, like…
+
+10:23:24 --> 10:23:26
+Researcher: Okay.
+
+10:23:31 --> 10:23:35
+P07: Some for me, I'm an I'm I'm now an NFL.
+
+10:23:35 --> 10:23:37
+P07: The Sundays.
+
+10:23:37 --> 10:23:40
+P07: That those figures can be much higher, advertising.
+
+10:23:38 --> 10:23:39
+Researcher: Okay.
+
+10:23:40 --> 10:23:53
+P07: And the number of like bet notes. So I see here that like none of these are actually, these are all customer notes. These are before the bet management UI. If I went into.
+
+10:23:55 --> 10:23:56
+P07: like that one.
+
+10:24:05 --> 10:24:15
+P07: Okay, so this customer has what's called a bet note, so we have customer notes and we have bet notes. Customer notes we leave on the account, they are to describe.
+
+10:24:15 --> 10:24:21
+P07: thoughts and opinions on the account themselves. We also have bet notes.
+
+10:24:16 --> 10:24:17
+Researcher: Mmhm.
+
+10:24:21 --> 10:24:23
+P07: So, this…
+
+10:24:23 --> 10:24:30
+P07: If we add here, this attaches to the actual deck themselves, so it gives context for the best.
+
+10:24:30 --> 10:24:41
+P07: So, [a colleague] left this comment here. Um, it gives context to… to this bet, so if we want to go back and we want to see their business, we don't have to go through and try and find…
+
+10:24:41 --> 10:24:46
+P07: Um, the method they're referring to, it's easy… it's easily, um…
+
+10:24:46 --> 10:24:49
+P07: Denote it here, and we have a link to it.
+
+10:24:46 --> 10:24:50
+Researcher: Yeah, it has a .
+
+10:24:49 --> 10:24:51
+P07: There's a problem, yeah.
+
+10:24:51 --> 10:24:57
+Researcher: No, I was saying that it has, like, a summary there. It also… but yeah.
+
+10:24:52 --> 10:24:54
+P07: I'm gonna go ahead.
+
+10:24:57 --> 10:24:58
+P07: Yep.
+
+10:24:59 --> 10:25:10
+P07: Yeah, yeah, and, like, we can see there's actually a pretty good example of, like, a customer's journey of how they've been increased to 2 and 4, and the reasonings, like, if I come back on this customer.
+
+10:25:10 --> 10:25:13
+P07: I can see exactly…
+
+10:25:14 --> 10:25:19
+P07: what the thought process was from the beginning change. So for me especially.
+
+10:25:19 --> 10:25:23
+P07: if, like, me or someone else in the Risk and Leadership comes back, and…
+
+10:25:24 --> 10:25:33
+P07: Um, let's say, like, we do make incorrect decisions on stake factors, um, we can go back and we can go into a customer's page and we can see exactly.
+
+10:25:33 --> 10:25:48
+P07: what the decision was, what the reasoning for the decision was, and we can use this for feedback and for training as well. So it's really good to have all this information as opposed to in previous iterations. The way we used to do it, it could have been quite difficult to find.
+
+10:25:46 --> 10:25:47
+Researcher: Oh.
+
+10:25:48 --> 10:25:50
+P07: Um…
+
+10:25:48 --> 10:25:56
+Researcher: I just have a question about this tasking specifically. How long does it take for you to do this kind of changes?
+
+10:26:00 --> 10:26:02
+P07: If…
+
+10:26:03 --> 10:26:04
+P07: It does.
+
+10:26:05 --> 10:26:08
+P07: Depends, I'd say.
+
+10:26:08 --> 10:26:09
+P07: Usually.
+
+10:26:10 --> 10:26:14
+P07: I would say 3 to 4.
+
+10:26:15 --> 10:26:24
+P07: Minutes. There are some that are… it can depend on the customer. Um, like, some customers are easier decisions than others.
+
+10:26:24 --> 10:26:25
+P07: Um…
+
+10:26:27 --> 10:26:30
+P07: And some of those trickier…
+
+10:26:30 --> 10:26:36
+P07: customers might take longer. That's not because of the tooling as such, that's more because of.
+
+10:26:36 --> 10:26:37
+P07: We have to…
+
+10:26:38 --> 10:26:49
+P07: we have to go through more of their, like, pet history, or we have to check out other UIs to get more information on them. Like, I'll actually show you another one here. Um, so I would say, on average, it would be, like.
+
+10:26:49 --> 10:27:03
+P07: 2 to 4 minutes, um, but there are some that will take longer, and some that will be shorter, just because of the nature of the customer themselves. But I can show you as well, like, what we might do if we… if we're uncertain on a decision with a customer. We… we also have, um…
+
+10:27:03 --> 10:27:07
+P07: a UI called GeoComply. Um…
+
+10:27:07 --> 10:27:13
+P07: This gives us geolocation information.
+
+10:27:24 --> 10:27:30
+P07: So I am going to take this around on customer here.
+
+10:27:30 --> 10:27:32
+P07: Okay, wonderful.
+
+10:27:55 --> 10:27:58
+P07: Um, so this allows us to see…
+
+10:27:58 --> 10:28:10
+P07: customer geolocation and device information. Um, so, I'm gonna put in an ID here. Um, this is an account within New Jersey and New York. Um…
+
+10:28:10 --> 10:28:14
+P07: So we sometimes use this as well to… I talk about, like, how potentially…
+
+10:28:14 --> 10:28:17
+P07: Accounts can change hands, or, um…
+
+10:28:18 --> 10:28:28
+P07: accounts can change, uh, betting behaviour, betting patterns. And if we want to confirm… a lot of the time, we can see stuff through betting history, but we also want to confirm, um.
+
+10:28:29 --> 10:28:37
+P07: our thought process. We can also look at, so this gives us all.
+
+10:28:36 --> 10:28:38
+Researcher: Oh, okay.
+
+10:28:37 --> 10:28:39
+P07: So we can see…
+
+10:28:39 --> 10:28:43
+P07: Oh, is it? Let me zoom in here. That's fine.
+
+10:28:45 --> 10:28:48
+P07: Okay, so this, this accounts…
+
+10:28:49 --> 10:28:57
+P07: I'm just going to pull it all the way back. This gives us only the last year, but this gives us all their transactions.
+
+10:28:57 --> 10:29:02
+P07: So this shows that they were, this shows.
+
+10:29:02 --> 10:29:11
+P07: Like, we know here from… they're active in New Jersey and New York, we can see where they're active exactly, um… but this can get… this gives us exactly where they…
+
+10:29:12 --> 10:29:26
+P07: largely located from. Um, obviously, because it's New York, and so they're moving around, they've got the… and they're logging in from different places, that's not necessarily in a separate, like, but if we had someone that was.
+
+10:29:26 --> 10:29:36
+P07: Locating from one town for a year, and all of a sudden, we saw a change in their business, and we go in and we see, at that date.
+
+10:29:36 --> 10:29:37
+P07: We identified this.
+
+10:29:37 --> 10:29:41
+P07: They moved to a different town 3 hours away.
+
+10:29:41 --> 10:29:48
+P07: That… it can happen, you could move house, but also that is more likely to be you…
+
+10:29:48 --> 10:29:53
+P07: giving your account to somebody else to use. Um…
+
+10:29:53 --> 10:29:58
+P07: We can also see their device history as well, so we can see if they've added.
+
+10:29:58 --> 10:30:06
+P07: devices, when they've added devices, when they were first seen, when they were last seen, so…
+
+10:30:06 --> 10:30:08
+P07: For example, like we can see here.
+
+10:30:09 --> 10:30:13
+P07: They've had a lot of different devices on this, so they've had an iPhone.
+
+10:30:13 --> 10:30:19
+P07: an iPad, an iPhone, an iPhone, a Mac laptop, and an iPhone 8. Um…
+
+10:30:19 --> 10:30:20
+P07: So…
+
+10:30:20 --> 10:30:24
+P07: If we were coming back to this on the 20th of April, um…
+
+10:30:24 --> 10:30:26
+P07: We would see that.
+
+10:30:27 --> 10:30:36
+P07: they had these two devices at the time, and all of a sudden added a new phone and a new laptop. Um…
+
+10:30:36 --> 10:30:41
+P07: That, again, in itself, not a reason to…
+
+10:30:41 --> 10:30:48
+P07: to make any decisions, but it just, for risk, it's just we're having as much information to make these decisions as possible.
+
+10:30:48 --> 10:30:53
+P07: Um, and we can also go into anti-fraud, and this allows us the, um…
+
+10:30:53 --> 10:30:55
+P07: Wear those.
+
+10:30:55 --> 10:30:59
+P07: Exactly, the device information and where they're linked to, so…
+
+10:31:00 --> 10:31:02
+P07: Sorry.
+
+10:31:02 --> 10:31:07
+P07: this one. So, if I want to see this.
+
+10:31:07 --> 10:31:09
+P07: This phone, for example.
+
+10:31:09 --> 10:31:13
+P07: We can see that they are linked to this account here.
+
+10:31:13 --> 10:31:17
+P07: Um, I can take that count, I can see…
+
+10:31:18 --> 10:31:25
+P07: If there's… if there's any action on that account, there actually isn't. But if I went to, let's say…
+
+10:31:25 --> 10:31:26
+P07: another…
+
+10:31:28 --> 10:31:30
+P07: Another account here.
+
+10:31:30 --> 10:31:34
+P07: They're actually black and I'm not sure why.
+
+10:31:36 --> 10:31:47
+P07: Essentially, I can just see if there was any… if this was a new account, and if there was any account in that that they were linked to by a device that were already stake-factored.
+
+10:31:47 --> 10:31:50
+P07: That makes the decision a lot quicker.
+
+10:31:50 --> 10:31:58
+P07: For us, we can stake factory accounts quicker without having to get a sample of their bets to make a decision off.
+
+10:31:58 --> 10:32:01
+P07: Um, so that's just… that can be just an extra…
+
+10:32:01 --> 10:32:08
+P07: If we're still unsure on a customer, that can give us more clarity as to what the right state factor decision can be.
+
+10:32:10 --> 10:32:11
+Researcher: Mm-hmm.
+
+10:32:10 --> 10:32:12
+P07: Does that make sense?
+
+10:32:13 --> 10:32:15
+P07: Perfect. Um…
+
+10:32:16 --> 10:32:18
+P07: Okay.
+
+10:32:24 --> 10:32:38
+Researcher: Right now, because the teams are together, Risk and Trading, do you still do the task like this, or are you able to also change anything else, or making other decisions without just sending to someone more specialized in training?
+
+10:32:40 --> 10:32:42
+P07: Um…
+
+10:32:42 --> 10:32:46
+P07: At the moment, it is still pretty…
+
+10:32:46 --> 10:32:50
+P07: Separate. We're working on bringing it together.
+
+10:32:51 --> 10:32:53
+P07: we still…
+
+10:32:53 --> 10:33:03
+P07: The trading teams look at the same betting monitors, so they also have access to this best team, so they're not reliant on us to send them this information.
+
+10:33:03 --> 10:33:06
+P07: But at the moment, we're not.
+
+10:33:06 --> 10:33:13
+P07: doing the customer profiling with also price management at the moment. That's gonna come in, like, the next…
+
+10:33:14 --> 10:33:21
+P07: 3 weeks to a month, just because with NFL being in season, we're taking it a bit slower. Um…
+
+10:33:21 --> 10:33:32
+P07: There's some teams that are doing that. At the moment, we have still separated a lot of the risk and trading tasks.
+
+10:33:33 --> 10:33:41
+P07: But, but it won't be, it won't be long before that does, that does change. And essentially it's just going to be one risk and training team.
+
+10:33:38 --> 10:33:40
+Researcher: Okay.
+
+10:34:09 --> 10:34:14
+P07: So, that is… look, there's probably more I could go into here, but that is…
+
+10:34:14 --> 10:34:17
+P07: The intro into, um, customer…
+
+10:34:18 --> 10:34:21
+P07: Uh, bet and bet management. Um…
+
+10:34:23 --> 10:34:29
+P07: You, you, we got, it's a pretty quiet morning, so it's hard to like really see a lot, but.
+
+10:34:29 --> 10:34:36
+P07: These are the betting models that we use, and this is where we take a lot of our information.
+
+10:34:36 --> 10:34:45
+P07: We also have the Global Alert Monitor open at all times as well within GTT Hub.
+
+10:34:43 --> 10:34:44
+Researcher: Mm-hmm.
+
+10:34:45 --> 10:34:50
+P07: Um, this is gonna be really quiet. We mightn't even get an alert from trade because of the time of morning.
+
+10:34:50 --> 10:34:52
+P07: Um, it's still…
+
+10:34:52 --> 10:34:58
+P07: Half five in New York in the morning, so it's going to be quiet. Um…
+
+10:34:58 --> 10:34:59
+P07: this…
+
+10:35:00 --> 10:35:03
+P07: aggregates.
+
+10:35:03 --> 10:35:12
+P07: the best stream, and gives us alerting based off betting patterns. So, we get our liability alerts through here.
+
+10:35:10 --> 10:35:11
+Researcher: Yep.
+
+10:35:13 --> 10:35:14
+P07: Um…
+
+10:35:14 --> 10:35:18
+P07: Again, it's tricky to really describe.
+
+10:35:18 --> 10:35:23
+P07: In real… in real time, because we mightn't even have one to… to, um…
+
+10:35:23 --> 10:35:24
+P07: Action.
+
+10:35:24 --> 10:35:25
+P07: Cool.
+
+10:35:26 --> 10:35:28
+P07: We have, um…
+
+10:35:28 --> 10:35:39
+P07: if we have, like, a cluster of best that meets a criteria, um, alert criteria, an alert will come through here. We need to… to claim it. Um…
+
+10:35:39 --> 10:35:44
+P07: And we've actions to take off that. So again, that can be the same thing as.
+
+10:35:44 --> 10:35:49
+P07: profiling the customers within that cluster. It could be passing that information on to trading.
+
+10:35:49 --> 10:35:50
+P07: Um…
+
+10:35:51 --> 10:35:52
+P07: Yes.
+
+10:35:52 --> 10:35:54
+P07: Could also be…
+
+10:35:55 --> 10:35:58
+P07: Sorry, they're the two main ones. We also have…
+
+10:35:58 --> 10:36:03
+P07: liability alerts, so I kind of didn't touch on it here, but we also risk.
+
+10:36:03 --> 10:36:16
+P07: I have a big hand in one of the big tasks is liability management. The three core tools for this are the Global Alert Monitor, the Global Liability Hub.
+
+10:36:16 --> 10:36:17
+P07: um…
+
+10:36:18 --> 10:36:20
+P07: And liability engine.
+
+10:36:20 --> 10:36:21
+P07: Um…
+
+10:36:22 --> 10:36:26
+Researcher: Do you usually have them open at all times?
+
+10:36:26 --> 10:36:36
+P07: I do, yeah, I do, yes, yeah, yeah. Obviously, I've just got to use my screen here, it's tough to show perfectly, but yeah, I would always have that.
+
+10:36:31 --> 10:36:33
+Researcher: Yeah.
+
+10:36:37 --> 10:36:39
+P07: Hold it up.
+
+10:36:39 --> 10:36:47
+P07: My usual in a usual setup for me anyways. Obviously, it can depend on the on the shift, but for me, I would also have monitors open.
+
+10:36:47 --> 10:36:50
+P07: Um, I don't have cam open, I don't always have.
+
+10:36:50 --> 10:36:54
+P07: Um, liability engine and liability…
+
+10:36:54 --> 10:37:00
+P07: and Liabilities Hub, um, are open, they might just be in, like, tabs that I click into, but…
+
+10:37:00 --> 10:37:06
+P07: The monitors and GAM are always in clear sight.
+
+10:37:06 --> 10:37:08
+P07: um…
+
+10:37:08 --> 10:37:09
+P07: again.
+
+10:37:09 --> 10:37:21
+P07: not the greatest time of the day to show you this, but I'll go into this, the liability, um, liability viewer. So, for me, I've just got NFL open here, just because that's my, that's my remit, but…
+
+10:37:21 --> 10:37:22
+P07: Um…
+
+10:37:23 --> 10:37:37
+P07: this… this just gives us a… this doesn't alert us anything at the… at the time, this is just self-serve, so we go in and we check our biggest liabilities. So, I can… I can go through from two different VET types, so singles.
+
+10:37:37 --> 10:37:43
+P07: Multis, that just parallels with no FGP. FGP…
+
+10:37:43 --> 10:37:47
+P07: STP+ and OBP.
+
+10:37:47 --> 10:37:49
+P07: Um, so…
+
+10:37:49 --> 10:38:01
+P07: for example here, like, we should have a lot of documentation on this, but if I come in as a risk manager and I want to see what our biggest liabilities are on, um, I'll come into these pages.
+
+10:38:01 --> 10:38:03
+P07: So, for example.
+
+10:38:03 --> 10:38:11
+P07: The, the number, the numbers are a little higher than you perceive them. You do get used to them as time goes on, but this, this exact, um.
+
+10:38:12 --> 10:38:19
+P07: parlay of three selections, if they were to all click, we would be paying out.
+
+10:38:20 --> 10:38:23
+P07: 210 million, um…
+
+10:38:23 --> 10:38:25
+P07: Got it.
+
+10:38:25 --> 10:38:26
+P07: So…
+
+10:38:27 --> 10:38:28
+P07: this…
+
+10:38:28 --> 10:38:40
+P07: So what Risk are doing here is Risk are making sure that we have communicated this. So I'll show you here now. This, we get alerts from.
+
+10:38:40 --> 10:38:48
+P07: We don't get alerts in this, but we get alerts from this that hit into camp, so we have different rules set up, so we would have gotten an alert for this exact…
+
+10:38:48 --> 10:38:54
+P07: Parlay at 50 million, 100 million, potentially even 150 million.
+
+10:38:54 --> 10:38:56
+P07: where we…
+
+10:38:56 --> 10:39:09
+P07: we have to update… we have 6 certain actions based off each alert. Now, that's not something that we have to… to know off the top of our head, the alert will tell us, so it could be send an email out, so I'll show you here now.
+
+10:39:09 --> 10:39:10
+P07: Um, but.
+
+10:39:12 --> 10:39:23
+P07: So, for example, here, um, [a colleague], um, just sent out this email, um, saying that it's actually this exact… yeah, it's this exact one, um…
+
+10:39:23 --> 10:39:25
+P07: saying…
+
+10:39:25 --> 10:39:32
+P07: that it's now at 100 million, so there hasn't been a liability alert actually since 100 million.
+
+10:39:32 --> 10:39:33
+P07: Um…
+
+10:39:33 --> 10:39:41
+P07: This is just so if leadership comes across, they are aware that they've reached 100 million.
+
+10:39:41 --> 10:39:43
+P07: About 24 hours ago.
+
+10:39:44 --> 10:39:51
+P07: Um, and all the information that they would need. So the amount of bets, the amount that's taken currently, what were the current odds.
+
+10:39:51 --> 10:39:53
+P07: The macro topographs.
+
+10:39:53 --> 10:40:00
+P07: And what's really important for them is also the true prices because they want to know that we're taking enough.
+
+10:40:00 --> 10:40:05
+P07: Um, expected margin, especially when it gets to 200, 250, um…
+
+10:40:05 --> 10:40:10
+P07: There's gonna be a time where this type of…
+
+10:40:10 --> 10:40:19
+P07: Large liability wins. We want to make sure that we're on the right side of it and that we're taking as much margin as possible.
+
+10:40:19 --> 10:40:26
+P07: Um, because we're taking a massive… we're taking… not taking a massive risk, but we're taking, obviously, um…
+
+10:40:26 --> 10:40:29
+P07: A lot of exposure on.
+
+10:40:30 --> 10:40:31
+P07: So…
+
+10:40:33 --> 10:40:37
+P07: We're just making sure that we're… that we're at the right, um…
+
+10:40:38 --> 10:40:42
+P07: So there's no… there's no surprises here. Um…
+
+10:40:42 --> 10:40:43
+P07: We can't.
+
+10:40:44 --> 10:40:50
+P07: really control where the liability is gonna come. We can do things to.
+
+10:40:50 --> 10:41:02
+P07: control it, which I will go through in a bit, but the main thing we're doing here is that we're making sure that this is all communicated to our leadership, um, through those… through those emails, or, for example, I might go in and I… if I check, I might just…
+
+10:41:02 --> 10:41:04
+P07: Slack DM.
+
+10:41:04 --> 10:41:10
+P07: Um, some of our leaders, just to make sure that they're aware, so they can communicate it themselves to the right people. Again, just, this is…
+
+10:41:10 --> 10:41:13
+P07: If this clicked on Monday.
+
+10:41:13 --> 10:41:14
+P07: For us.
+
+10:41:14 --> 10:41:26
+P07: the wor… or if this… if this won on Sunday, the worst thing that could happen for us is that on Monday, um, leadership woke up, and they did not know about this, and they saw that we lost $250 million.
+
+10:41:26 --> 10:41:37
+P07: on something that they weren't aware was there. Obviously, I don't know how happy they'd be regardless, but at least we've done our job if they know about it.
+
+10:41:35 --> 10:41:36
+Researcher: Okay.
+
+10:41:37 --> 10:41:38
+P07: Um…
+
+10:41:40 --> 10:41:41
+P07: So, yeah.
+
+10:41:41 --> 10:41:46
+P07: I don't know if I'd have a job, but at least I've done it up until then.
+
+10:41:47 --> 10:41:48
+P07: Um…
+
+10:41:48 --> 10:41:50
+P07: So, yeah, so…
+
+10:41:51 --> 10:41:53
+P07: This is… this is…
+
+10:41:54 --> 10:42:09
+P07: Okay, like we have information here. It's tricky because I'm sure much of you preferred like the Parlay ID or the Liability ID, but each combination has a Liability ID. That's what we use to identify.
+
+10:42:09 --> 10:42:18
+P07: this exact combination of three selections, um, which we can then go into the liability engine tool to, um…
+
+10:42:19 --> 10:42:21
+P07: Manage.
+
+10:42:21 --> 10:42:24
+Researcher: Oh, okay, that's good. Okay.
+
+10:42:21 --> 10:42:24
+P07: So, there's actually no way of…
+
+10:42:24 --> 10:42:25
+P07: On that.
+
+10:42:25 --> 10:42:32
+P07: there's no way of getting the Parley ID within the Liability Hub. Um, if we got… if we got, uh…
+
+10:42:32 --> 10:42:44
+P07: a, um, alert from Liability Engine in GAM that would have it, but if… that we need that, obviously, to alert at the time, we can't go back and… and…
+
+10:42:44 --> 10:43:00
+P07: and claim it, um, after the fact. The only… the only avenue we have, um, is through, like, a Slack channel, which, like, it isn't great, but it's the best thing we have. So, this, um, liability engine notifications, so, like, usually what we do is, like, I'll take a…
+
+10:43:01 --> 10:43:03
+P07: uh…
+
+10:43:04 --> 10:43:09
+P07: One of the selection names here. Nope, that might work.
+
+10:43:12 --> 10:43:17
+P07: Either selection name or even the selection ramp ID actually didn't work as well.
+
+10:43:18 --> 10:43:24
+P07: We can see here that this is the liability ID. This isn't perfect and it's not.
+
+10:43:24 --> 10:43:33
+P07: really stable, because it only goes into that Slack channel if the combination hits 50 million. Like, we might have combinations at a much lower price point, like.
+
+10:43:33 --> 10:43:44
+P07: The total price here is nearly 10,000 to 1. If we had a liability grow at something that was 20 to 1, you would need…
+
+10:43:45 --> 10:43:53
+P07: why you'd need, um, 10 million in stakes to reach 200 million liability. That's obviously a lot trickier, so…
+
+10:43:53 --> 10:44:02
+P07: Um, it might be a lot trickier for that to get to 50 million, so the only, like, the only other way we have is a brute force, um.
+
+10:44:03 --> 10:44:13
+P07: like ChatGPT prompt, where we have to get all the individual market and selection ramp IDs, and it creates the Parley ID from that.
+
+10:44:13 --> 10:44:24
+P07: Which we wanted, obviously, it takes about 3 or 4 minutes to actually get, well, more probably, 4 or 5 minutes to actually get them all, um, and put them into the prompt and get the ID, um…
+
+10:44:24 --> 10:44:28
+P07: So that required like that obviously required work. So.
+
+10:44:28 --> 10:44:30
+P07: We usually…
+
+10:44:30 --> 10:44:36
+P07: Unless we have to, don't do that. I think it would just be really handy to just have.
+
+10:44:36 --> 10:44:40
+P07: every single Parley ID available to us.
+
+10:44:40 --> 10:44:45
+P07: On demand, because it's always the same formula. But anyway, so…
+
+10:44:45 --> 10:44:56
+P07: I have the parallel ID from the Slack channel anyways, at least for large, large liabilities, we can get it through there. Um, so if I put in the liability ID into… I'm in the liability engine UI tool now.
+
+10:44:53 --> 10:44:55
+Researcher: Mm-hmm.
+
+10:44:56 --> 10:44:58
+P07: This is what it defines you about.
+
+10:44:58 --> 10:44:59
+P07: Um…
+
+10:44:59 --> 10:45:03
+P07: This gives me the information on…
+
+10:45:03 --> 10:45:04
+P07: Das.
+
+10:45:06 --> 10:45:11
+P07: Um, that we have currently. So what this means is that… sorry.
+
+10:45:12 --> 10:45:26
+P07: What this means is that this isn't going to alert again for us through Liability Engine. There might be some internal GAM alerts, but through Liability Engine, this isn't going to alert for us again until it reaches 250 million liability.
+
+10:45:23 --> 10:45:25
+Researcher: Oh, okay.
+
+10:45:27 --> 10:45:33
+P07: Um, and the suspension means it won't suspend until 350 million.
+
+10:45:33 --> 10:45:40
+P07: If I go through a lot of liabilities here, the highest number you will very likely see is 350 million.
+
+10:45:40 --> 10:45:42
+P07: The reason for that is that is a…
+
+10:45:43 --> 10:45:51
+P07: Uh, that is an agreement with the… with EXCO, um, leadership in Flutter, um, to not exceed $350 million, so…
+
+10:45:52 --> 10:45:58
+P07: Like, we… we only… we only breach that unless we have agreements from them, which…
+
+10:45:58 --> 10:46:08
+P07: we get through our BP. So we don't go above 200. You won't see any many at all, two, three, above 250 million here.
+
+10:46:08 --> 10:46:14
+P07: For the most part, NFL, we don't want these suspending, so what I mean by suspend is that.
+
+10:46:14 --> 10:46:16
+P07: This exact…
+
+10:46:16 --> 10:46:18
+P07: Um…
+
+10:46:18 --> 10:46:25
+P07: tree selection combination. If I go… if I try to build that parallel in… on my app.
+
+10:46:26 --> 10:46:32
+P07: it would just not let me bet it. It would give me a max wager of $0.
+
+10:46:32 --> 10:46:36
+P07: Um… now, that only applies to this exact…
+
+10:46:36 --> 10:46:41
+P07: tree selection parallel. I could use those tree selections and add in.
+
+10:46:41 --> 10:46:50
+P07: any other… any other leg, and it would just treat it as a completely different parallel ID, liability ID, and it would allow me to bet it, but this is just…
+
+10:46:50 --> 10:46:54
+P07: For that. So, we do want to… we don't like…
+
+10:46:55 --> 10:47:00
+P07: Content suspending, it's a poor customer experience. Obviously, we have to…
+
+10:47:00 --> 10:47:02
+P07: to keep our agreements with leadership.
+
+10:47:03 --> 10:47:06
+P07: But we can… but that means we can also…
+
+10:47:06 --> 10:47:21
+P07: take action to control liability. So the first thing we… the first thing we do from the jump is we will send… when we get a first… when we get our first notable liability alert through GAM, I'm gonna go back and see if it's in here… nope. Um…
+
+10:47:21 --> 10:47:24
+P07: We will notify trading, and…
+
+10:47:25 --> 10:47:35
+P07: Um, again, this is probably going to, like, change as the months go on, and this becomes a lot more, um, brought in together, but at the moment, we will notify trading, and they will…
+
+10:47:35 --> 10:47:50
+P07: Um, take a look at pricing, uh, make sure that they're happy with the, with the prices, uh, in, in the parlay, um, and make adjustments where they need to. Um, there, and there'll also be times where.
+
+10:47:50 --> 10:47:58
+P07: we see that the liability is growing quite high, and they will just make adjustments to pricing, regardless. Um, the lower the price.
+
+10:47:58 --> 10:48:01
+P07: The more stick he needs to.
+
+10:48:01 --> 10:48:02
+P07: uh…
+
+10:48:02 --> 10:48:06
+P07: get that liability growth, so you're going to slow liability growth that way.
+
+10:48:06 --> 10:48:21
+P07: Um, and we can also implement what's called a max stake. Um, so here we have a max stake of $1, which means that any customer, regardless of stake factor, if they build the exact tree selection, um, combination on.
+
+10:48:21 --> 10:48:25
+P07: And Fangio [FanDuel], the max weighted they'll get is $1.
+
+10:48:25 --> 10:48:28
+P07: This is a pretty.
+
+10:48:29 --> 10:48:33
+P07: hard… a strong step to take. Um…
+
+10:48:33 --> 10:48:43
+P07: But for us, we kind of have to take these steps in order to make sure that we stay under the 350 for as long as possible, because our goal is to…
+
+10:48:43 --> 10:48:48
+P07: If we have to spend it that as many customers, unique customers have debt.
+
+10:48:48 --> 10:48:50
+P07: as as possible.
+
+10:48:50 --> 10:48:56
+P07: Um, so they're… they're the two. Price management and, uh…
+
+10:48:57 --> 10:49:00
+P07: Stake management are to.
+
+10:49:00 --> 10:49:02
+P07: ways that we would…
+
+10:49:03 --> 10:49:06
+P07: manage liabilities. So…
+
+10:49:06 --> 10:49:15
+P07: Again, the biggest thing is that we can't control whether or not this is gonna win or not. We don't know what's gonna happen on the football field.
+
+10:49:15 --> 10:49:18
+P07: All we can do, if we can…
+
+10:49:18 --> 10:49:26
+P07: communicate about liabilities, and we can manage them to the best of our ability to make sure that if it does hit, we've done everything we can to lower.
+
+10:49:27 --> 10:49:31
+P07: or lessen the impact of the exposure.
+
+10:49:31 --> 10:49:37
+P07: Um, and that we've provided the best customer, um, experience as well to our… to our customer base.
+
+10:49:36 --> 10:49:43
+Researcher: Do you have… When you receive an alert, do you have, like, a time limit to act on it and…
+
+10:49:38 --> 10:49:41
+P07: Is there any? Yeah.
+
+10:49:43 --> 10:49:45
+Researcher: or not.
+
+10:49:46 --> 10:49:53
+P07: So, no, um, we have KPIs, um, that…
+
+10:49:53 --> 10:50:11
+P07: we have time to claim, um, alerts, but we don't have anything that makes them auto-disappear. Um, we wouldn't personally, like, want that, but we have… we do want these to be actioned, because a lot changes in real time. We want them to be actioned as quickly as possible, so we do have KPIs within the.
+
+10:50:11 --> 10:50:26
+P07: the old Risk Ops team, and now the trading, um… now the trading pillar, um, on time to… to claim these alerts. Not time to action, um, there's two… two separate things there. Again, I'm gonna… I'm just gonna check back and see if there's an alert, just so I can show you. Nope.
+
+10:50:23 --> 10:50:34
+Researcher: So that's how you distribute them, you just basically go there and claim. Do you have, like, a norm for people to claim it, or is, like, anyone can just, like, from the Risk team claim it?
+
+10:50:26 --> 10:50:27
+P07: um…
+
+10:50:30 --> 10:50:32
+P07: Yeah.
+
+10:50:36 --> 10:50:51
+P07: So anyone can. There's no special permission or anything. Actually, there's one that's not my team, but I'll show you just how it works. So this is not my team. I'm not going to actually action it, but I'm going to show you literally just how it works so we can claim.
+
+10:50:49 --> 10:50:51
+Researcher: Mm-hmm.
+
+10:50:51 --> 10:50:52
+P07: Here.
+
+10:50:52 --> 10:50:55
+P07: I press that claim button, um…
+
+10:50:55 --> 10:50:57
+P07: We have…
+
+10:50:57 --> 10:51:05
+P07: So every alert needs a comment. So we would either, we'd give one of these comments.
+
+10:51:05 --> 10:51:15
+P07: responses, and then we'd add a comment to it. So, let's just say it was a liability alert. Um, we could say liability escalated, we could say…
+
+10:51:09 --> 10:51:10
+Researcher: Mmhm.
+
+10:51:15 --> 10:51:16
+P07: Oh.
+
+10:51:17 --> 10:51:18
+P07: I don't know.
+
+10:51:20 --> 10:51:21
+P07: routing…
+
+10:51:22 --> 10:51:32
+P07: And I just give, you know, I just give the information out of that. And then we'd go save, you know, thumbs up, thumbs down, depending on whether or not the alert was useful to us or not.
+
+10:51:29 --> 10:51:30
+Researcher: Okay.
+
+10:51:32 --> 10:51:35
+P07: Price and transformation, then use that in their metrics to…
+
+10:51:34 --> 10:51:36
+Researcher: Mmhm.
+
+10:51:35 --> 10:51:39
+P07: Make the alerts more efficient. And then we…
+
+10:51:39 --> 10:51:48
+P07: either save one way or the other, and then… that's the different thing. So the claim… the claim time is when I actually claim the alert. The action time would be when I…
+
+10:51:48 --> 10:51:50
+Researcher: Access.
+
+10:51:48 --> 10:51:51
+P07: dismiss this. I'm going to…
+
+10:51:51 --> 10:52:02
+P07: release and bring that back. But that's just exactly how… that's exactly how it works. Um, that's one of the fraud ops that are… so. Um, what we are working on, um, is because we've gone into…
+
+10:52:02 --> 10:52:15
+P07: pillars, um, so I mentioned I'm part of the NFL pillar now. We're working on getting the alert split out into different sports sets, because that's, like, one thing you're saying there about, like, can anyone claim it? Like, if you're sitting here, anyone can't claim it?
+
+10:52:15 --> 10:52:18
+P07: But what's slowing us down a bit is that…
+
+10:52:18 --> 10:52:21
+P07: If you have someone on the baseball team.
+
+10:52:21 --> 10:52:37
+P07: and a few alerts come through. They have to click through and see whether or not it's baseball, football, or anything that can slow things down. Um, so we're working on getting them split out into certain… into desks, which will make it more efficient, but we just have, um, a bit of work to do on…
+
+10:52:37 --> 10:52:52
+P07: the alerts that come from anomaly detection and GRAC, uh, to actually land into the right desk. They're all landing into this generic risk management desk at the moment. So, yeah, that's, uh, that's a piece of work that has to be done yet, but that is… the plan is that, like, if.
+
+10:52:43 --> 10:52:44
+Researcher: Oh, okay.
+
+10:52:52 --> 10:53:00
+P07: you are on NFL, me or one of the traders on NFL, they will just sit in this NFL desk as a pool to, um…
+
+10:53:00 --> 10:53:06
+P07: Risk management and that to try and figure out which is NFL, which is baseball, which is, uh, basketball.
+
+10:53:07 --> 10:53:08
+P07: um…
+
+10:53:10 --> 10:53:13
+Researcher: How many do you get, like, daily alerts?
+
+10:53:11 --> 10:53:12
+P07: Um…
+
+10:53:17 --> 10:53:24
+P07: again, it's very data-dependent. I… oh, God, I think I should know this off the top of my head. I think it's something from…
+
+10:53:24 --> 10:53:27
+P07: I think it's, like, 2-300 a day.
+
+10:53:24 --> 10:53:26
+Researcher: Okay.
+
+10:53:27 --> 10:53:39
+P07: It could, but it could be more. I, I, I really should know that number, but, um, yeah, it's, it's, it's, it's in the hundreds, yeah. Again, it's very dependent on the day, like, Sunday, Sundays and Saturdays.
+
+10:53:36 --> 10:53:38
+Researcher: No.
+
+10:53:39 --> 10:53:44
+P07: Mondays and Tuesdays are less so, but on average, yeah, I would definitely say.
+
+10:53:44 --> 10:53:47
+P07: Yeah, you're talking to me. You are talking to doctors.
+
+10:53:47 --> 10:54:00
+P07: Easily, yeah. Because there's a load, there's so many different… like, GAM has its own internal alerts that we use, but it also takes external alerts from Liability Engine, from Anomaly Detection, from GRAC.
+
+10:54:00 --> 10:54:05
+P07: So all those alerts do add up.
+
+10:54:05 --> 10:54:12
+P07: In real time. Again, it doesn't look like it now, it's pretty quiet at the moment, but when… if you were to log in on…
+
+10:54:12 --> 10:54:17
+P07: At six o'clock on a Saturday evening, it'll be a lot busier.
+
+10:54:14 --> 10:54:16
+Researcher: Yeah, makes sense, yeah.
+
+10:54:19 --> 10:54:21
+P07: Um…
+
+10:54:22 --> 10:54:27
+P07: I'll actually, yeah, I might as well, I mentioned crack, I might show you here.
+
+10:54:27 --> 10:54:29
+P07: I don't know.
+
+10:54:29 --> 10:54:39
+P07: how much exposure you've had to, like, anomaly detection and graph it yourselves, but, um, it's a pretty key tool for… for risk and trading. Um…
+
+10:54:40 --> 10:54:43
+P07: So at the moment, we have…
+
+10:54:56 --> 10:54:59
+P07: Again, both of these sit through the GTP, um…
+
+10:54:59 --> 10:55:00
+P07: Hope.
+
+10:55:02 --> 10:55:10
+P07: Uh, an Omni section isn't really as, I suppose, important to our day-to-day. Like, um, I… I use it on my team, so I'm…
+
+10:55:10 --> 10:55:18
+P07: I've set up some… some of these, like, alerting patterns, but for the most part, the team won't sit here. Um, they'll sit within GRAC. Um…
+
+10:55:18 --> 10:55:20
+P07: So GRAC would show us…
+
+10:55:21 --> 10:55:22
+P07: Um…
+
+10:55:22 --> 10:55:25
+P07: When an alert has…
+
+10:55:25 --> 10:55:31
+P07: triggered a suspension alert from anomaly detection. So, if I go into…
+
+10:55:32 --> 10:55:33
+P07: Oh my god.
+
+10:55:36 --> 10:55:37
+P07: Very cool.
+
+10:55:37 --> 10:55:41
+P07: Uh, I'm gonna type in NFL, just see the NFL alerts here.
+
+10:55:41 --> 10:55:42
+P07: So…
+
+10:55:44 --> 10:55:46
+P07: We get… we have, like, Shark.
+
+10:55:47 --> 10:55:48
+P07: um…
+
+10:55:48 --> 10:55:50
+P07: Smart.
+
+10:55:50 --> 10:55:51
+P07: Uh, tip.
+
+10:55:51 --> 10:55:55
+P07: Groups that will give out a…
+
+10:55:55 --> 10:55:58
+P07: an NFL prop tip, and um…
+
+10:55:59 --> 10:56:10
+P07: they're… they're very good at what they do, so you'll have a lot of Sharp accounts come in and bet that tick within 5 to 10 seconds of that release. So you might get…
+
+10:56:10 --> 10:56:20
+P07: just a flood of bets that you want to manage. You can get the information from a couple of bets you don't need.
+
+10:56:20 --> 10:56:26
+P07: 10 to 50 bets to show you that same information, um, when all that's doing is just leaking more.
+
+10:56:26 --> 10:56:31
+P07: Or GDR. Um, so we use… we can use something like, um…
+
+10:56:32 --> 10:56:40
+P07: anomaly detection, anomaly, yeah, anomaly detection, and then the market, the suspension logic tree graph, um, to…
+
+10:56:42 --> 10:56:46
+P07: To, uh, manage that. Um, so…
+
+10:56:46 --> 10:56:58
+P07: I'm not gonna go through, like, the actual filtering here, but basically this just means that if we have multiple, um, accounts that we have nicknamed from a particular tip line come through within… within a very short window, um.
+
+10:56:58 --> 10:57:08
+P07: there'll be an anomaly detection alert, but because we also have automation on, there'll also be a GRAC alert. That means that it will suspend here, at market level, it'll send an alert to GAM.
+
+10:57:08 --> 10:57:11
+P07: Again, it has to be the Risk Management Desk because of the issue I talked about earlier.
+
+10:57:11 --> 10:57:23
+P07: Um, so if something did trigger, we would get… we would get two… we'd actually get two alerts here through GAM. We'd get the original anomaly detection alert, and then we'd get the GRAC alert, just to confirm that it has suspend.
+
+10:57:18 --> 10:57:19
+Researcher: Okay.
+
+10:57:23 --> 10:57:24
+P07: um…
+
+10:57:25 --> 10:57:28
+P07: But what we would… what… what…
+
+10:57:28 --> 10:57:32
+P07: Between risk and trading, what we would do is… trading would…
+
+10:57:32 --> 10:57:40
+P07: would also get the alert, and they would adjust the price. When they adjust the price, we would come in, and we would…
+
+10:57:40 --> 10:57:51
+P07: go into mitigation action here, and we would reverse. So what that does is that that just undoes whatever action BRAC took, whether it was market suspension, event suspension, local… we can also.
+
+10:57:51 --> 10:57:56
+P07: spend locally at Just Fan Jewel as well. And that.
+
+10:57:56 --> 10:58:00
+P07: Then that just reversed that action.
+
+10:58:00 --> 10:58:06
+P07: If we… if we went in and suspended it in MPM as well.
+
+10:58:07 --> 10:58:16
+P07: That wouldn't undo that. That just undoes the action that crack itself took. And it's really important for us to do that because we can…
+
+10:58:10 --> 10:58:12
+Researcher: Okay. Okay. Excellent.
+
+10:58:17 --> 10:58:20
+P07: We can reopen, um, within…
+
+10:58:21 --> 10:58:30
+P07: Uh, we could reopen within MPM, um, because all that… all GRAC is doing is just spending in MPM. We could reopen directly ourselves in MPM, but…
+
+10:58:30 --> 10:58:35
+P07: If something… if something anomalous happens with that market again, we… and we want it to re-trigger.
+
+10:58:35 --> 10:58:43
+P07: GRAC would assume that it was already suspended because we hadn't reverted it, so we need to go in and make sure that it's reverted. So you can see.
+
+10:58:44 --> 10:58:46
+P07: um…
+
+10:58:46 --> 10:58:51
+P07: This, um, this tipped up, um, at around quarter past.
+
+10:58:51 --> 10:58:54
+P07: 6, um, yesterday.
+
+10:58:54 --> 10:59:06
+P07: uh, we can see that it was already reverted. If it wasn't reverted, we could see that the last update status to be completed, that meant that Greg completed its action, um, and we could click reverse here if we wanted to.
+
+10:59:01 --> 10:59:02
+Researcher: Mm-hmm.
+
+10:59:06 --> 10:59:07
+P07: um…
+
+10:59:08 --> 10:59:18
+P07: Yeah, like, for us, we don't want it to be down for long, so you won't see many NFL here that aren't…
+
+10:59:18 --> 10:59:25
+P07: reverted, but there might be some that we might choose to keep down. We aren't… we have no intention of reopening the market.
+
+10:59:27 --> 10:59:28
+P07: Um…
+
+10:59:35 --> 10:59:36
+P07: And.
+
+10:59:35 --> 10:59:37
+Researcher: That…
+
+10:59:37 --> 10:59:41
+P07: Is there any questions on any of that? I know we're in for 2 hours, but I think…
+
+10:59:41 --> 10:59:43
+P07: If from a…
+
+10:59:43 --> 10:59:46
+P07: A basic 101 run through.
+
+10:59:46 --> 11:00:03
+P07: that's probably a lot of, like, the actual day-to-day, what people are looking at here. It's hard when there's no Gamma Alerts to kind of show you how they work and how we'd action them in real time, but that could be something for another section. Um, is there any questions on anything that I've done there, other than I've gone through, or even anything else that you've heard?
+
+10:59:58 --> 11:00:00
+Researcher: Just…
+
+11:00:03 --> 11:00:04
+P07: Okay, good.
+
+11:00:04 --> 11:00:09
+P07: Actually, I might disclaim this briefly. Let me just text someone a little bit.
+
+11:00:12 --> 11:00:16
+P07: This is an NFL, so I wanted to let someone else know that I claimed this.
+
+11:00:16 --> 11:00:21
+Researcher: Oh, so you claim and you also warn them on Slack?
+
+11:00:22 --> 11:00:28
+P07: I'm only… I'm only letting them know on Slack, just because this isn't my, um…
+
+11:00:28 --> 11:00:39
+P07: this isn't my sport, this isn't my… so just, if they're wondering why I'm doing it, not… I wouldn't normally. Um, this is just… yeah, yeah, yeah, because… and someone else's, um…
+
+11:00:31 --> 11:00:33
+Researcher: Oh, okay.
+
+11:00:33 --> 11:00:34
+Researcher: Okay.
+
+11:00:39 --> 11:00:51
+P07: If I was to look at this through someone else's account, they would see that it is currently claimed by me, they'd see my username, so they'd know, but they might be wondering why, because I'm not involved with…
+
+11:00:51 --> 11:00:54
+P07: Um, soccer anymore. Um…
+
+11:00:55 --> 11:00:59
+Researcher: It's kind of weird. I thought the… Sorry, sorry.
+
+11:00:58 --> 11:01:00
+P07: Sorry.
+
+11:01:00 --> 11:01:04
+Researcher: I thought the alerts have links directly to the tools.
+
+11:01:01 --> 11:01:02
+P07: Go for it, I don't know.
+
+11:01:04 --> 11:01:06
+Researcher: But no.
+
+11:01:07 --> 11:01:12
+P07: It depends. The gamma alerts do, the external alerts don't.
+
+11:01:10 --> 11:01:12
+Researcher: It's the…
+
+11:01:13 --> 11:01:17
+P07: Um, some of them do, some of them, some of the external ones don't do that.
+
+11:01:14 --> 11:01:16
+Researcher: Oh, okay.
+
+11:01:17 --> 11:01:23
+P07: So, actually, some of them do, actually. Sorry, I thought they… I thought a lot of the gamblers do, but, um…
+
+11:01:23 --> 11:01:31
+P07: Some of the — the only one we have here is the Marques MPM link, which I'm actually not sure why we only have that one.
+
+11:01:27 --> 11:01:28
+Researcher: Hmm.
+
+11:01:32 --> 11:01:33
+P07: So…
+
+11:01:38 --> 11:01:40
+P07: Um…
+
+11:01:40 --> 11:01:47
+P07: So what this is telling us is that this exact selection has suspended.
+
+11:01:47 --> 11:01:53
+P07: Um, it gives us the… what the alert threshold originally was, what the, um, suspend threshold is.
+
+11:01:53 --> 11:02:01
+P07: It doesn't actually give us what our currency is at, but this does give us the liability ID. So this is where it's only these…
+
+11:02:02 --> 11:02:17
+P07: alert Bandu liability engine alerts, only those alerts will have the liability id. So any alerts that come from GAM directly or GLH won't just these liability engine alerts. And it's obviously annoying that this is, this is just a straight bet.
+
+11:02:17 --> 11:02:24
+P07: The liability ID is just the selection ramp ID, but it's still handy just to show you where it would show.
+
+11:02:24 --> 11:02:27
+Researcher: But it would be handy to have it on the other ones, right?
+
+11:02:24 --> 11:02:26
+P07: Um…
+
+11:02:29 --> 11:02:45
+P07: Oh, absolutely. Yeah, no, it's needed. Or even in the best dream to the monitors everywhere. Because now we're moving more and more to liability engines and all this. We do need them. We do need them on demand.
+
+11:02:45 --> 11:02:46
+P07: Um…
+
+11:02:48 --> 11:02:58
+P07: So, this was actually already just increased, um, but essentially, if I wanted to, what I would go in here, I would do, I would look at it, I would check pricing, make sure that nothing's incorrect, um…
+
+11:02:58 --> 11:03:10
+P07: I'm just… so I… what I would do is I would increase this, let's say, I don't know why it's actually 198, but I would increase that to 250, um, I would put in an alt to apply initials, and then, um.
+
+11:03:10 --> 11:03:15
+P07: Just put in my pricing. Okay, I think you should increase.
+
+11:03:15 --> 11:03:17
+P07: I mean…
+
+11:03:17 --> 11:03:18
+P07: I'll save…
+
+11:03:19 --> 11:03:32
+P07: And that would save that for me. If I wanted to automatic state here, I also could. I'm not going to, but that just shows exactly how we action this. So I'm going to go, I'm going to comment on it.
+
+11:03:32 --> 11:03:35
+P07: I'm going to go liability escalators.
+
+11:03:36 --> 11:03:40
+P07: I'm happy with the same thing I got.
+
+11:03:44 --> 11:03:47
+P07: Save, save helpful, and it's gone.
+
+11:03:45 --> 11:03:46
+Researcher: Yeah, yeah.
+
+11:03:49 --> 11:03:51
+P07: And…
+
+11:03:51 --> 11:03:55
+P07: Okay, well, good luck, I came along and did. Um…
+
+11:03:57 --> 11:03:59
+P07: Is there…
+
+11:03:59 --> 11:04:01
+Researcher: Yes.
+
+11:03:59 --> 11:04:03
+P07: I know, again, we had to send for 2 hours, but…
+
+11:04:03 --> 11:04:05
+P07: I think…
+
+11:04:05 --> 11:04:08
+P07: There's enough there in, like, the…
+
+11:04:08 --> 11:04:10
+P07: Current.
+
+11:04:10 --> 11:04:12
+P07: Day to day, um…
+
+11:04:13 --> 11:04:19
+P07: On what, kind of, is on a regular, kind of, risk day. Um…
+
+11:04:20 --> 11:04:23
+P07: To go… that we ran through, um…
+
+11:04:23 --> 11:04:26
+P07: If there… I think if there's any questions on what…
+
+11:04:27 --> 11:04:32
+P07: I've gone through, or if there's anything that you're unsure of that you've talked to anyone else in the risk.
+
+11:04:32 --> 11:04:47
+P07: side, not even Risk Operations, but Risk Products, or they've mentioned that you want me to run through, I think could be a good chance to shout out now. Um, if not, happy to either set these up again with me, or I'm not sure if you're planning to.
+
+11:04:47 --> 11:04:58
+P07: come over. I think, [name], you said you might be planning to come over to Dublin at some point, but, um, I can set up just a load of different chattering sessions at a better time with.
+
+11:04:58 --> 11:05:02
+P07: Members of the team, um, as well. So I think seeing this…
+
+11:05:02 --> 11:05:07
+P07: Seeing it in real time and seeing as people are on shift is probably the best way, too, of understanding the…
+
+11:05:05 --> 11:05:06
+Researcher: That's true.
+
+11:05:07 --> 11:05:11
+P07: the pain points and everything, so… yeah. Um…
+
+11:05:12 --> 11:05:15
+P07: Is there any questions on what I've done there, or what, or anything else?
+
+11:05:13 --> 11:05:28
+Researcher: I just have a small one about GRAC. So when you create those automations on GRAC, it's rarely that you create them, but how do you — my main question would be, how do you come to those — how do you decide on those?
+
+11:05:28 --> 11:05:33
+Researcher: automations? Like, do you have any, like, alignment with everyone?
+
+11:05:31 --> 11:05:33
+P07: Yeah.
+
+11:05:36 --> 11:05:44
+P07: So, for me, um… see, this is why, like, not many people, um, have, like, access to actually create, um…
+
+11:05:41 --> 11:05:43
+Researcher: Okay.
+
+11:05:44 --> 11:05:54
+P07: and even for me, I have… I have the ability to create… I… I want to create an alert and put it out into, um…
+
+11:05:54 --> 11:06:04
+P07: production without telling anyone. Everything for me goes through, I'm not sure, do you know [a colleague]? Um, he's, he's, like, the owner of GRAC on the FanDuel side.
+
+11:06:04 --> 11:06:05
+P07: um…
+
+11:06:05 --> 11:06:08
+P07: So, we would…
+
+11:06:08 --> 11:06:11
+P07: How we come up with the alerts, a lot of it is…
+
+11:06:11 --> 11:06:20
+P07: to be honest, reactive to stuff that is happening in real time. We might have a big pricing error, or we might notice something on the bet monitors that.
+
+11:06:21 --> 11:06:28
+P07: we want to control or to manage, um, and we come up with an alert idea from that. Um…
+
+11:06:30 --> 11:06:38
+P07: And then we… the actual alert criteria then can be a little bit trial and error, but it's all…
+
+11:06:38 --> 11:06:45
+P07: Then back-tested before we put introduction to make sure that, number one, that the alert is effective, and that it's catching the rice.
+
+11:06:45 --> 11:06:46
+P07: Um…
+
+11:06:46 --> 11:06:53
+P07: What we want… what we want to, um, alert us to, but also that it's… the alert count isn't too high, because…
+
+11:06:53 --> 11:07:00
+P07: If we have an alert count that… if we have an alert that is alerting every 5 to 10 minutes, that's not…
+
+11:07:00 --> 11:07:08
+P07: detecting anomalies, really, and people aren't going to take them as seriously when there is an actual issue. So, yeah, I…
+
+11:07:08 --> 11:07:11
+P07: I will put… a lot of time, I'll put alerts together based off, like.
+
+11:07:12 --> 11:07:17
+P07: Reacting to what has happened, um, either the previous day, or…
+
+11:07:17 --> 11:07:29
+P07: or on that given day, but I usually will always either get the… I'll get them pretty heavily back-tested, and I send them through tomorrow to actually turn on, um, effectively. The only reason I have access is just so I can, like, build them myself, and…
+
+11:07:29 --> 11:07:31
+P07: Take some of the work off him.
+
+11:07:29 --> 11:07:35
+Researcher: Okay, makes sense. Yeah, I was just wondering, because it looks a bit powerful. So.
+
+11:07:34 --> 11:07:36
+P07: Yes.
+
+11:07:37 --> 11:07:52
+P07: Oh, it is, like, there's so much we could do, and we probably haven't really, like, recognized a lot of what we can use it for. So I think there's a lot to work with here. Like, I remember before we had this, like, we had a…
+
+11:07:52 --> 11:07:56
+P07: We used to have, like, a tipping… a tipping line, um…
+
+11:07:57 --> 11:07:59
+P07: Uh, that used to release…
+
+11:07:59 --> 11:08:06
+P07: NBA prop bets, so, like, a player to have over or under a certain number of points, and then a big following.
+
+11:08:06 --> 11:08:20
+P07: And we had no graph, we had no automated suspension, it was all manual, so you would literally, you would see, they would tip up something, and you would be, like, those, like, those bearing monitors I'll show you, you would see, like, 200 bets come through the monitor within, like, 5 to 6 seconds.
+
+11:08:20 --> 11:08:25
+P07: And there's nothing you could do about it because you couldn't react any quicker.
+
+11:08:25 --> 11:08:27
+P07: So, so.
+
+11:08:27 --> 11:08:30
+P07: What GRAC done then is GRAC.
+
+11:08:30 --> 11:08:41
+P07: worked so much better than any of us could, um, and that completely… that could… that went from, like, 200 down to 5, 6, um, accounts, uh, bets, and it was just…
+
+11:08:41 --> 11:08:47
+P07: the savings from that… I don't know the exact savings from that were just massive from the jump. Like, that was probably the biggest…
+
+11:08:47 --> 11:08:49
+P07: The biggest raisin weave, and…
+
+11:08:49 --> 11:08:55
+P07: brought this into [name], to be honest. But yeah, it's massive, yeah. And again, like, we only have…
+
+11:08:56 --> 11:09:00
+P07: Scratch the surface of the capabilities, in my opinion.
+
+11:08:58 --> 11:09:11
+Researcher: That's really cool. That's really cool. I only saw that, like, before, uh, someone showed me, I was kind of curious, because it's able to create automations, and I think it can be useful, not only for you, but, like, for other teams, too.
+
+11:09:11 --> 11:09:19
+Researcher: But it looks really cool, like, now explaining, like, within the context of, like, your work, it's really cool. Yeah. Thank you.
+
+11:09:21 --> 11:09:23
+P07: Uh-huh. Um…
+
+11:09:23 --> 11:09:25
+P07: Yeah, um…
+
+11:09:27 --> 11:09:29
+P07: Yeah, she's no other…
+
+11:09:29 --> 11:09:34
+P07: If there's any other questions, I'm happy to answer them. If not, I think we can, we can.
+
+11:09:29 --> 11:09:31
+Researcher: No.
+
+11:09:34 --> 11:09:42
+P07: Leave here, we can… and if I say, we can probably set up something else in the future, and if you're coming over, let me know, and I can…
+
+11:09:42 --> 11:09:49
+P07: doing best, I'm likely to be around anyways, but if not, I'll definitely make sure that there's a lot of shadowing in, um…
+
+11:09:49 --> 11:09:52
+P07: I'll send you the name. Actually, I'll send you the name of.
+
+11:09:49 --> 11:09:51
+Researcher: Thank you. Yeah.
+
+11:09:52 --> 11:09:54
+P07: the… of the…
+
+11:09:54 --> 11:09:58
+P07: The NFL trader in Dublin as well.
+
+11:09:57 --> 11:09:58
+Researcher: Awesome.
+
+11:10:03 --> 11:10:05
+P07: Get out of here.
+
+11:10:07 --> 11:10:15
+P07: I sent you two names there, both of them are… one's based in America, one's based in Dublin. They're both our senior NFL traders, so they'll be…
+
+11:10:15 --> 11:10:28
+P07: able to show you, and they might be able to link it back into a lot of what we're doing here as well, so you can kind of see. But yeah, if you have any questions, if you think of anything in the meantime, feel free to DM me.
+
+11:10:26 --> 11:10:44
+Researcher: I will. Uh, we still have, like, we're going to see, um, we're going to do this kind of exercise with other teams, too. Um, so I don't think, like, next week we're going to have anything, but I will text you, like, I was, like, sorry, when I have the more information and see what.
+
+11:10:29 --> 11:10:32
+P07: And yeah, thanks for that one.
+
+11:10:36 --> 11:10:37
+P07: Yep.
+
+11:10:44 --> 11:10:45
+Designer: Tchau.
+
+11:10:44 --> 11:10:46
+Researcher: So what's next?
+
+11:10:47 --> 11:10:57
+P07: Yeah, of course, and there's no, obviously, there's no, uh, there's no urgency, just, yeah, let me know, um, if you need anything from me, I'm happy to, I'm happy to work, work here.
+
+11:10:55 --> 11:10:56
+Researcher: Thank you for the help.
+
+11:10:58 --> 11:11:00
+Designer: Thanks.
+
+11:10:58 --> 11:11:01
+P07: Thank you very much. Have a good day.

@@ -3,14 +3,15 @@ date: 2025-12-04
 method: task analysis (semi-structured task walkthrough with screen sharing)
 evidence_type: observed            # live walkthrough on production tools; some tasks described, not shown
 collected_by: "research owner (moderator)"
-status: pending_review
-reviewed_by: ""
-review_basis: ""
-reviewed_on: ""
+status: approved
+reviewed_by: "research owner"
+review_basis: "Attended the session (moderator). The transcript is lost (the recordings were held by a designer who has since left), so the quotes in the synthesis cannot be checked and must not be treated as verbatim. The synthesis is AI-generated."
+reviewed_on: 2026-12-03
+second_reviewer: "none (only designer with access yet)"
 duration: ~51 min
 recruitment: "recruited via Slack by the research owner"
 interview_guide: "used (location to confirm)"
-transcript: "Not in the Hub. The old repo holds only a 3-line stub of transcript.vtt marked as preserved in the original file. The original recording and transcript are held by the research owner (to confirm where)."
+transcript: "Not available. The recordings were held by a designer who has since left, and the research owner has no copy (2026-12-03). Quotes cannot be checked against a transcript."
 synthesis: converted             # synthesis.md exists (names removed)
 synthesis_method: "AI-generated (Copilot) from the transcript (to confirm). Quotes cannot be checked in the Hub because the transcript is not here."
 sample:
@@ -67,6 +68,7 @@ related_studies:
 source_files:
   - "Old repo: research/2025-12-04_trading-team-task-analysis/"
 limits:
+  - "The transcript is lost. Quotes in the synthesis come from an AI-generated synthesis and cannot be checked. Do not present them as verbatim."
   - "Self-reported and demonstrated workflow. Participants may have omitted obvious steps."
   - "FanDuel US context only"
   - "Both participants are experts. Novice and onboarding friction not captured."

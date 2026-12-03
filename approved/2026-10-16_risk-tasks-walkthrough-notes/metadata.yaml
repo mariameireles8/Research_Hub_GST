@@ -8,6 +8,7 @@ status: pending_review
 reviewed_by: ""
 review_basis: ""
 reviewed_on: ""
+transcript: "transcript.vtt in this folder, pseudonymised: the participant is P07, the facilitator is Researcher, a colleague who joined briefly is Designer, and other names are replaced by placeholders such as [a colleague]. It is an automatic transcript, so tool names and some names are mis-heard (FanDuel is written as Fangio, Fanjo or Fandil; the transcript now adds [FanDuel] after each.). The original with names is held by the research owner."
 synthesis: pending             # only full-text.md exists. A standard synthesis.md still has to be written.
 sample:
   n: 1                         # one participant demonstrated the work
@@ -16,6 +17,8 @@ sample:
 source_files:
   - "Risk_-_tasks_walkthrough__2026-10-16_10_00GMT1_00.pdf (Research Hub export, 2026-11-02 or 2026-10-16)"
 limits:
+  - "full-text.md is the AI-generated meeting notes (from a PDF), not the transcript. transcript.vtt is the automatic transcript."
+  - "Numbers I checked in the notes and task cards (about 17 per walkthrough: thresholds, durations, counts) all appear in the transcript. The context of each was not checked line by line."
   - "Machine text extraction from PDF. Tables and layout may be imperfect."
   - "AI-generated meeting notes. Do not quote them as verbatim."
 tags: []
