@@ -1,1 +1,28 @@
+name: Update Hub index date
 
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'approved/**'
+      - '!approved/index.md'
+
+permissions:
+  contents: write
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set hub_content_as_of and count approved studies
+        run: |
+          today=$(date -u +%F)
+          count=$(grep -l '^status: approved' approved/*/metadata.yaml 2>/dev/null | wc -l)
+          sed -i "s/^hub_content_as_of:.*/hub_content_as_of: ${today}/; s/^studies_approved:.*/studies_approved: ${count}/" approved/index.md
+      - name: Commit if changed
+        run: |
+          git config user.name "hub-bot"
+          git config user.email "hub-bot@users.noreply.github.com"
+          git add approved/index.md
+          git diff --cached --quiet || (git commit -m "chore: update hub_content_as_of [skip ci]" && git push)
