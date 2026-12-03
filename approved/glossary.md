@@ -20,3 +20,7 @@ Definitions the Hub may use. `definition_status` says how far to trust each one:
 | Resettle | Settling a bet again after an error | general_unvalidated | General industry meaning |
 | Suspension | Temporarily stopping bets on a selection, market or event | general_unvalidated | General industry meaning |
 | Unsettled market report | A report that lists markets not yet settled. Exact scope not defined in the Hub sources | needed | Named in a task list in the Product Catalogue Research diagram |
+| Par (pair) | In the Cockpit Lab workshops, two traders who worked together on one sheet, sketch or cockpit. Not the same as the "participantes" of the interviews | from_source | Workshop synthesis |
+| Keep, fix, kill | Columns on the workshop sheets. Keep: keep the task manual. Fix: a task they want to correct. Kill: automate it. The framing was the same in all three sessions | from_source | Research owner, 2026-12-03 (workshop synthesis) |
+| Cartão (card) | A printed task card from the deck of 81, with a code (R, O, T, G, U, K, C or A), a task, and a friction label from the task analysis | from_source | Task card deck (workshops) |
+| Cockpit | A paper page called "The screen I wish I had", where a pair drew the screen they would want for one job, with tabs open today, who does the work, what stops them and a 2031 note | from_source | Workshop synthesis |
