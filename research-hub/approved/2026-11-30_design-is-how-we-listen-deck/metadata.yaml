@@ -18,5 +18,5 @@ source_files:
   - "Raw workshop sheets and sketches: not in the Hub. Location to confirm (research owner)"
 limits:
   - "Only the deck is available. Sheets and sketches have not been seen."
-  - "The deck cites April survey n = 99 on one slide and 96 on another. Resolve before using."
+  - "The April survey n is 99 (research owner, 2026-12-03). One slide of this deck says 96. Treat 99 as correct and 96 as a text error to fix."
 tags: [workshops, cockpit, keep-fix-kill, task-analysis, survey, deck]

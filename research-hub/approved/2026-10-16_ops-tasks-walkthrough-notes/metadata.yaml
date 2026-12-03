@@ -10,7 +10,7 @@ review_basis: ""
 reviewed_on: ""
 synthesis: pending             # only full-text.md exists. A standard synthesis.md still has to be written.
 sample:
-  n: 0                         # to fill from the source
+  n: 1                         # one participant demonstrated the work
   brands: []
   skew_note: "See the limits below and the source page."
 source_files:

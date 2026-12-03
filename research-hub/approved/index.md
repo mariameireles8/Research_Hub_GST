@@ -5,7 +5,7 @@ studies_approved: 0
 
 # Research Hub index
 
-Every item the Hub holds, newest first. Status is `pending_review` for all of them until a reviewer sets `approved`. Always check status before relying on an item. "Files" says what the Hub can read: `full-text` is a faithful conversion of the original, `synthesis` is the standard summary (not written yet for any item), `metadata only` means the synthesis and transcript have not been added yet.
+Every item the Hub holds, newest first. Status is `pending_review` for all of them until a reviewer sets `approved`. Always check status before relying on an item. "Files" says what the Hub can read: `full-text` is a faithful conversion of the original, `synthesis` is the standard summary (converted so far for the two Price History interviews), `metadata only` means the synthesis and transcript have not been added yet.
 
 | Date | Item | Folder | Sample | Method | Evidence | Files | Status | Tags |
 |---|---|---|---|---|---|---|---|---|
@@ -13,10 +13,8 @@ Every item the Hub holds, newest first. Status is `pending_review` for all of th
 | 2026-11-30 | [Task Analysis 2026](./2026-11-30_task-analysis-2026/) | 2026-11-30_task-analysis-2026 | 6 desks, 77 tasks | Task analysis report | synthesis_report | full-text only | pending_review | task-analysis, 2026 |
 | 2026-11-30 | [Service Blueprints 2026](./2026-11-30_service-blueprints-2026/) | 2026-11-30_service-blueprints-2026 | 6 desks | Service blueprints | synthesis_report | full-text only | pending_review | blueprints, 2026 |
 | 2026-11-30 | [Design is how we listen (deck with workshop summary)](./2026-11-30_design-is-how-we-listen-deck/) | 2026-11-30_design-is-how-we-listen-deck | Workshops, 24-25 Nov | Presentation | workshop | full-text only | pending_review | workshops, cockpit, deck |
-| 2026-11-02 | [Hub page: Bet Monitors, insights from risk interviews](./2026-11-02_hub-page-bet-monitors-insights/) | 2026-11-02_hub-page-bet-monitors-insights | Risk interviews | Hub page | synthesis_report | full-text only | pending_review | bet-monitors, interviews |
-| 2026-11-02 | [Hub page: Risk Journey Maps](./2026-11-02_hub-page-risk-journey-maps/) | 2026-11-02_hub-page-risk-journey-maps | 13 of 31 interviews | Hub page | synthesis_report | full-text only | pending_review | journeys, risk |
 | 2026-11-02 | [Hub page: Risk Tools Matrix](./2026-11-02_hub-page-risk-tools-matrix/) | 2026-11-02_hub-page-risk-tools-matrix | 27 tools | Hub page | reported | full-text only | pending_review | tools, risk |
-| 2026-11-02 | [Hub page: UX Survey, April 2026](./2026-11-02_hub-page-ux-survey-april-2026/) | 2026-11-02_hub-page-ux-survey-april-2026 | 96 respondents (one source says 99) | Hub page | survey | full-text only | pending_review | survey, april |
+| 2026-11-02 | [Hub page: UX Survey, April 2026](./2026-11-02_hub-page-ux-survey-april-2026/) | 2026-11-02_hub-page-ux-survey-april-2026 | 99 respondents (research owner, 2026-12-03; some sources still say 96) | Hub page | survey | full-text only | pending_review | survey, april |
 | 2026-10-16 | [Risk tasks walkthrough notes](./2026-10-16_risk-tasks-walkthrough-notes/) | 2026-10-16_risk-tasks-walkthrough-notes | 1 (risk trader) | AI meeting notes | observed | full-text only | pending_review | walkthrough, risk, stake-factor, grac |
 | 2026-10-16 | [Ops tasks walkthrough notes](./2026-10-16_ops-tasks-walkthrough-notes/) | 2026-10-16_ops-tasks-walkthrough-notes | 1 (ops specialist) | AI meeting notes | observed | full-text only | pending_review | walkthrough, operations, settlement |
 | 2026-07-14 | [Slack Feedback: Price History, CXO](./2026-07-14_slack-feedback-price-history-cxo/) | 2026-07-14_slack-feedback-price-history-cxo | 1 (CXO staff) | Slack feedback | reported | metadata only | pending_review | price-history, EVO-migration, handicap, color-coding, suspension, availability, timezone, cxo, audit |

@@ -11,6 +11,7 @@ duration: ~15 min
 recruitment: "recruited via Slack by the research owner"
 interview_guide: "used (location to confirm)"
 transcript: "transcript.vtt expected in the old repo (not seen from here). To be copied and pseudonymised before it goes into approved/."
+synthesis: converted             # synthesis.md exists (names removed). Quotes to be checked against the transcript.
 synthesis_method: "AI-generated (Copilot) from the transcript. Quotes must be checked against the transcript before they are treated as verbatim."
 sample:
   n: 2
