@@ -1,0 +1,21 @@
+title: "Ops tasks walkthrough, 16 Oct 2026 (AI meeting notes)"
+date: 2026-10-16
+date_note: "Walkthrough held 16 Oct 2026, 14:01 (GMT+1)."
+method: "task walkthrough (AI meeting notes, not a transcript)"
+evidence_type: observed            # researcher to confirm
+collected_by: "research owner"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+synthesis: pending             # only full-text.md exists. A standard synthesis.md still has to be written.
+sample:
+  n: 0                         # to fill from the source
+  brands: []
+  skew_note: "See the limits below and the source page."
+source_files:
+  - "Ops_-_tasks_walkthrough__2026-10-16_14_01GMT1_00.pdf (Research Hub export, 2026-11-02 or 2026-10-16)"
+limits:
+  - "Machine text extraction from PDF. Tables and layout may be imperfect."
+  - "AI-generated meeting notes. Do not quote them as verbatim."
+tags: []

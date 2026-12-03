@@ -1,0 +1,25 @@
+title: "2026 Research Report (full report, executive summary, change log)"
+date: 2026-11-30
+date_note: "Report is dated November 2026. Exact day to confirm. Counts below come from the report and the research owner's deck."
+method: "synthesis report (survey + interviews + task walkthroughs + workshops)"
+evidence_type: synthesis_report   # researcher synthesis of several sources, with its own evidence labels inside
+collected_by: "research owner"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+synthesis: pending                # full text only. A standard synthesis.md still has to be written.
+sample:
+  notes:
+    - "Interviews: 31 sessions with 30 people (Mar-Apr 2026)"
+    - "Task walkthroughs: 6 walkthroughs, 10 people, 77 tasks, 486 minutes"
+    - "Survey: 96 respondents in April 2026 (the deck says 99 in one place: conflict to resolve), 45 in November (preliminary)"
+    - "Workshops: 3 sessions on 24-25 Nov 2026, 13 sheets, 12 sketches, 7 cockpits"
+  skew_note: "FanDuel is 60% of the April survey but 2 of 10 observed people. Friction ratings, impact and effort in the report are researcher judgement."
+source_files:
+  - "Original HTML in sources/html/ (outside approved/)"
+limits:
+  - "Machine conversion of HTML rendered in a headless browser. Interactive views (tabs, filters) were flattened, so some repeated content may appear."
+  - "Numbers from what people said are stated, not measured."
+  - "Walkthroughs are mostly one person per desk. Do not generalise a desk from one person."
+tags: [report, 2026, survey, interviews, task-analysis, workshops]

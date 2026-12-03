@@ -11,7 +11,7 @@ sample:
   n: 1
   brands: []                       # to confirm
   skew_note: "One CXO staff member reacting to a screenshot of the new view. A single voice, not a pattern."
-product_context:
+tool_context:                  # typical profile of the tool's users, deduced by the research owner, NOT stated by the participants
   tool_name: Price History (EVO)
   tool_type: Trading platform feature
   primary_users: "CXO (Customer Experience Operations), traders, risk analysts"

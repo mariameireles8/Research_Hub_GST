@@ -2,17 +2,21 @@ title: "Trading Team Task Analysis: OpenBet TI, OpenBet Admin and MSPM"
 date: 2025-12-04
 method: task analysis (semi-structured task walkthrough with screen sharing)
 evidence_type: observed            # live walkthrough on production tools; some tasks described, not shown
-collected_by: "designer (to confirm)"
+collected_by: "research owner (moderator)"
 status: pending_review
 reviewed_by: ""
 review_basis: ""
 reviewed_on: ""
 duration: ~51 min
+recruitment: "recruited via Slack by the research owner"
+interview_guide: "used (location to confirm)"
+transcript: "transcript.vtt exists in the old repo (seen). To be copied and pseudonymised before it goes into approved/."
+synthesis_method: "AI-generated (Copilot) from the transcript. Quotes must be checked against the transcript before they are treated as verbatim."
 sample:
   n: 2
   brands: [FanDuel]
   skew_note: "Two traders from the FanDuel US trading team. One session. Other brands may have different flows."
-product_context:
+tool_context:                  # typical profile of the tool's users, deduced by the research owner, NOT stated by the participants
   tool_name: OpenBet TI, OpenBet Admin, MSPM
   tool_type: Suite of backoffice tools for sports trading (verification, troubleshooting, configuration, investigation)
   primary_users: Sports traders (FanDuel US trading team)
@@ -61,7 +65,6 @@ related_studies:
   - 2026-05-27_price-history-interview-risk
 source_files:
   - "Old repo: research/2025-12-04_trading-team-task-analysis/"
-  - "Recording and transcript location: to confirm (research owner)"
 limits:
   - "Self-reported and demonstrated workflow. Participants may have omitted obvious steps."
   - "FanDuel US context only"

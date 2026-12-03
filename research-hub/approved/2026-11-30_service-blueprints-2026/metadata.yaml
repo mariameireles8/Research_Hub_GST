@@ -1,0 +1,22 @@
+title: "2026 Service Blueprints"
+date: 2026-11-30
+date_note: "Report is dated November 2026. Exact day to confirm. Counts below come from the report and the research owner's deck."
+method: "service blueprints (from task walkthroughs)"
+evidence_type: synthesis_report   # researcher synthesis of several sources, with its own evidence labels inside
+collected_by: "research owner"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+synthesis: pending                # full text only. A standard synthesis.md still has to be written.
+sample:
+  notes:
+    - "Blueprints derived from the 6 walkthroughs. Mostly one person per desk."
+  skew_note: "FanDuel is 60% of the April survey but 2 of 10 observed people. Friction ratings, impact and effort in the report are researcher judgement."
+source_files:
+  - "Original HTML in sources/html/ (outside approved/)"
+limits:
+  - "Machine conversion of HTML rendered in a headless browser. Interactive views (tabs, filters) were flattened, so some repeated content may appear."
+  - "Numbers from what people said are stated, not measured."
+  - "Walkthroughs are mostly one person per desk. Do not generalise a desk from one person."
+tags: [report, 2026, survey, interviews, task-analysis, workshops]

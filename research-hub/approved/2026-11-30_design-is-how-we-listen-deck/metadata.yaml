@@ -1,0 +1,22 @@
+title: "Design is how we listen: 20-minute deck (includes workshop summary)"
+date: 2026-11-30
+date_note: "Workshops took place on 24 and 25 Nov 2026 (per the deck). Deck date to confirm."
+method: "presentation of research, including workshop outputs (keep, fix, kill sheets; silent sketches; paper cockpits)"
+evidence_type: workshop           # for the workshop slides. The other slides repeat the report.
+collected_by: "research owner"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+synthesis: pending
+sample:
+  notes:
+    - "Workshops: 3 sessions, traders from six desks (some remote), 13 keep/fix/kill sheets, 12 sketches, 7 paper cockpits"
+  skew_note: "13 sheets, six desks, FanDuel and tennis heavy. Drawn, not tested. Every number is stated, not measured."
+source_files:
+  - "design-is-how-we-listen-cockpit-lab-20min.pptx (plain-text export)"
+  - "Raw workshop sheets and sketches: not in the Hub. Location to confirm (research owner)"
+limits:
+  - "Only the deck is available. Sheets and sketches have not been seen."
+  - "The deck cites April survey n = 99 on one slide and 96 on another. Resolve before using."
+tags: [workshops, cockpit, keep-fix-kill, task-analysis, survey, deck]

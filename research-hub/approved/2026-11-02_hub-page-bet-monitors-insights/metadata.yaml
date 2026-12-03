@@ -1,0 +1,20 @@
+title: "Bet Monitors: Insights from Risk Interviews (Hub page)"
+date: 2026-11-02
+date_note: "Page exported 2 Nov 2026 (inferred from filename). Interviews were Mar-Apr 2026."
+method: "hub page (synthesis of interviews)"
+evidence_type: synthesis_report            # researcher to confirm
+collected_by: "research owner"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+synthesis: pending             # only full-text.md exists. A standard synthesis.md still has to be written.
+sample:
+  n: 0                         # to fill from the source
+  brands: []
+  skew_note: "See the limits below and the source page."
+source_files:
+  - "GTT-Bet_Monitors__Insights_from_Risk_Interviews-021126-122112.pdf (Research Hub export, 2026-11-02 or 2026-10-16)"
+limits:
+  - "Machine text extraction from PDF. Tables and layout may be imperfect."
+tags: []

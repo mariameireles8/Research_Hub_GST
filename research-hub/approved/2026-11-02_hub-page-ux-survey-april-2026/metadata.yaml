@@ -1,0 +1,20 @@
+title: "RT User Experience Survey 2026, April (Hub page)"
+date: 2026-04-30
+date_note: "Survey date is April 2026 (day to confirm). Page exported 2 Nov 2026."
+method: "hub page (survey results)"
+evidence_type: survey            # researcher to confirm
+collected_by: "research owner"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+synthesis: pending             # only full-text.md exists. A standard synthesis.md still has to be written.
+sample:
+  n: 0                         # to fill from the source
+  brands: []
+  skew_note: "See the limits below and the source page."
+source_files:
+  - "GTT-RT_User_Experience_Survey_2026-021126-122554.pdf (Research Hub export, 2026-11-02 or 2026-10-16)"
+limits:
+  - "Machine text extraction from PDF. Tables and layout may be imperfect."
+tags: []
