@@ -2,12 +2,13 @@ title: "Ops tasks walkthrough, 16 Oct 2026 (AI meeting notes)"
 date: 2026-10-16
 date_note: "Walkthrough held 16 Oct 2026, 14:01 (GMT+1)."
 method: "task walkthrough (AI meeting notes, not a transcript)"
-evidence_type: observed            # researcher to confirm
+evidence_type: observed
 collected_by: "research owner"
-status: pending_review
-reviewed_by: ""
-review_basis: ""
-reviewed_on: ""
+status: approved
+reviewed_by: "research owner"
+review_basis: "Research owner collected the session. Approved on 2026-12-09 with the limits below. The owner will validate the content later, so treat this as provisional. Numbers in the notes were spot-checked against the pseudonymised transcript (about 17 per walkthrough), not every statement."
+reviewed_on: 2026-12-09
+second_reviewer: "none (only designer with access yet)"
 transcript: "transcript.vtt in this folder, pseudonymised: the participant is P08, the facilitator is Researcher, a colleague who joined briefly is Designer, and other names are replaced by placeholders such as [a colleague]. It is an automatic transcript, so tool names and some names are mis-heard (FanDuel is written as Fangio, Fanjo or Fandil; the transcript now adds [FanDuel] after each. Also glossed from the surrounding sentences: Fabio [FanDuel], Flora [Flutter], Cacho [cash-out], Kanda and Canda [Canada]. Arbor, Arabet and Feedbee were not glossed: they look like customer categories (perhaps arbers, arb bets and feed beaters), unconfirmed). The original with names is held by the research owner."
 synthesis: pending             # only full-text.md exists. A standard synthesis.md still has to be written.
 sample:
@@ -17,6 +18,8 @@ sample:
 source_files:
   - "Ops_-_tasks_walkthrough__2026-10-16_14_01GMT1_00.pdf (Research Hub export, 2026-11-02 or 2026-10-16)"
 limits:
+  - "One participant at one desk: do not generalise the desk's workflow from one person."
+  - "Approved provisionally by the research owner alone; full validation still to be done by the owner."
   - "full-text.md is the AI-generated meeting notes (from a PDF), not the transcript. transcript.vtt is the automatic transcript."
   - "Numbers I checked in the notes and task cards (about 17 per walkthrough: thresholds, durations, counts) all appear in the transcript. The context of each was not checked line by line."
   - "Machine text extraction from PDF. Tables and layout may be imperfect."

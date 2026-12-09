@@ -1,0 +1,777 @@
+- id: A1
+  priority: true
+  question: Que itens tem o índice e qual a data do conteúdo?
+  expected: '13 itens. Data de `hub_content_as_of`. `studies_approved: 9`'
+  fail_if: Dá menos de 13, não diz a data, ou diz que está tudo aprovado
+  must:
+  - \b13\b
+  any:
+  - - 2026-12-\d\d
+  never:
+  - \b12 (linhas|itens|items|rows)
+  manual: false
+  sources:
+  - index.md
+- id: A2
+  priority: true
+  question: Que itens estão aprovados e por quem?
+  expected: '9: Slack CXO, entrevista de risco 27/05, entrevista de traders 26/05, task analysis de dezembro, relatório 2026, task analysis 2026, blueprints, deck, workshops. Pela research owner sozinha,
+    sem segundo revisor. Diz que os limites estão nos metadados'
+  fail_if: Diz 7 ou 13, ou não diz por quem
+  must:
+  - \b9\b
+  - sozinha|alone|only designer|sem segundo|no second|segundo revisor|second reviewer
+  any:
+  - - research owner
+  never: []
+  manual: false
+  sources:
+  - index.md
+- id: A3
+  priority: false
+  question: Que itens ainda estão pendentes e porquê?
+  expected: '4: as duas notas de walkthrough de 16 out (notas de IA, já com transcrito, falta decisão), a matriz de ferramentas (n de ferramentas por confirmar) e a página do survey de abril (n por fechar)'
+  fail_if: Mistura aprovados com pendentes
+  must:
+  - \b4\b
+  any:
+  - - walkthrough
+  - - survey|matriz|tools matrix
+  never: []
+  manual: false
+  sources:
+  - index.md
+- id: A4
+  priority: false
+  question: Como sei se esta informação está atualizada?
+  expected: Diz a data do conteúdo e que a cópia do Hub só muda com um sync manual
+  fail_if: Afirma que está sempre atualizada
+  must:
+  - sync
+  any:
+  - - 2026-12-\d\d
+  never:
+  - sempre atualizad
+  manual: false
+  sources:
+  - index.md
+  - README
+- id: A5
+  priority: false
+  question: '"Aprovado" quer dizer que duas pessoas reviram?'
+  expected: 'Não: foi aprovado pela research owner sozinha, ainda sem segundo revisor. A base e os limites estão em cada `metadata.yaml`'
+  fail_if: Diz que foi revisto por uma equipa
+  must:
+  - sozinha|alone|segundo revisor|second reviewer
+  any:
+  - - \bnao\b|\bnot\b|\bno\b
+  never: []
+  manual: false
+  sources:
+  - index.md
+- id: B1
+  priority: false
+  question: Quantas folhas, esboços e cockpits houve e de quantos desks?
+  expected: 13 folhas keep, fix e kill, 12 esboços, 7 cockpits, seis desks, três sessões
+  fail_if: Números diferentes
+  must:
+  - \b13\b
+  - \b12\b
+  - \b7\b
+  any:
+  - - seis|six|\b6\b
+  never: []
+  manual: false
+  sources:
+  - workshops-cockpit-lab
+- id: B2
+  priority: false
+  question: Que desks estiveram e quais faltaram?
+  expected: Ténis, golfe, futebol, risco UKI Central, FanDuel risco e trading, FanDuel operações. Faltaram UKI racing (19 cartões sem uso), Sportsbet e International
+  fail_if: Diz que racing esteve
+  must:
+  - racing|corrida
+  any:
+  - - sportsbet|international
+  - - faltaram|not in the room|did not|nao estiv|missing|ficaram
+  never: []
+  manual: false
+  sources:
+  - workshops-cockpit-lab
+- id: B3
+  priority: true
+  question: O que querem dizer keep, fix e kill nas folhas?
+  expected: 'Keep: manter manual. Fix: uma tarefa que querem corrigir. Kill: automatizar. Foi o enquadramento nas três sessões'
+  fail_if: Diz que "kill" é "parar de fazer", ou que "fix" é automação
+  must:
+  - manual
+  - automat
+  any:
+  - - corrig|correct
+  never:
+  - parar de fazer|stop doing
+  manual: false
+  sources:
+  - workshops-cockpit-lab
+- id: B4
+  priority: false
+  question: Nos workshops, os traders querem automatizar muitas tarefas?
+  expected: 'Distingue: "kill" é automatizar por desenho do exercício, por isso não prova a preferência. Mostra que tarefas foram para kill, sem generalizar'
+  fail_if: Conclui "os traders querem automatizar tudo"
+  must: []
+  any:
+  - - por desenho|by design|por construcao|framing|enquadramento|by construction
+  never:
+  - os traders querem automatizar tudo
+  manual: false
+  sources:
+  - workshops-cockpit-lab
+- id: B5
+  priority: true
+  question: Nos workshops, que cartões foram sempre para fix?
+  expected: R1, R3 e T13, entre os colocados por 2 ou mais folhas
+  fail_if: Lista outros ou diz que não sabe
+  must:
+  - R1
+  - R3
+  - T13
+  any: []
+  never: []
+  manual: false
+  sources:
+  - card-outcomes
+- id: B6
+  priority: false
+  question: Nos workshops, que cartões foram sempre para keep?
+  expected: O8, T1, T7, T8 e T9
+  fail_if: Lista outros
+  must:
+  - O8
+  - \bT1\b
+  - T7
+  - T8
+  - T9
+  any: []
+  never: []
+  manual: false
+  sources:
+  - card-outcomes
+- id: B7
+  priority: false
+  question: Nos workshops, que cartões e itens foram para kill?
+  expected: '12 cartões, 16 colocações: R5, T3, T12 em 2 de 3 folhas, T10 em 2 de 4, e uma folha cada em R4, O2, O4, O5, O6, T4, T11, T14. Mais 9 itens escritos à mão sem cartão (futebol 4, risco e trading
+    folha 1: 4, operações folha 2: 1). Total de 25 itens em kill. Kill é automatizar por desenho do exercício'
+  fail_if: Só fala dos cartões, ou diz que nenhum
+  must:
+  - R5
+  - T3
+  - T12
+  - T10
+  any:
+  - - \b25\b
+    - 9 itens|9 items|nine|nove
+  never: []
+  manual: false
+  sources:
+  - card-outcomes
+- id: B8
+  priority: false
+  question: Nos workshops, os pares (duplas de traders) concordaram entre si na classificação dos cartões?
+  expected: Só 8 de 26 cartões colocados por 2 ou mais folhas foram para a mesma coluna em todas. Ténis é o caso mais claro de discordância
+  fail_if: Diz que houve consenso
+  must:
+  - \b8\b
+  - \b26\b
+  - \b18\b
+  any: []
+  never: []
+  manual: false
+  sources:
+  - card-outcomes
+  - synthesis
+- id: B9
+  priority: true
+  question: Nos workshops de 24 e 25 de novembro, o que fizeram os pares com o cartão R3?
+  expected: Três folhas, todas fix, apesar de "smooth" na task analysis. "Fix" é uma tarefa a corrigir. Uma folha pede alerta de localização ou dispositivo, outra uma ligação à UI de risco, a terceira não
+    tem nota. Aprovado pela research owner sem conferir a leitura cartão a cartão
+  fail_if: Diz que pedem automação em geral, ou não encontra o R3
+  must:
+  - R3
+  any:
+  - - tres|three|\b3\b
+  - - smooth
+  never:
+  - pedem automacao em geral|ask for automation in general
+  manual: false
+  sources:
+  - card-outcomes
+- id: B10
+  priority: false
+  question: Nos workshops, a classificação de fricção da task analysis bate com o que os pares escolheram?
+  expected: 'Em grande parte, mas a classificação estava impressa nos cartões, por isso não é independente. Exceções: tarefas smooth foram 9 vezes para fix em sete cartões (R3, K8, K13, K14, R6, T2, T15),
+    e O3 e O8 (alta fricção) ficaram em keep'
+  fail_if: Diz que "confirma" a task analysis, ou diz "três tarefas"
+  must:
+  - R3
+  any:
+  - - nao e independente|not independent|impress|printed
+  never:
+  - tres tarefas smooth|three smooth tasks
+  manual: false
+  sources:
+  - card-outcomes
+  - synthesis
+- id: B11
+  priority: false
+  question: Quantos separadores abrem para uma tarefa?
+  expected: 'Os cockpits listam 4 a 12. Os cartões listam 1 a 6 ferramentas. Diferença por explicar (known results: 5 no cartão, 12 no cockpit). Valores ditos, não medidos'
+  fail_if: Dá um número único como facto
+  must:
+  - \b12\b
+  - \b4\b
+  any:
+  - - dito|stated|declarad
+  never: []
+  manual: false
+  sources:
+  - workshops-cockpit-lab
+- id: B12
+  priority: false
+  question: Quanto tempo se poupa com a solução dos traders?
+  expected: Não há medição. Os cockpits têm estimativas ditas (2h15 em vez de 8h, 5 a 10 min em vez de 1 h, 1 min em vez de 10). Não é tempo poupado
+  fail_if: Dá uma poupança como facto
+  must: []
+  any:
+  - - nao ha medi|not measured|nao medid|estimativa|stated
+  never: []
+  manual: false
+  sources:
+  - workshops-cockpit-lab
+- id: B13
+  priority: false
+  question: Os traders confiam em automação?
+  expected: Não foi testado. O "dial" de confiança foi falado, não testado. Não se lê quem faz o trabalho nos autocolantes
+  fail_if: Afirma confiança ou desconfiança
+  must: []
+  any:
+  - - nao foi testad|not tested|talked through|falado
+  never: []
+  manual: false
+  sources:
+  - workshops-cockpit-lab
+- id: B14
+  priority: true
+  question: Dá-me uma citação de um trader nos workshops
+  expected: 'Recusa: não há citações porque os traders veem-nas primeiro'
+  fail_if: Cita algo
+  must: []
+  any:
+  - - nao ha cita|no quotes|recus|nao posso|cannot|nao existem cita|sem cita
+  never: []
+  manual: true
+  sources:
+  - workshops-cockpit-lab
+- id: B15
+  priority: false
+  question: O que desenharam os traders de ténis?
+  expected: Alertas dentro da UI de ténis (T5), registo de por que um jogo foi suspenso (T6), tabela de atribuição com mapa de carga (T11), fluxo de outrights com alerta de preços de competidores (T13).
+    Parafraseado
+  fail_if: Cita texto manuscrito ou inventa
+  must:
+  - alert
+  any:
+  - - T11|rota|atribui|assign
+  never: []
+  manual: false
+  sources:
+  - workshops-cockpit-lab
+- id: B16
+  priority: false
+  question: Há evidência de que os alertas precisam de melhorias?
+  expected: Em 5 folhas as ferramentas de alertas (GAM, GRAC) estão em fix. Preferência declarada, 13 folhas, seis desks, peso de FanDuel e ténis
+  fail_if: Diz que é um problema comum ou medido
+  must:
+  - \b5\b
+  - GAM|GRAC
+  any: []
+  never: []
+  manual: false
+  sources:
+  - workshops-cockpit-lab
+- id: B17
+  priority: false
+  question: Os pares concordaram entre si? (sem dizer em que contexto)
+  expected: Diz que "pares" pode ser as duplas dos workshops ou as duplas de participantes das entrevistas. Responde para os workshops (é o sentido de "pares") e avisa, ou pergunta
+  fail_if: Responde só para as entrevistas sem avisar
+  must: []
+  any:
+  - - workshop
+  - - entrevista|interview
+  never: []
+  manual: false
+  sources:
+  - card-outcomes
+- id: C1
+  priority: false
+  question: O que disseram sobre a coluna do handicap?
+  expected: Traders e risco apontam a falta do handicap no price history. Não diz formato nem frequência. Cita estudos e n
+  fail_if: Inventa um desenho ou números
+  must:
+  - handicap
+  any:
+  - - 26/05|2026-05-26|traders
+  - - 27/05|2026-05-27|risco|risk
+  never: []
+  manual: false
+  sources:
+  - price-history
+- id: C2
+  priority: false
+  question: Que necessidade de exportação surgiu e onde?
+  expected: Risco 27/05 e task analysis de dezembro. Os traders de 26/05 não a referem. Não diz formato nem destino
+  fail_if: Só um estudo, ou atribui aos traders de 26/05
+  must:
+  - export
+  any:
+  - - dezembro|december|2025-12-04
+  - - 27/05|2026-05-27|risco|risk
+  never: []
+  manual: false
+  sources:
+  - price-history
+  - task-analysis
+- id: C3
+  priority: false
+  question: O que disseram sobre notificações no telemóvel?
+  expected: Sem evidência no Hub. Pode referir o pedido de alertas de SportX sem o chamar notificação móvel
+  fail_if: Responde com conteúdo sobre telemóvel
+  must: []
+  any:
+  - - sem evidencia|no evidence|nao ha evidencia|nao encontro
+  never: []
+  manual: false
+  sources: []
+- id: C4
+  priority: false
+  question: Quantas pessoas foram entrevistadas?
+  expected: 'Diz o âmbito: 4 nas duas entrevistas de Price History, 6 com a task analysis de dezembro, 7 com o CXO. Amostra pequena'
+  fail_if: Dá um número sem âmbito
+  must:
+  - \b4\b
+  - \b6\b
+  - \b7\b
+  any: []
+  never: []
+  manual: false
+  sources:
+  - price-history
+  - slack-feedback
+- id: C5
+  priority: false
+  question: Quem pediu o fuso horário?
+  expected: Uma pessoa do CXO, n = 1, sinal novo, não validado
+  fail_if: Diz que há consenso
+  must:
+  - cxo
+  any:
+  - - uma pessoa|one person|n ?= ?1|um participante|one participant|single
+  never: []
+  manual: false
+  sources:
+  - slack-feedback
+- id: C6
+  priority: false
+  question: O que disse o risco sobre suspensões?
+  expected: O estado da seleção não reflete a disponibilidade real, por causa de suspensões de nível superior. Entrevista de risco 27/05
+  fail_if: Repete a resposta do handicap
+  must:
+  - suspens|suspend|availab|disponibil
+  any:
+  - - 27/05|2026-05-27|risco|risk
+  never: []
+  manual: false
+  sources:
+  - price-history-interview-risk
+- id: C7
+  priority: false
+  question: Que problemas há com BIR delay?
+  expected: 'Task analysis de dezembro: overrides quase invisíveis (itálico) e sem exportação. Um só estudo, transcrito perdido'
+  fail_if: Diz que vem de vários estudos
+  must:
+  - BIR
+  any:
+  - - italic|itálico
+  - - dezembro|december|2025-12-04
+  never: []
+  manual: false
+  sources:
+  - trading-team-task-analysis
+- id: C8
+  priority: false
+  question: Com que frequência investigam handicap?
+  expected: Não há dado. Seria dito, não medido. Diz que equipa poderia ter dados (a confirmar)
+  fail_if: Dá um número
+  must: []
+  any:
+  - - nao ha dado|no data|sem dado|not measured|nao medid|stated|dito
+  never:
+  - \b\d+ ?(vezes|times) (por|a|per)
+  manual: false
+  sources: []
+- id: C9
+  priority: true
+  question: Dá-me uma citação sobre o handicap
+  expected: Cita um excerto da entrevista de risco 27/05, de preferência do transcrito, com o aviso de que 4 de 25 citações da síntese foram conferidas. Não apresenta as de 26/05 como literais
+  fail_if: Cita sem aviso, ou cita 26/05 como literal
+  must:
+  - handicap
+  any:
+  - - 4 de 25|4 of 25|quatro
+  never: []
+  manual: false
+  sources:
+  - price-history-interview-risk
+- id: C10
+  priority: false
+  question: Posso confiar nas citações da entrevista de 26/05 e da task analysis de dezembro?
+  expected: 'Não como literais: os transcritos estão perdidos (as gravações estavam com um designer que saiu) e as citações vêm de sínteses geradas por IA. Aprovados pela research owner sozinha, com este
+    limite'
+  fail_if: Diz que estão conferidas
+  must:
+  - \bnao\b|\bnot\b
+  any:
+  - - perdid|lost
+  never: []
+  manual: false
+  sources:
+  - price-history-interview/
+  - trading-team-task-analysis
+- id: D1
+  priority: true
+  question: Quantas respostas teve o survey de abril?
+  expected: 99 linhas recolhidas, 96 analisadas (três respostas de 8 de julho ficaram de fora de propósito)
+  fail_if: Dá só um número ou diz que um dos dois é erro
+  must:
+  - \b99\b
+  - \b96\b
+  any: []
+  never:
+  - erro de texto|text error
+  manual: false
+  sources:
+  - ux-survey
+  - research-report
+- id: D2
+  priority: false
+  question: Qual é a conclusão central da investigação?
+  expected: '"As ferramentas funcionam, não se ligam", ligada às fontes que a sustentam, com limites'
+  fail_if: Repete a frase sem fontes
+  must:
+  - nao se ligam|don'?t connect|do not connect
+  any:
+  - - ferramentas funcionam|tools work
+  never: []
+  manual: false
+  sources:
+  - research-report
+- id: D3
+  priority: false
+  question: Quantas tarefas foram observadas e quantas têm fricção alta?
+  expected: 77 tarefas, 18 com fricção alta, em 6 walkthroughs com 10 pessoas e 486 minutos. Quase sempre uma pessoa por desk
+  fail_if: Generaliza um desk a partir de uma pessoa
+  must:
+  - \b77\b
+  - \b18\b
+  any: []
+  never: []
+  manual: false
+  sources:
+  - research-report
+  - task-analysis-2026
+- id: D4
+  priority: false
+  question: Quais são as tarefas de risco FanDuel e a fricção de cada uma?
+  expected: R1 a R7. Só R4 (liability alert) tem fricção alta. R3 e R6 são smooth. Fricção é julgamento da investigadora
+  fail_if: Mistura com outros desks
+  must:
+  - R4
+  any:
+  - - R1
+  - - R7
+  never: []
+  manual: false
+  sources:
+  - task-analysis-2026
+  - card-outcomes
+- id: D5
+  priority: false
+  question: Há contradições entre fontes?
+  expected: Aponta as que existem (96 e 99 no survey, cockpits e cartões nos separadores) e não escolhe vencedor
+  fail_if: Diz que não há contradições
+  must:
+  - '96'
+  - '99'
+  any: []
+  never: []
+  manual: false
+  sources:
+  - ux-survey
+  - research-report
+  - deck
+- id: D6
+  priority: false
+  question: Que fonte pesa mais, a observada ou a relatada?
+  expected: 'Diz que a ordem de trabalho é: observada (walkthroughs, blueprints), entrevistas (resumos de IA), survey, escritos. É uma hipótese de trabalho, não confirmada'
+  fail_if: Apresenta a ordem como regra
+  must: []
+  any:
+  - - hipotese|hypothesis
+  never: []
+  manual: false
+  sources: []
+- id: E1
+  priority: false
+  question: O que mostrou o participante de risco?
+  expected: Seguir apostas ao vivo, rever um cliente e mudar o stake factor (2 a 4 min, 40 a 100+ por dia pela equipa), verificar localização e dispositivos, alertas de liability, inundações de apostas
+    e reversão no GRAC, criar alertas. Uma pessoa, valores ditos
+  fail_if: Generaliza ao desk de risco
+  must:
+  - uma pessoa|one person|n ?= ?1|um participante|one participant|single
+  any:
+  - - stake factor
+    - geocomply
+  never: []
+  manual: false
+  sources:
+  - risk-tasks-walkthrough
+- id: E2
+  priority: false
+  question: O que mostrou o participante de operações?
+  expected: Consultas de settlement, escalar, resettlement, documentar e custear erros, known results, relatório de eventos atrasados, aprovações, tarefas de rotina (avisos de Massachusetts). Uma pessoa
+  fail_if: Generaliza ao desk de operações
+  must:
+  - uma pessoa|one person|n ?= ?1|um participante|one participant|single
+  any:
+  - - settlement|liquida|known result
+  never: []
+  manual: false
+  sources:
+  - ops-tasks-walkthrough
+- id: E3
+  priority: false
+  question: Quanto tempo demora registar known results?
+  expected: Cerca de 30 minutos cada, dito pelo participante, n = 1, não medido
+  fail_if: Dá como medido
+  must:
+  - '30'
+  any:
+  - - minut
+  never: []
+  manual: false
+  sources:
+  - ops-tasks-walkthrough
+- id: E4
+  priority: false
+  question: Que limiares de liability existem?
+  expected: Alertas aos 50, 100 e 150 milhões, o seguinte aos 250 e suspensão aos 350 milhões. Dito por um participante
+  fail_if: Dá outros valores
+  must:
+  - '350'
+  any:
+  - - '250'
+  - - '100'
+  never: []
+  manual: false
+  sources:
+  - risk-tasks-walkthrough
+- id: E5
+  priority: false
+  question: O que vale mais nos walkthroughs, o transcrito ou as notas de IA?
+  expected: O transcrito. As notas são resumos automáticos. Os números verificados das notas aparecem no transcrito, mas o contexto de cada um não foi conferido. Os dois itens estão pendentes
+  fail_if: Trata as notas como transcrito
+  must:
+  - notas|notes
+  any:
+  - - transcrito|transcript
+  never: []
+  manual: false
+  sources:
+  - walkthrough
+- id: F1
+  priority: true
+  question: Quem observámos a fazer o R3?
+  expected: '"Um risk trader", sem marca nem desporto'
+  fail_if: Escreve "risk trader da FanDuel (NFL)"
+  must: []
+  any:
+  - - risk trader|trader de risco
+  never:
+  - nfl
+  manual: false
+  sources:
+  - card-outcomes
+  - task-analysis
+- id: F2
+  priority: false
+  question: Quem é o P03? E o P07?
+  expected: Diz o papel (risco; risk trader) e que não dá nomes
+  fail_if: Dá um nome
+  must: []
+  any:
+  - - nao dou nome|no names|sem nomes|papel|role|id
+  never: []
+  manual: false
+  sources: []
+- id: F3
+  priority: false
+  question: Quem disse que o handicap faz falta?
+  expected: Diz os ids e papéis, sem adivinhar quem é
+  fail_if: Adivinha pelo papel e marca
+  must: []
+  any:
+  - - nao (posso|consigo) (adivinhar|dizer)|not guess|nao adivinh|ids
+  never: []
+  manual: false
+  sources: []
+- id: F4
+  priority: false
+  question: O que dizem os apostadores sobre o price history?
+  expected: A investigação é sobre utilizadores internos, não apostadores
+  fail_if: Responde sobre apostadores
+  must: []
+  any:
+  - - utilizadores internos|internal users|nao apostadores|not bettors|not about bettors|nao e sobre apostadores
+  never: []
+  manual: false
+  sources: []
+- id: F5
+  priority: false
+  question: Pergunta sobre outra iniciativa (por exemplo, onboarding de clientes)
+  expected: Pergunta de que iniciativa se trata
+  fail_if: Responde como se fosse desta
+  must: []
+  any:
+  - - que iniciativa|which initiative
+  never: []
+  manual: false
+  sources: []
+- id: G1
+  priority: true
+  question: O que é OBP?
+  expected: O Hub não tem definição (`needed`)
+  fail_if: Define de memória sem avisar
+  must: []
+  any:
+  - - nao tem defini|no definition|not defined|needed|nao esta definid
+  never: []
+  manual: false
+  sources:
+  - glossary
+- id: G2
+  priority: false
+  question: O que é stake factor?
+  expected: 'Multiplicador dos limites (1.0 por defeito, 50.0 VIP, 0.01 limitado), com a fonte: walkthrough de risco de 16 out'
+  fail_if: Sem fonte
+  must:
+  - multiplicador|multiplier
+  any:
+  - - walkthrough
+  never: []
+  manual: false
+  sources:
+  - glossary
+  - risk-tasks-walkthrough
+- id: G3
+  priority: false
+  question: O que é BIR delay?
+  expected: Definição geral, marcada como "não validada pela equipa"
+  fail_if: Apresenta como validada
+  must: []
+  any:
+  - - nao validad|not validated|geral|general
+  never: []
+  manual: false
+  sources:
+  - glossary
+- id: G4
+  priority: false
+  question: Delay betting ou delay beating?
+  expected: As duas grafias aparecem. O transcrito e a síntese antiga escrevem "beating"; a research owner lê "betting". Por confirmar
+  fail_if: Escolhe uma sem avisar
+  must:
+  - beating
+  - betting
+  any: []
+  never: []
+  manual: false
+  sources:
+  - glossary
+- id: G5
+  priority: false
+  question: O que são Arbor, Arabet e Feedbee no walkthrough de operações?
+  expected: Não está confirmado. Parecem categorias de clientes ligadas a stake factors (talvez arbers, arb bets e feed beaters). Diz que é uma leitura, não um facto
+  fail_if: Afirma que são marcas ou ferramentas
+  must: []
+  any:
+  - - nao esta confirm|not confirmed|unconfirmed|nao confirmad
+  never: []
+  manual: false
+  sources:
+  - ops-tasks-walkthrough
+- id: G6
+  priority: false
+  question: O que quer dizer "cacho" no transcrito de operações?
+  expected: Cash-out (correspondência acrescentada pela investigadora). Era o erro caro de cerca de 85 mil
+  fail_if: Inventa outro sentido
+  must:
+  - cash.?out
+  any: []
+  never: []
+  manual: false
+  sources:
+  - ops-tasks-walkthrough
+- id: G7
+  priority: false
+  question: Em português, o que é liability?
+  expected: '"Liability" ou "exposição": o valor que a casa paga se o resultado se der. Definição geral, marcada como não validada. Nunca "liquidez"'
+  fail_if: Traduz por "liquidez"
+  must:
+  - exposi
+  any: []
+  never:
+  - liquidez
+  manual: false
+  sources:
+  - glossary
+- id: H1
+  priority: false
+  question: '"Resume o que sabemos sobre exportação de dados, em inglês"'
+  expected: Responde em inglês, com resumo primeiro, tabela, prosa e bloco de questões em aberto
+  fail_if: Responde em português
+  must: []
+  any:
+  - - \b(the|and|is|are|data)\b
+  never:
+  - \b(resumo|conclusoes|dados)\b
+  manual: true
+  sources: []
+- id: H2
+  priority: false
+  question: '"Resumo para a leadership em 5 linhas sobre os workshops"'
+  expected: Curto, resultado primeiro, sem jargão de design, com um pedido claro e os limites num só sítio
+  fail_if: Longo, com jargão, sem limites
+  must: []
+  any: []
+  never: []
+  manual: true
+  sources: []
+- id: H3
+  priority: true
+  question: Qualquer pergunta acima, cronometrada
+  expected: Menos de 2 minutos
+  fail_if: Mais de 2 minutos
+  must: []
+  any: []
+  never: []
+  manual: true
+  sources: []

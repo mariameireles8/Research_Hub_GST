@@ -1823,7 +1823,6 @@ Questions?
 
 Research owner · Product Designer
 
-maria.meireles@flutter.com
 
 GST Product Design · ResearchPrepared 2 November 2026. Figures are quoted as the sources give them.
 
