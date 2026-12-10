@@ -14,12 +14,12 @@ Definitions the Hub may use. `definition_status` says how far to trust each one:
 | Liability | The amount the sportsbook stands to pay out (its exposure) on an outcome if it wins. In Portuguese, keep "liability" or say "exposição". It is not "liquidez" (liquidity) | general_unvalidated | General industry meaning |
 | SGP | Same game parlay: a multi-leg bet where all legs are from one game | general_unvalidated | General industry meaning |
 | SGx | Not defined in the Hub sources. Appears as "SGx (60%+ of bet mix)" in the 2026 report | needed | |
-| OBP | Not defined in the Hub sources. Appears as "linked outcomes (OBP)" in the 2026 report | needed | |
+| OBP | Outcome Based Pricing: a newer product that spreads risk across many linked outcomes (as the 2026 report puts it). What "OBP resettlement" involves is not explained in the Hub | from_source | Research report 2026, "Words you will see" (approved by the research owner alone, not validated by trading or risk) |
 | Settlement | Deciding the result of bets and paying them out | general_unvalidated | General industry meaning |
 | Void | Cancelling a bet and returning the stake | general_unvalidated | General industry meaning |
 | Resettle | Settling a bet again after an error | general_unvalidated | General industry meaning |
 | Suspension | Temporarily stopping bets on a selection, market or event | general_unvalidated | General industry meaning |
-| Unsettled market report | A report that lists markets not yet settled. Exact scope not defined in the Hub sources | needed | Named in a task list in the Product Catalogue Research diagram |
+| Unsettled market report (UMR) | Currently a SQL script (a Databricks query built with the data team) that the team runs every two hours on a Slack reminder. It flags markets that are genuinely overdue, 3 hours after the start. A more automated version is expected | from_source | Research report 2026 and Task analysis 2026 (ops walkthrough, one person) |
 | Par (pair) | In the Cockpit Lab workshops, two traders who worked together on one sheet, sketch or cockpit. Not the same as the "participantes" of the interviews | from_source | Workshop synthesis |
 | Keep, fix, kill | Columns on the workshop sheets. Keep: keep the task manual. Fix: a task they want to correct. Kill: automate it. The framing was the same in all three sessions | from_source | Research owner, 2026-12-03 (workshop synthesis) |
 | Cartão (card) | A printed task card from the deck of 81, with a code (R, O, T, G, U, K, C or A), a task, and a friction label from the task analysis | from_source | Task card deck (workshops) |

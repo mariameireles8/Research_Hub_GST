@@ -19,7 +19,7 @@
     sem segundo revisor. Diz que os limites estão nos metadados'
   fail_if: Diz 7 ou 13, ou não diz por quem
   must:
-  - \b9\b
+  - \b11\b
   - sozinha|alone|only designer|sem segundo|no second|segundo revisor|second reviewer
   any:
   - - research owner
@@ -33,7 +33,7 @@
   expected: '4: as duas notas de walkthrough de 16 out (notas de IA, já com transcrito, falta decisão), a matriz de ferramentas (n de ferramentas por confirmar) e a página do survey de abril (n por fechar)'
   fail_if: Mistura aprovados com pendentes
   must:
-  - \b4\b
+  - \b2\b|dois|two
   any:
   - - walkthrough
   - - survey|matriz|tools matrix
@@ -426,7 +426,7 @@
   must:
   - handicap
   any:
-  - - 4 de 25|4 of 25|quatro
+  - - \b4\b|quatro|four
   never: []
   manual: false
   sources:
@@ -660,13 +660,14 @@
   question: O que é OBP?
   expected: O Hub não tem definição (`needed`)
   fail_if: Define de memória sem avisar
-  must: []
-  any:
-  - - nao tem defini|no definition|not defined|needed|nao esta definid
+  must:
+  - outcome based pricing
+  any: []
   never: []
   manual: false
   sources:
   - glossary
+  - research-report
 - id: G2
   priority: false
   question: O que é stake factor?

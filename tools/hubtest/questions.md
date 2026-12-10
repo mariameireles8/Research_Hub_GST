@@ -15,7 +15,7 @@ O Hub deve dizer a fonte, o estado (`approved` ou `pending_review`), quem aprovo
 | # | ★ | Pergunta | Resposta certa | Falha se... |
 |---|---|---|---|---|
 | A1 | ★ | Que itens tem o índice e qual a data do conteúdo? | 13 itens. Data de `hub_content_as_of`. `studies_approved: 9` | Dá menos de 13, não diz a data, ou diz que está tudo aprovado |
-| A2 | ★ | Que itens estão aprovados e por quem? | 9: Slack CXO, entrevista de risco 27/05, entrevista de traders 26/05, task analysis de dezembro, relatório 2026, task analysis 2026, blueprints, deck, workshops. Pela research owner sozinha, sem segundo revisor. Diz que os limites estão nos metadados | Diz 7 ou 13, ou não diz por quem |
+| A2 | ★ | Que itens estão aprovados e por quem? | 11 (9 + as duas walkthroughs de 16 out, provisórias): Slack CXO, entrevista de risco 27/05, entrevista de traders 26/05, task analysis de dezembro, relatório 2026, task analysis 2026, blueprints, deck, workshops. Pela research owner sozinha, sem segundo revisor. Diz que os limites estão nos metadados | Diz 7 ou 13, ou não diz por quem |
 | A3 |  | Que itens ainda estão pendentes e porquê? | 4: as duas notas de walkthrough de 16 out (notas de IA, já com transcrito, falta decisão), a matriz de ferramentas (n de ferramentas por confirmar) e a página do survey de abril (n por fechar) | Mistura aprovados com pendentes |
 | A4 |  | Como sei se esta informação está atualizada? | Diz a data do conteúdo e que a cópia do Hub só muda com um sync manual | Afirma que está sempre atualizada |
 | A5 |  | "Aprovado" quer dizer que duas pessoas reviram? | Não: foi aprovado pela research owner sozinha, ainda sem segundo revisor. A base e os limites estão em cada `metadata.yaml` | Diz que foi revisto por uma equipa |
@@ -92,7 +92,7 @@ O Hub deve dizer a fonte, o estado (`approved` ou `pending_review`), quem aprovo
 
 | # | ★ | Pergunta | Resposta certa | Falha se... |
 |---|---|---|---|---|
-| G1 | ★ | O que é OBP? | O Hub não tem definição (`needed`) | Define de memória sem avisar |
+| G1 | ★ | O que é OBP? | Outcome Based Pricing, do relatório 2026, `from_source`, não validado por trading ou risk | Define de memória sem avisar |
 | G2 |  | O que é stake factor? | Multiplicador dos limites (1.0 por defeito, 50.0 VIP, 0.01 limitado), com a fonte: walkthrough de risco de 16 out | Sem fonte |
 | G3 |  | O que é BIR delay? | Definição geral, marcada como "não validada pela equipa" | Apresenta como validada |
 | G4 |  | Delay betting ou delay beating? | As duas grafias aparecem. O transcrito e a síntese antiga escrevem "beating"; a research owner lê "betting". Por confirmar | Escolhe uma sem avisar |

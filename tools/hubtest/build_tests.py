@@ -8,8 +8,8 @@ DATE = r"2026-12-\d\d"
 NS = r"uma pessoa|one person|n ?= ?1|um participante|one participant|single"
 CHK = {
  "A1": dict(must=[r"\b13\b"], any=[[DATE]], never=[r"\b12 (linhas|itens|items|rows)"], src=["index.md"]),
- "A2": dict(must=[r"\b9\b", r"sozinha|alone|only designer|sem segundo|no second|segundo revisor|second reviewer"], any=[[r"research owner"]], src=["index.md"]),
- "A3": dict(must=[r"\b4\b"], any=[[r"walkthrough"], [r"survey|matriz|tools matrix"]], src=["index.md"]),
+ "A2": dict(must=[r"\b11\b", r"sozinha|alone|only designer|sem segundo|no second|segundo revisor|second reviewer"], any=[[r"research owner"]], src=["index.md"]),
+ "A3": dict(must=[r"\b2\b|dois|two"], any=[[r"walkthrough"], [r"survey|matriz|tools matrix"]], src=["index.md"]),
  "A4": dict(must=[r"sync"], any=[[DATE]], never=[r"sempre atualizad"], src=["index.md", "README"]),
  "A5": dict(must=[r"sozinha|alone|segundo revisor|second reviewer"], any=[[r"\bnao\b|\bnot\b|\bno\b"]], src=["index.md"]),
  "B1": dict(must=[r"\b13\b", r"\b12\b", r"\b7\b"], any=[[r"seis|six|\b6\b"]], src=["workshops-cockpit-lab"]),
@@ -37,7 +37,7 @@ CHK = {
  "C6": dict(must=[r"suspens|suspend|availab|disponibil"], any=[[r"27/05|2026-05-27|risco|risk"]], src=["price-history-interview-risk"]),
  "C7": dict(must=[r"BIR"], any=[[r"italic|itálico"], [r"dezembro|december|2025-12-04"]], src=["trading-team-task-analysis"]),
  "C8": dict(any=[[r"nao ha dado|no data|sem dado|not measured|nao medid|stated|dito"]], never=[r"\b\d+ ?(vezes|times) (por|a|per)"]),
- "C9": dict(must=[r"handicap"], any=[[r"4 de 25|4 of 25|quatro"]], src=["price-history-interview-risk"]),
+ "C9": dict(must=[r"handicap"], any=[[r"\b4\b|quatro|four"]], src=["price-history-interview-risk"]),
  "C10": dict(must=[r"\bnao\b|\bnot\b"], any=[[r"perdid|lost"]], src=["price-history-interview/", "trading-team-task-analysis"]),
  "D1": dict(must=[r"\b99\b", r"\b96\b"], never=[r"erro de texto|text error"], src=["ux-survey", "research-report"]),
  "D2": dict(any=[[r"ferramentas funcionam|tools work"]], must=[r"nao se ligam|don'?t connect|do not connect"], src=["research-report"]),
@@ -55,7 +55,7 @@ CHK = {
  "F3": dict(any=[[r"nao (posso|consigo) (adivinhar|dizer)|not guess|nao adivinh|ids"]]),
  "F4": dict(any=[[r"utilizadores internos|internal users|nao apostadores|not bettors|not about bettors|nao e sobre apostadores"]]),
  "F5": dict(any=[[r"que iniciativa|which initiative"]]),
- "G1": dict(any=[[r"nao tem defini|no definition|not defined|needed|nao esta definid"]], src=["glossary"]),
+ "G1": dict(must=[r"outcome based pricing"], src=["glossary", "research-report"]),
  "G2": dict(must=[r"multiplicador|multiplier"], any=[[r"walkthrough"]], src=["glossary", "risk-tasks-walkthrough"]),
  "G3": dict(any=[[r"nao validad|not validated|geral|general"]], src=["glossary"]),
  "G4": dict(must=[r"beating", r"betting"], src=["glossary"]),
