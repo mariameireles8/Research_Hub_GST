@@ -16,7 +16,7 @@ sample:
     - "Task walkthroughs: 6 walkthroughs, 10 people, 77 tasks, 486 minutes"
     - "Survey: 99 rows collected in April 2026, of which 96 were analysed (the first 96; three responses from 8 July were left out on purpose, per the report). 45 answers in November (preliminary)"
     - "Workshops: 3 sessions on 24-25 Nov 2026, 13 sheets, 12 sketches, 7 cockpits"
-  skew_note: "FanDuel is 60% of the April survey but 2 of 10 observed people. Friction ratings, impact and effort in the report are researcher judgement."
+  skew_note: "FanDuel is about 54% to 67% of April survey respondents (11% of November) but 2 of 10 observed people. The earlier 60% could not be traced to the survey file. Friction ratings, impact and effort in the report are researcher judgement."
 source_files:
   - "Original HTML in sources/html/ (outside approved/)"
 limits:

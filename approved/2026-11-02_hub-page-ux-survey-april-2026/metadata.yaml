@@ -16,5 +16,6 @@ sample:
 source_files:
   - "GTT-RT_User_Experience_Survey_2026-021126-122554.pdf (Research Hub export, 2026-11-02 or 2026-10-16)"
 limits:
+  - "The division split on this page (60% FanDuel, 19% UKI) and the AI split (about 75% FanDuel, about 20% UKI) could not be traced to the survey file. The 2026 report (change log v1 to v2) no longer uses them: April mix is about 54% FanDuel (up to 67%) and 17% UKI."
   - "Machine text extraction from PDF. Tables and layout may be imperfect."
 tags: []

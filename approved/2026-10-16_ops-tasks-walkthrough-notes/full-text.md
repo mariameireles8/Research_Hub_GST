@@ -1,6 +1,6 @@
 # Ops tasks walkthrough, 16 Oct 2026 (AI meeting notes) (full text)
 
-> Text extracted from the original PDF, content not rewritten. Status: pending_review.
+> Text extracted from the original PDF, content not rewritten. Status: approved provisionally by the research owner on 2026-12-09 (basis and limits in `metadata.yaml`).
 > These are AI-generated meeting notes, not a verbatim transcript. The participant's name and the researcher's name were replaced by roles. A reviewer must check for other names.
 
 Ops - tasks walkthrough 2026-10-16
@@ -75,7 +75,7 @@ Settlement Delay & Dispute Workflow​
 Known Results & Late Bets​
 
 • Late Bets Process:
-   ◦ A new report/tool was built (by Matthew D'Agosto) to document known results, which is
+   ◦ A new report/tool was built (by [a colleague]) to document known results, which is
       easier than the previous macro-based process. 11
 
    ◦ The process involves recording the known result timestamp and suspension timestamp
