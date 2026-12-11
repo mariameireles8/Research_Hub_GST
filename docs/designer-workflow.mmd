@@ -1,0 +1,68 @@
+%% Research Hub: designer workflow. Companion to docs/designer-guide.md
+%% Solid boxes: described in the repo files. Dashed purple boxes: PROPOSED, not in any file.
+%% Not visible from the repo (see guide section 5): Hub Project settings, product team repo, branch protection.
+%% Sources: README.md, inbox/README.md, .github/*, tools/*, approved/*
+flowchart TD
+  classDef proposed fill:#eeedfe,stroke:#3c3489,stroke-dasharray:5 3,color:#3c3489
+  classDef auto fill:#f0f2f5,stroke:#667189,color:#2b3550
+  classDef hub fill:#18284f,stroke:#18284f,color:#ffffff
+  classDef unknown fill:#fff4d6,stroke:#b27b00,color:#5a3e00
+
+  A["New material arrives<br/>interview, walkthrough, survey, report, Slack feedback"] --> B{"Real names, or data still preliminary?<br/>(inbox/README.md)"}
+
+  subgraph D["Designer: add"]
+    B -- "Yes" --> C["Keep in inbox/<br/>The Hub does not read it"]
+    C --> C2["Wait: names replaced by roles,<br/>survey closed, or research owner decides what to exclude"]
+    C2 --> E
+    B -- "No" --> E["Transcript?<br/>Pseudonymise with tools/pseudonymise_vtt.py<br/>Original stays outside the repo"]
+    E --> F["Ingest with skill research-hub-ingest<br/>Folder approved/YYYY-MM-DD_slug/<br/>metadata.yaml with status: pending_review<br/>Add a row to approved/index.md"]
+    F --> G["Open pull request<br/>(.github/pull_request_template.md)"]
+  end
+
+  G --> H["check-hub runs check_repo.py<br/>only if approved/** or tools/hubtest/** changed"]:::auto
+  H -- "FAIL" --> F
+  H -- "pass" --> I
+
+  subgraph R["Reviewer: a different designer"]
+    I["Check quotes against source<br/>Check names removed from all files"]
+    I --> J{"Pass?"}
+    J -- "No" --> F
+    J -- "Yes" --> K["Set status: approved, reviewed_by (role), review_basis<br/>Also reviewed_on, sample, limits (required by check_repo.py)"]
+    K --> K2{"Second reviewer<br/>available?"}
+    K2 -- "No" --> X["Log an exception<br/>README.md, Exceptions log"]
+    K2 -- "Yes" --> L
+    X --> L["Merge to main"]
+  end
+
+  L --> M["Action update-hub-date:<br/>hub_content_as_of and studies_approved"]:::auto
+  M --> M2{"Action ran?"}
+  M2 -- "No" --> M3["Edit hub_content_as_of by hand<br/>with the merge date and commit"]
+  M2 -- "Yes" --> N
+  M3 --> N["Press Sync on the Hub Project<br/>Who may do this: not stated"]:::unknown
+  N --> O["Hub answers from its synced copy<br/>and repeats hub_content_as_of"]:::hub
+
+  subgraph V["Check the Hub's answers (tools/hubtest)"]
+    O --> P["Layer 2: paste batch-prompt.md in the Hub Project<br/>Layer 3: python3 grade.py answers.md"]
+    P --> Q{"FAIL or REVIEW?"}
+    Q -- "Yes" --> Q2["Human read. Fix the cause in the item or glossary<br/>Add a row: Corrections after approval"]
+    Q2 --> F
+    Q -- "No" --> Z
+  end
+  P -.- P0["PROPOSED: run layers 2 and 3 after every Sync<br/>No cadence is written in the files"]:::proposed
+
+  Q2 --> LOG["Decision log, Exceptions log, Corrections table<br/>all in README.md"]
+  X --> LOG
+  Z["Keep fresh<br/>approved/to-verify.md, hub_content_as_of"] --> A2["New evidence or a correction<br/>goes back to the start"]
+  A2 --> A
+
+  subgraph PR["PROPOSED: checked digest for the product team"]
+    DG1["Pick a topic and an audience<br/>PMs, delivery POs or leadership"]:::proposed
+    DG1 --> DG2["Check every source: status: approved<br/>Check the status, not the folder"]:::proposed
+    DG2 --> DG3["Write the digest from the template"]:::proposed
+    DG3 --> DG4{"Checker: a different designer<br/>passes checker's list?"}:::proposed
+    DG4 -- "No" --> DG3
+    DG4 -- "Yes" --> DG5["Pull request in the product team repo<br/>The product repo owner merges"]:::proposed
+    DG5 --> DG6["Questions from product go back to<br/>Check the Hub's answers"]:::proposed
+  end
+  Z -.-> DG1
+  DG6 -.-> P
