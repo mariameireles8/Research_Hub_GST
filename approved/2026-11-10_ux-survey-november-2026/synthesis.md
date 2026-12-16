@@ -5,12 +5,12 @@
 ## Summary and key points
 
 - **n = 50, anonymous.** The 45 answers used in the 2026 report as "preliminary" are the first 45 rows of this file. Five answers came in later (25, 29 and 30 November, 30 November and 1 December). Every preliminary headline moved by 4 points or less (largest: historical data, 38% to 42% agree). No conclusion in the 2026 report changes.
-- **Access is still the worst-rated item.** 22% say getting tool access is easy and 56% say it is not (April: 20% and 57%). Logins, two-factor prompts and re-authentication are also the most-named slow-down in the free text (about 15 of the 50 who answered; a keyword reading, not formal coding).
+- **Access is still the worst-rated item.** 22% say getting tool access is easy and 56% say it is not (April: 20% and 57%). Logins, two-factor prompts and re-authentication are also the most-named slow-down in the free text (about 15 of the 49 who answered; a keyword reading, not formal coding).
 - **Three things look different from April, and one looks better.** Six or more logins a day (36% to 58%), disagreement that layouts are consistent (19% to 36%) and disagreement that the tools are easy to use (5% to 16%) are higher. Routine tasks being automated enough is better (23% to 44%). Different people answered each wave, so these are two snapshots, not a trend (see the limits).
 - **People can learn the tools and trust the data** (84% easy to learn, 70% data accurate and current, 66% trust that colleagues see the same figures). **Data does not flow between tools**: 36% agree it does, 42% disagree.
 - **The most-ticked sources of mental load:** repeating the same information in several places (26 of 50), slow or unreliable systems when it matters most (23), not finding what is needed quickly (21), too many alerts and notifications (18).
 - **People build their own fixes.** 18 of 50 have built or set up a tool (15 use it regularly, 3 rarely) and 23 more would like to. In the free text the tools are mostly browser extensions, scripts and pricing models, plus a few assistants and bots. At least 4 respondents describe a self-built extension that opens or links the tools for one customer or bet.
-- **Who answered changed a lot since April.** UKI 32% (16), Sportsbet 26% (13), FanDuel 16% (8), International 12% (6), Flutter Group Functions 6% (3), other or not stated 8% (4). In April about 54% were one US brand.
+- **Who answered changed a lot since April.** UKI 32% (16), Sportsbet 26% (13), FanDuel 16% (8), International 12% (6), Flutter Group Functions 8% (4), Flutter Brazil 4% (2), not stated 2% (1). In April about 54% were one US brand.
 
 ## Who answered (n = 50)
 
@@ -20,10 +20,11 @@
 | Sportsbet | 13 | 26% |
 | FanDuel | 8 | 16% |
 | International | 6 | 12% |
-| Flutter Group Functions | 3 | 6% |
-| Other or not stated (Flutter Brazil, BN, GST, no answer, as written) | 4 | 8% |
+| Flutter Group Functions (includes the answer "GST") | 4 | 8% |
+| Flutter Brazil (includes the answer "BN") | 2 | 4% |
+| Not stated | 1 | 2% |
 
-Country: Ireland 25, Australia 18, United States or Brazil 6, not stated 1. Time in role: under 1 year 12, 1 to under 3 years 18, 3 to under 7 years 14, 7 or more years 6. Roles (Hub coding of the free-text role): trader 24, risk, operations or combined risk and trading 18, manager or lead 4, senior trader 3, not stated 1. Every group is small. Division-level claims are weaker than headline ones.
+Country: Ireland 25, Australia 18, United States or Brazil 6, not stated 1. Brand grouping and the scales were confirmed by the research owner on 2026-12-16. Time in role: under 1 year 12, 1 to under 3 years 18, 3 to under 7 years 14, 7 or more years 6. Roles (Hub coding of the free-text role): trader 24, risk, operations or combined risk and trading 18, manager or lead 4, senior trader 3, not stated 1. Every group is small. Division-level claims are weaker than headline ones.
 
 ## April, the preliminary November set and the final November set
 
@@ -46,7 +47,7 @@ April n = 96 (the first 96 of 99 rows, as in the 2026 report). Preliminary Novem
 | Routine tasks are automated enough (agree) | 23% | 44% | 44% | Likely higher (z = 2.6) |
 | Six or more separate logins a day | 36% | 58% | 58% | Likely higher (z = 2.5) |
 
-Not comparable between waves, so shown for November only: three separate time questions (April asked one). At least 15 minutes a day lost to switching 70% (35 of 50), to re-entering data 56% (28), to searching for information 78% (39). At least 30 minutes: switching 30% (15), re-entering 24% (12), searching 46% (23). All stated, not measured. Internal tools used every day: 64% use 7 or more (32 of 50). Overlap between tools: 38% say some or significant overlap (19), 42% none (21). Efficiency of internal tools 6.82 on the survey's scale, satisfaction 3.68 (external: 6.88 and 3.72). The export does not carry the scale labels.
+Not comparable between waves, so shown for November only: three separate time questions (April asked one). At least 15 minutes a day lost to switching 70% (35 of 50), to re-entering data 56% (28), to searching for information 78% (39). At least 30 minutes: switching 30% (15), re-entering 24% (12), searching 46% (23). All stated, not measured. Internal tools used every day: 64% use 7 or more (32 of 50). Overlap between tools: 38% say some or significant overlap (19), 42% none (21). Mean efficiency of internal tools 6.82 on a 0 to 10 scale, mean satisfaction 3.68 on a 1 to 5 smiles scale (external: 6.88 and 3.72).
 
 ## What only November asks
 
@@ -61,7 +62,7 @@ Counts are respondents, by an AI reading of the free text. They are not formal c
 
 | Theme | About how many | Examples of what is said (verbatim in `full-text.md`) |
 |---|---|---|
-| Logins, two-factor prompts, re-authentication, access requests | 15 of 50 in "what slows you down most" | Repeated sign-ins across tools and brands. Several raise access tickets one tool at a time (IDs 11, 14, 37, 40) |
+| Logins, two-factor prompts, re-authentication, access requests | 15 of 49 in "what slows you down most" | Repeated sign-ins across tools and brands. Several raise access tickets one tool at a time (IDs 11, 14, 37, 40) |
 | Repeating or re-entering the same data, copy and paste between tools | about 10 | IDs and customer details copied between the bet monitor, the customer tool and the bet history (IDs 8, 24, 27, 42, 43, 48, 50) |
 | Three brands, three of the same tool | about 8 | Separate OpenBet instances per brand, actions repeated per brand (IDs 2, 16, 24, 26, 35) |
 | GAM alerts (noise, volume, unclear instructions) | at least 7 critical, 1 positive | Alerts for every sport, the double-settlement alert, alerts already seen in the bet monitors (IDs 6, 10, 35, 39, 41, 43, 45, 50) |
@@ -83,16 +84,14 @@ Counts are respondents, by an AI reading of the free text. They are not formal c
 - The export holds no desk field. Role was free text and was grouped by keyword. The Hub grouping may not match the April coding.
 - All times and volumes are stated, not measured. Usage analytics or task timing data would measure them (role to confirm: the team that holds trading performance data).
 - Free-text counts are an AI keyword reading, not coded by a person. Quotes in `full-text.md` are the survey's own words. Line breaks were collapsed.
-- The scale of the efficiency and satisfaction items is inferred from the values, because the export has no labels.
-- The 2026 report's "International and Global" group for November (12 of 45) was rebuilt as International, Group Functions and the Brazil, BN and GST answers. The exact earlier coding was not available.
+- The 2026 report's "International and Global" group for November (12 of 45) was rebuilt as International, Group Functions and Flutter Brazil. The exact earlier coding was not available. For 50 responses the group is 12, plus 1 respondent with no brand.
 - Not reviewed by anyone yet. The summary and the full text were produced by an AI assistant from the export.
 
 ## Open questions, doubts and gaps
 
 | Question | Who could answer |
 |---|---|
-| Are "BN", "GST" and "Flutter Brazil" three different groups? They are shown as written. | Research owner or the survey owner |
-| What is the scale of the efficiency (1 to 10?) and satisfaction (1 to 5?) items? | Survey owner |
+| Was the survey closed on 1 December, or later? The last response is dated 1 December. | Research owner |
 | Is the first-45 set exactly the one in the 2026 report? It matches on every figure checked, but the report did not name its rows. | Research owner |
 | Who supports the tools people have built for themselves, and who depends on them? | Heads of desks, role to confirm |
 

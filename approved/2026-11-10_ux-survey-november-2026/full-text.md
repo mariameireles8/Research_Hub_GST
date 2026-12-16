@@ -14,10 +14,11 @@ First response 2026-11-10, last response 2026-12-01. The survey was closed on 20
 | Sportsbet | 13 | 26% |
 | FanDuel | 8 | 16% |
 | International | 6 | 12% |
-| Flutter Group Functions | 3 | 6% |
-| Other or not stated | 4 | 8% |
+| Flutter Group Functions | 4 | 8% |
+| Flutter Brazil | 2 | 4% |
+| Not stated | 1 | 2% |
 
-'Other or not stated' is Flutter Brazil (1), BN (1), GST (1) and no answer (1), as written by the respondents. The 2026 report's 'International and Global' group (12 of 45) appears to combine International, Group Functions and these respondents. To confirm with the research owner.
+Grouping confirmed by the research owner on 2026-12-16: 'BN' counts as Flutter Brazil (2 in total), 'GST' counts as Flutter Group Functions (4 in total) and 'Anon' is not stated. The 2026 report's 'International and Global' group is International, Group Functions and Flutter Brazil together (12 of 50 here, plus 1 not stated).
 
 ### Country (grouped)
 
@@ -160,7 +161,7 @@ Stated, not measured. April asked one combined question about time lost. Novembe
 | How satisfied are you with the internal tools you use for your job? | 3.68 | 2: 5, 3: 10, 4: 31, 5: 4 |
 | How satisfied are you with the external tools you use for your job? | 3.72 | 2: 2, 3: 15, 4: 28, 5: 5 |
 
-Efficiency items look like a 1 to 10 scale and satisfaction items like a 1 to 5 scale from the answers. The export does not carry the scale labels. To confirm with the survey owner.
+Scales, confirmed by the research owner on 2026-12-16: efficiency is 0 to 10, satisfaction is 1 smile to 5 smiles. The export holds only the numbers. The lowest efficiency score given is 3.
 
 ## Part 4. Agreement statements (n = 50)
 
