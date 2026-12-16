@@ -1,5 +1,5 @@
 ---
-hub_content_as_of: 2026-12-10
+hub_content_as_of: 2026-12-16
 studies_approved: 11
 ---
 
@@ -14,6 +14,7 @@ Every item the Hub holds, newest first. Status is `pending_review` until a revie
 | 2026-11-30 | [Service Blueprints 2026](./2026-11-30_service-blueprints-2026/) | 2026-11-30_service-blueprints-2026 | 6 desks | Service blueprints | synthesis_report | full text, metadata | approved | blueprints, 2026 |
 | 2026-11-30 | [Design is how we listen (deck with workshop summary)](./2026-11-30_design-is-how-we-listen-deck/) | 2026-11-30_design-is-how-we-listen-deck | Workshops, 24-25 Nov | Presentation | workshop | full text, metadata | approved | workshops, cockpit, deck |
 | 2026-11-24 | [Cockpit Lab workshops, 24 and 25 Nov](./2026-11-24_workshops-cockpit-lab/) | 2026-11-24_workshops-cockpit-lab/ | 3 sessions, six desks | Paper co-design workshop | workshop | synthesis, card outcomes, plan, metadata | approved | workshops, cockpit, keep-fix-kill, automation |
+| 2026-11-10 | [RT User Experience Survey, November 2026 (closed, 50 responses)](./2026-11-10_ux-survey-november-2026/) | 2026-11-10_ux-survey-november-2026 | 50 responses, 10 Nov to 1 Dec 2026 (the first 45 are the preliminary set used in the 2026 report) | Online survey | survey | synthesis, full text, de-identified responses (xlsx), metadata | pending_review | survey, november, tools, access, logins, alerts, personalisation, ai-tools |
 | 2026-11-02 | [Hub page: Risk Tools Matrix](./2026-11-02_hub-page-risk-tools-matrix/) | 2026-11-02_hub-page-risk-tools-matrix | 27 tools | Hub page | reported | full text, metadata | pending_review | tools, risk |
 | 2026-11-02 | [Hub page: UX Survey, April 2026](./2026-11-02_hub-page-ux-survey-april-2026/) | 2026-11-02_hub-page-ux-survey-april-2026 | 99 rows collected, 96 analysed (three responses from 8 July left out on purpose, per the 2026 report) | Hub page | survey | full text, metadata | pending_review | survey, april |
 | 2026-10-16 | [Risk tasks walkthrough notes](./2026-10-16_risk-tasks-walkthrough-notes/) | 2026-10-16_risk-tasks-walkthrough-notes | 1 (risk trader) | AI meeting notes | observed | full text, transcript, metadata | approved | walkthrough, risk, stake-factor, grac |

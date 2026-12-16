@@ -1,0 +1,28 @@
+title: "RT User Experience Survey, November 2026 (closed survey, 50 responses)"
+date: 2026-11-10
+date_note: "Responses were collected from 10 November to 1 December 2026 (first and last response dates in the export). Folder date is the first day. The survey was closed on 16 December 2026 (confirmed by the research owner)."
+method: "online survey (form export with 65 columns: closed questions, agreement statements and free-text questions)"
+evidence_type: survey
+collected_by: "research owner (to confirm)"
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+synthesis: written            # synthesis.md and full-text.md were written by an AI assistant from the export on 2026-12-16. Not checked by a second person.
+sample:
+  n: "50 responses (IDs 1 to 50). The first 45 are the preliminary set used in the 2026 report. 5 came in later."
+  brands: ["UKI 16", "Sportsbet 13", "FanDuel 8", "International 6", "Flutter Group Functions 4 (includes the answer GST)", "Flutter Brazil 2 (includes the answer BN)", "not stated 1"]
+  countries: ["Ireland 25", "Australia 18", "United States or Brazil 6", "not stated 1"]
+  skew_note: "Anonymous. FanDuel is 16% here against about 54% in April, and UKI plus Sportsbet are 58%. The two waves are different people, so differences are two snapshots, not a trend."
+source_files:
+  - "RT_User_Experience_Survey_NOV_2026 (1-50).xlsx: closed survey export, 50 rows. The original is kept by the research owner and is NOT in the Hub."
+  - "RT_User_Experience_Survey_NOV_2026_responses_deidentified.xlsx in this folder: same answers word for word. Email, name, times, team and sport columns removed. Role, brand and country grouped."
+limits:
+  - "Anonymous: cannot tell whether April and November respondents overlap."
+  - "n = 50 and brand groups of 3 to 16. Division-level claims are weak."
+  - "No desk field in the export. Role was free text and was grouped by keyword by the Hub, not by the April coding."
+  - "Times and volumes are stated, not measured."
+  - "Free-text theme counts are an AI keyword reading, not formal coding."
+  - "The export holds only numbers for efficiency (0 to 10) and satisfaction (1 to 5 smiles). The scales were confirmed by the research owner on 2026-12-16."
+  - "Summary and full text were produced by an AI assistant and have not been checked by anyone else."
+tags: [survey, november, 2026, tools, access, logins, alerts, personalisation, ai-tools]

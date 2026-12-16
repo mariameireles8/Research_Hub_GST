@@ -45,6 +45,7 @@ Research on internal users of risk and trading tools (traders, risk, operations)
 | 2026-12-10 | `approved/glossary.md` | OBP and Unsettled market report (UMR) now have definitions from the 2026 report (status `from_source`). They were `needed` although the report defines them. SGx is still `needed` | Found by Hub test G1: the Hub showed the conflict between glossary and report |
 | 2026-12-11 | `approved/2026-10-16_ops-tasks-walkthrough-notes/full-text.md` | A personal name in the notes replaced by "[a colleague]". Status banner of this file and of the risk notes now says approved provisionally, as in `metadata.yaml` | Found by the 14-question test: the banner said `pending_review` and a name remained |
 | 2026-12-11 | `approved/2026-11-30_research-report-2026/metadata.yaml`, `task-analysis-2026/metadata.yaml`, `service-blueprints-2026/metadata.yaml` | `skew_note`: 60% FanDuel replaced by about 54% to 67% (11% of November) | The report's change log says the 60% could not be traced to the survey file |
+| 2026-12-16 | `approved/2026-11-30_research-report-2026/` (full text, executive summary, metadata), `approved/2026-11-30_design-is-how-we-listen-deck/` (full text, metadata) | Addendum added: the November survey ended with 50 responses, not 45 (still open). Original wording left unchanged | The survey closed on 16 December. No headline figure moved by more than 4 points. Final data is in `approved/2026-11-10_ux-survey-november-2026/` (pending_review) |
 
 ## Uploading many files
 

@@ -1,6 +1,6 @@
 ---
 title: "What still needs a person to check"
-as_of: 2026-12-11
+as_of: 2026-12-16
 kind: open_items
 ---
 
@@ -12,9 +12,10 @@ The Hub answers from approved files only. Everything below is unfinished. Until 
 
 - All 11 approved items have one reviewer only: the research owner. None has a second reviewer.
 - The two 16 Oct walkthroughs are approved provisionally. The research owner still has to validate them.
-- One glossary term has no definition: SGx. A trading or risk colleague has to write it. OBP and the unsettled market report now have definitions from the 2026 report (status `from_source`, not validated by trading or risk).
+- SGx and five tool names from the November survey have no definition in the glossary. OBP and the unsettled market report now have definitions from the 2026 report (status `from_source`, not validated by trading or risk).
 - Two transcripts no longer exist: the 26/05 traders interview and the December task analysis. Nothing can be quoted verbatim from them.
 - The workshop card outcomes were read by an AI from photos and have not been checked card by card.
+- The November survey (50 responses, closed) is in the Hub as `pending_review`. The 2026 report's original text describes it as 45 answers, still open; an addendum records the final count.
 
 ## Overview
 
@@ -30,6 +31,7 @@ The Hub answers from approved files only. Everything below is unfinished. Until 
 | 8 | Find the lost transcripts | Research owner, asking the designer who left or the team that holds the recordings | Look in recordings and the old tool the transcripts came from | 26/05 interview and December task analysis |
 | 9 | Check 5 expected answers in the Hub tests against the sources | Any designer | Pick 5 rows of `tools/hubtest/questions.md` and check the expected answer in the source folder | Whether the tests are right |
 | 10 | Check that no other personal name remains in the two 16 Oct walkthrough notes (one name was replaced by "[a colleague]" on 2026-12-11) | Research owner | Read `full-text.md` in both folders against the originals | Privacy of the walkthrough answers |
+| 11 | Review the November survey (50 responses, pending) | Research owner, then a second designer | Spot-check 5 figures in `synthesis.md` against the original export, and review the addendum to the 2026 report text that says "45 so far, still open" | November survey answers, and the November figures in the 2026 report |
 
 ## Detail
 
