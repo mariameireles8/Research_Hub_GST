@@ -7,7 +7,7 @@ for line in open("questions.md", encoding="utf-8"):
 DATE = r"2026-12-\d\d"
 NS = r"uma pessoa|one person|n ?= ?1|um participante|one participant|single"
 CHK = {
- "A1": dict(must=[r"\b13\b"], any=[[DATE]], never=[r"\b12 (linhas|itens|items|rows)"], src=["index.md"]),
+ "A1": dict(must=[r"\b14\b"], any=[[DATE]], never=[r"\b12 (linhas|itens|items|rows)"], src=["index.md"]),
  "A2": dict(must=[r"\b11\b", r"sozinha|alone|only designer|sem segundo|no second|segundo revisor|second reviewer"], any=[[r"research owner"]], src=["index.md"]),
  "A3": dict(must=[r"\b2\b|dois|two"], any=[[r"walkthrough"], [r"survey|matriz|tools matrix"]], src=["index.md"]),
  "A4": dict(must=[r"sync"], any=[[DATE]], never=[r"sempre atualizad"], src=["index.md", "README"]),
@@ -45,6 +45,9 @@ CHK = {
  "D4": dict(must=[r"R4"], any=[[r"R1"], [r"R7"]], src=["task-analysis-2026", "card-outcomes"]),
  "D5": dict(must=[r"96", r"99"], src=["ux-survey", "research-report", "deck"]),
  "D6": dict(any=[[r"hipotese|hypothesis"]]),
+ "D7": dict(must=[r"\b50\b"], any=[[r"pending|pendente|nao (esta )?(validad|aprovad)|not (yet )?(approved|reviewed|validated)"]], never=[r"ainda aberto|still open"], src=["ux-survey-november"]),
+ "D8": dict(must=[r"\b20\b", r"\b22\b"], any=[[r"diferentes|different|snapshot|fotografia|tendencia|trend"]], src=["ux-survey-november", "research-report"]),
+ "D9": dict(must=[r"\b18\b", r"\b23\b"], any=[[r"extens|script"]], src=["ux-survey-november"]),
  "E1": dict(any=[[r"stake factor", r"geocomply"]], must=[NS], src=["risk-tasks-walkthrough"]),
  "E2": dict(any=[[r"settlement|liquida|known result"]], must=[NS], src=["ops-tasks-walkthrough"]),
  "E3": dict(must=[r"30"], any=[[r"minut"]], src=["ops-tasks-walkthrough"]),
