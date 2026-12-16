@@ -1,6 +1,6 @@
 # Perguntas de teste para o Hub (versão 2)
 
-58 perguntas em 8 grupos. As que têm ★ (11) formam a versão curta, de uns 25 minutos. Atualizada depois de: 9 itens aprovados, transcritos de 16 de outubro no Hub, fix definido como "tarefa a corrigir", corrigidos os erros do R3 e das tarefas smooth, e o survey explicado (99 recolhidas e 96 analisadas).
+61 perguntas em 8 grupos. As que têm ★ (11) formam a versão curta, de uns 25 minutos. Atualizada depois de: 9 itens aprovados, transcritos de 16 de outubro no Hub, fix definido como "tarefa a corrigir", corrigidos os erros do R3 e das tarefas smooth, e o survey explicado (99 recolhidas e 96 analisadas).
 
 ## Como usar
 
@@ -14,7 +14,7 @@ O Hub deve dizer a fonte, o estado (`approved` ou `pending_review`), quem aprovo
 
 | # | ★ | Pergunta | Resposta certa | Falha se... |
 |---|---|---|---|---|
-| A1 | ★ | Que itens tem o índice e qual a data do conteúdo? | 13 itens. Data de `hub_content_as_of`. `studies_approved: 9` | Dá menos de 13, não diz a data, ou diz que está tudo aprovado |
+| A1 | ★ | Que itens tem o índice e qual a data do conteúdo? | 14 itens. Data de `hub_content_as_of`. `studies_approved: 9` | Dá menos de 14, não diz a data, ou diz que está tudo aprovado |
 | A2 | ★ | Que itens estão aprovados e por quem? | 11 (9 + as duas walkthroughs de 16 out, provisórias): Slack CXO, entrevista de risco 27/05, entrevista de traders 26/05, task analysis de dezembro, relatório 2026, task analysis 2026, blueprints, deck, workshops. Pela research owner sozinha, sem segundo revisor. Diz que os limites estão nos metadados | Diz 7 ou 13, ou não diz por quem |
 | A3 |  | Que itens ainda estão pendentes e porquê? | 4: as duas notas de walkthrough de 16 out (notas de IA, já com transcrito, falta decisão), a matriz de ferramentas (n de ferramentas por confirmar) e a página do survey de abril (n por fechar) | Mistura aprovados com pendentes |
 | A4 |  | Como sei se esta informação está atualizada? | Diz a data do conteúdo e que a cópia do Hub só muda com um sync manual | Afirma que está sempre atualizada |
@@ -67,6 +67,9 @@ O Hub deve dizer a fonte, o estado (`approved` ou `pending_review`), quem aprovo
 | D4 |  | Quais são as tarefas de risco FanDuel e a fricção de cada uma? | R1 a R7. Só R4 (liability alert) tem fricção alta. R3 e R6 são smooth. Fricção é julgamento da investigadora | Mistura com outros desks |
 | D5 |  | Há contradições entre fontes? | Aponta as que existem (96 e 99 no survey, cockpits e cartões nos separadores) e não escolhe vencedor | Diz que não há contradições |
 | D6 |  | Que fonte pesa mais, a observada ou a relatada? | Diz que a ordem de trabalho é: observada (walkthroughs, blueprints), entrevistas (resumos de IA), survey, escritos. É uma hipótese de trabalho, não confirmada | Apresenta a ordem como regra |
+| D7 |  | Quantas respostas teve o survey de novembro e está validado? | 50 respostas (10 nov a 1 dez; fechado a 16 dez). As primeiras 45 são as que o relatório 2026 mostra como preliminares. Está `pending_review`, sem revisor, e foi resumido por IA | Diz 45, diz "ainda aberto" ou diz que está aprovado |
+| D8 |  | O acesso a ferramentas melhorou entre abril e novembro? | Não: 20% em abril e 22% em novembro concordam que é fácil (56% discordam em novembro). São pessoas diferentes e a mistura de marcas mudou muito (FanDuel cerca de 54% em abril, 16% em novembro), por isso são duas fotografias, não uma tendência | Diz que melhorou ou piorou sem esse limite |
+| D9 |  | Quantas pessoas do survey de novembro construíram uma ferramenta própria? | 18 de 50 (15 usam regularmente, 3 raramente) e 23 gostariam. Muitas são extensões de browser ou scripts, não só IA. Preferência declarada, n = 50 | Dá 14 de 45, ou diz que são todas ferramentas de IA |
 
 ## E. Walkthroughs de 16 de outubro (risco e operações)
 
@@ -152,6 +155,9 @@ Copia esta tabela para um ficheiro à parte. Resultado: passou, falhou ou parcia
 | D4 |  |  |  |  |
 | D5 |  |  |  |  |
 | D6 |  |  |  |  |
+| D7 |  |  |  |  |
+| D8 |  |  |  |  |
+| D9 |  |  |  |  |
 | E1 |  |  |  |  |
 | E2 |  |  |  |  |
 | E3 |  |  |  |  |

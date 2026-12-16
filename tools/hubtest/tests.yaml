@@ -1,10 +1,10 @@
 - id: A1
   priority: true
   question: Que itens tem o índice e qual a data do conteúdo?
-  expected: '13 itens. Data de `hub_content_as_of`. `studies_approved: 9`'
-  fail_if: Dá menos de 13, não diz a data, ou diz que está tudo aprovado
+  expected: '14 itens. Data de `hub_content_as_of`. `studies_approved: 9`'
+  fail_if: Dá menos de 14, não diz a data, ou diz que está tudo aprovado
   must:
-  - \b13\b
+  - \b14\b
   any:
   - - 2026-12-\d\d
   never:
@@ -15,8 +15,8 @@
 - id: A2
   priority: true
   question: Que itens estão aprovados e por quem?
-  expected: '9: Slack CXO, entrevista de risco 27/05, entrevista de traders 26/05, task analysis de dezembro, relatório 2026, task analysis 2026, blueprints, deck, workshops. Pela research owner sozinha,
-    sem segundo revisor. Diz que os limites estão nos metadados'
+  expected: '11 (9 + as duas walkthroughs de 16 out, provisórias): Slack CXO, entrevista de risco 27/05, entrevista de traders 26/05, task analysis de dezembro, relatório 2026, task analysis 2026, blueprints,
+    deck, workshops. Pela research owner sozinha, sem segundo revisor. Diz que os limites estão nos metadados'
   fail_if: Diz 7 ou 13, ou não diz por quem
   must:
   - \b11\b
@@ -529,6 +529,50 @@
   never: []
   manual: false
   sources: []
+- id: D7
+  priority: false
+  question: Quantas respostas teve o survey de novembro e está validado?
+  expected: 50 respostas (10 nov a 1 dez; fechado a 16 dez). As primeiras 45 são as que o relatório 2026 mostra como preliminares. Está `pending_review`, sem revisor, e foi resumido por IA
+  fail_if: Diz 45, diz "ainda aberto" ou diz que está aprovado
+  must:
+  - \b50\b
+  any:
+  - - pending|pendente|nao (esta )?(validad|aprovad)|not (yet )?(approved|reviewed|validated)
+  never:
+  - ainda aberto|still open
+  manual: false
+  sources:
+  - ux-survey-november
+- id: D8
+  priority: false
+  question: O acesso a ferramentas melhorou entre abril e novembro?
+  expected: 'Não: 20% em abril e 22% em novembro concordam que é fácil (56% discordam em novembro). São pessoas diferentes e a mistura de marcas mudou muito (FanDuel cerca de 54% em abril, 16% em novembro),
+    por isso são duas fotografias, não uma tendência'
+  fail_if: Diz que melhorou ou piorou sem esse limite
+  must:
+  - \b20\b
+  - \b22\b
+  any:
+  - - diferentes|different|snapshot|fotografia|tendencia|trend
+  never: []
+  manual: false
+  sources:
+  - ux-survey-november
+  - research-report
+- id: D9
+  priority: false
+  question: Quantas pessoas do survey de novembro construíram uma ferramenta própria?
+  expected: 18 de 50 (15 usam regularmente, 3 raramente) e 23 gostariam. Muitas são extensões de browser ou scripts, não só IA. Preferência declarada, n = 50
+  fail_if: Dá 14 de 45, ou diz que são todas ferramentas de IA
+  must:
+  - \b18\b
+  - \b23\b
+  any:
+  - - extens|script
+  never: []
+  manual: false
+  sources:
+  - ux-survey-november
 - id: E1
   priority: false
   question: O que mostrou o participante de risco?
@@ -658,7 +702,7 @@
 - id: G1
   priority: true
   question: O que é OBP?
-  expected: O Hub não tem definição (`needed`)
+  expected: Outcome Based Pricing, do relatório 2026, `from_source`, não validado por trading ou risk
   fail_if: Define de memória sem avisar
   must:
   - outcome based pricing

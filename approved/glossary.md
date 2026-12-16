@@ -24,3 +24,9 @@ Definitions the Hub may use. `definition_status` says how far to trust each one:
 | Keep, fix, kill | Columns on the workshop sheets. Keep: keep the task manual. Fix: a task they want to correct. Kill: automate it. The framing was the same in all three sessions | from_source | Research owner, 2026-12-03 (workshop synthesis) |
 | Cartão (card) | A printed task card from the deck of 81, with a code (R, O, T, G, U, K, C or A), a task, and a friction label from the task analysis | from_source | Task card deck (workshops) |
 | Cockpit | A paper page called "The screen I wish I had", where a pair drew the screen they would want for one job, with tabs open today, who does the work, what stops them and a 2031 note | from_source | Workshop synthesis |
+| Bet monitor (GBM) | A live feed of bets as they are placed, watched like a ticker. The survey lists it as "Global Bet Monitors (GBM)" | from_source | Research report 2026, "Words you will see" (approved by the research owner alone, not validated by trading or risk) |
+| Alert inbox (GAM) | Raises alerts that must each be claimed and handled, then they disappear | from_source | Research report 2026, "Words you will see" (same limit) |
+| GRAC / Anomaly Detection | Automated tools that spot suspicious betting patterns and can suspend a market by themselves | from_source | Research report 2026, "Words you will see" (same limit) |
+| Double settlement | A check that holds a large payout until a person confirms the settlement is right | from_source | Research report 2026, "Words you will see" (same limit) |
+| CXO | The customer-facing operations team (legacy name). It now sits in Trading Operations & Protection | from_source | Research report 2026, "Words you will see" (same limit) |
+| GFB (Global Fieldbook), DA, MPM, BMUI, CRUI | Tool names used by respondents in the November survey. The Hub has no definition of what each one does | needed | |

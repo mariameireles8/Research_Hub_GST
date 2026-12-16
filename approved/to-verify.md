@@ -1,6 +1,6 @@
 ---
 title: "What still needs a person to check"
-as_of: 2026-12-09
+as_of: 2026-12-16
 kind: open_items
 ---
 
@@ -15,6 +15,7 @@ The Hub answers from approved files only. Everything below is unfinished. Until 
 - Three glossary terms have no definition. A trading or risk colleague has to write them.
 - Two transcripts no longer exist: the 26/05 traders interview and the December task analysis. Nothing can be quoted verbatim from them.
 - The workshop card outcomes were read by an AI from photos and have not been checked card by card.
+- The November survey (50 responses, closed) is in the Hub as `pending_review`. The 2026 report still describes it as 45 answers, still open.
 
 ## Overview
 
@@ -29,6 +30,7 @@ The Hub answers from approved files only. Everything below is unfinished. Until 
 | 7 | Review the two pending Hub pages | Research owner, then a second designer | Tools matrix (check the tool count of 27) and the survey page (99 collected, 96 analysed) | Tools and survey answers |
 | 8 | Find the lost transcripts | Research owner, asking the designer who left or the team that holds the recordings | Look in recordings and the old tool the transcripts came from | 26/05 interview and December task analysis |
 | 9 | Check 5 expected answers in the Hub tests against the sources | Any designer | Pick 5 rows of `tools/hubtest/questions.md` and check the expected answer in the source folder | Whether the tests are right |
+| 10 | Review the November survey (50 responses, pending) | Research owner, then a second designer | Spot-check 5 figures in `synthesis.md` against the original export, and decide whether the 2026 report text that says "45 so far, still open" should get an addendum | November survey answers, and the November figures in the 2026 report |
 
 ## Detail
 
