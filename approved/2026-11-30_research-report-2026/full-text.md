@@ -40,7 +40,7 @@ Written for people who don't work in trading. Technical words are explained in t
 
 2 min readThe big picture in plain words, with the numbers that matter most. If you read one section, read this.
 
-**Updated 26 November 2026.** This edition adds the November survey (45 answers so far, still open) and the 24 and 25 November workshops. The April headline numbers below are unchanged. The November check-in sits in the Health check, with the workshops. Where a number changed or could not be traced to the survey file, the wording says so.
+**Updated 26 November 2026. November survey numbers corrected 17 December 2026 to the closed survey (50 answers, 10 November to 1 December).** This edition adds the November survey (50 answers, closed) and the 24 and 25 November workshops. The April headline numbers below are unchanged. The November check-in sits in the Health check, with the workshops. Where a number changed or could not be traced to the survey file, the wording says so.
 
 Critical**66%**
 
@@ -52,15 +52,15 @@ Critical**57%**
 
 #### say getting access isn't easy
 
-The worst-rated question in the whole survey. November (45 so far): 56% still disagree.
+The worst-rated question in the whole survey. November (50, closed): 56% still disagree.
 
 High**42%**
 
 #### say tool fatigue hurts their work
 
-Missed information, pricing mistakes, decisions revisited. 'Sometimes' or 'often'. November: 31% on the same cut.
+Missed information, pricing mistakes, decisions revisited. 'Sometimes' or 'often'. November: 30% on the same cut.
 
-**96 + 45**survey respondents (April, and November so far)
+**96 + 50**survey respondents (April, and November)
 
 **31**interview sessions, 30 people
 
@@ -167,13 +167,13 @@ Health check
 
 ## Where the scores are red, amber and green
 
-Share of April survey respondents (n = 96) who agree with each statement. The small 'Nov' line under each score is the November check-in (45 answers so far, still open, preliminary). People can learn the tools and trust the data. They can't get access, can't be heard, and can't keep up with the tool load.
+Share of April survey respondents (n = 96) who agree with each statement. The small 'Nov' line under each score is the November check-in (50 answers, survey closed). People can learn the tools and trust the data. They can't get access, can't be heard, and can't keep up with the tool load.
 
 1 min readPeople can learn the tools and trust the data. Access and feedback are in the red. Nearly one task in four has high friction (18 of 77).
 
 Healthy: 70% and upWatch: 40 to 69%Alert: under 40%
 
-\*Derived: 100 minus the 46% who report a gap, so it may include neutral answers. The other seven are the share who agree with the statement. For this item, 28% agreed and 46% disagreed in April; in November 38% agreed and 38% disagreed.
+\*Derived: 100 minus the 46% who report a gap, so it may include neutral answers. The other seven are the share who agree with the statement. For this item, 28% agreed and 46% disagreed in April; in November 42% agreed and 36% disagreed.
 
 ### Weakest
 
@@ -189,7 +189,7 @@ Healthy: 70% and upWatch: 40 to 69%Alert: under 40%
 
 Reported issues lead to change
 
-Nov: 27%
+Nov: 28%
 
 Alert
 
@@ -201,31 +201,31 @@ Alert
 
 Clean, clear interfaces
 
-Nov: 47% (disagree up from 19% to 36%)
+Nov: 48% (disagree up from 19% to 36%)
 
 Watch
 
 Tools reliably fast
 
-Nov: 58%
+Nov: 56%
 
 Watch
 
 No problem reaching historical data\*
 
-Nov: 38% agree, 38% disagree
+Nov: 42% agree, 36% disagree
 
 Watch
 
 Data consistent and trusted
 
-Nov: 64%
+Nov: 66%
 
 Healthy
 
 Data accurate and current
 
-Nov: 69%
+Nov: 70%
 
 Healthy
 
@@ -239,7 +239,7 @@ Healthy
 
 #### Time lost to switching, re-entering data and searching, per day
 
-66% lose 15 minutes or more. About 1 in 6 loses over half an hour. November asked three separate questions: 73% lose 15+ minutes switching, 58% re-entering, 78% searching (45 answers, not comparable, stated not measured).
+66% lose 15 minutes or more. About 1 in 6 loses over half an hour. November asked three separate questions: 70% lose 15+ minutes switching, 56% re-entering, 78% searching (50 answers, not comparable, stated not measured).
 
 34%
 
@@ -251,7 +251,7 @@ Under 15 min (33 people, 34%)15 to 30 min (46 people, 48%)30 to 60 min (11 peopl
 
 #### Tools used every day
 
-56% use 7 or more. 23% use 10 or more. November asked about internal tools only: 62% use 7 or more.
+56% use 7 or more. 23% use 10 or more. November asked about internal tools only: 64% use 7 or more.
 
 36%
 
@@ -265,7 +265,7 @@ Under 15 min (33 people, 34%)15 to 30 min (46 people, 48%)30 to 60 min (11 peopl
 
 #### Separate logins needed
 
-36% need 6 or more, and verify again and again during the day. November: 58% (45 answers, same question, likely higher).
+36% need 6 or more, and verify again and again during the day. November: 58% (50 answers, same question, likely higher).
 
 58%
 
@@ -275,22 +275,22 @@ Under 15 min (33 people, 34%)15 to 30 min (46 people, 48%)30 to 60 min (11 peopl
 
 1 to 2 (5 people, 5%)3 to 5 (56 people, 58%)6 to 10 (26 people, 27%)11 or more (9 people, 9%)
 
-### November check-in: the same questions, 45 people so far
+### November check-in: the same questions, 50 people (survey closed)
 
-Source: April survey (96) and November survey (45, 10 to 24 November, still open). Different people answered, anonymously, so this is two snapshots, not a trend. FanDuel was about 54% of April and 11% of November, and risk titles are more common in November. Gaps under about 15 points between these samples can be noise. Preliminary and unvalidated. Full comparison: survey comparison page.
+Source: April survey (96) and November survey (50, 10 November to 1 December, closed). Different people answered, anonymously, so this is two snapshots, not a trend. FanDuel was about 54% of April and 16% of November, and risk titles are more common in November. Gaps under about 15 points between these samples can be noise. Unvalidated. Full comparison: survey comparison page.
 
-| Statement | April (96) | November (45) | Reading |
+| Statement | April (96) | November (50) | Reading |
 | --- | --- | --- | --- |
 | Getting tool access is easy (agree) | 20% | 22% | Unchanged. Still the worst-rated item. |
-| Reported issues lead to change (agree) | 16% | 27% | Borderline rise, not proven. |
+| Reported issues lead to change (agree) | 16% | 28% | Likely higher (recomputed with 50 answers; it was borderline at 45). |
 | Routine tasks are automated enough (agree) | 23% | 44% | Likely better. The one clear improvement. |
-| Consistent layouts (disagree) | 19% | 36% | Likely worse. Agree is flat (44% and 47%): fewer people are neutral. |
+| Consistent layouts (disagree) | 19% | 36% | Likely worse. Agree is flat (44% and 48%): fewer people are neutral. |
 | Easy to use (disagree) | 5% | 16% | Likely worse. Agree fell from 72% to 60%. |
-| Data flows between tools (disagree) | 27% | 40% | Borderline worse. |
+| Data flows between tools (disagree) | 27% | 42% | Likely worse (recomputed with 50 answers; it was borderline at 45). |
 | Six or more separate logins a day | 36% | 58% | Likely higher. Cause not tested. November followed the early-November move to new platforms. |
-| Easy to learn, data accurate, tools fast (agree) | 90%, 72%, 48% | 84%, 69%, 58% | No clear change. |
+| Easy to learn, data accurate, tools fast (agree) | 90%, 72%, 48% | 84%, 70%, 56% | No clear change. |
 
-**What only November asks.** 67% say training prepared them, but only 40% say documentation is easy to find. 32 of 45 (71%) ask a colleague first when stuck. 44% lose 30+ minutes a day searching for information, the largest stated loss. 14 of 45 have built their own tool and 22 more would like to; many are browser extensions or scripts, not AI. All time figures are stated, not measured.
+**What only November asks.** 64% say training prepared them, but only 38% say documentation is easy to find. 36 of 50 (72%) ask a colleague first when stuck. 46% lose 30+ minutes a day searching for information, the largest stated loss. 18 of 50 say they built or set up an AI tool (15 use it regularly) and 23 more would like to; at least 5 of the 18 describe browser extensions or plugins, not AI. All time figures are stated, not measured.
 
 **What does not carry over.** April's three time questions were one question, and its tools count, AI question and fatigue list were asked differently, so those are shown for each wave on its own. Brazil appears for the first time (3 respondents, no interviews or walkthroughs).
 
@@ -495,13 +495,13 @@ OpportunityAutomate settlement and recurring reports. Upload a file to void many
 
 Critical**6. Tools are slow or break at the worst moment**
 
-What we heardOnly 48% say tools are reliably fast (58% in November, no clear change). The trading page in GTT Hub is 'not fit for use'. Soccer UI is 'excruciatingly slow'. A liability view shows impossible racing figures (£1.3 trillion).
+What we heardOnly 48% say tools are reliably fast (56% in November, no clear change). The trading page in GTT Hub is 'not fit for use'. Soccer UI is 'excruciatingly slow'. A liability view shows impossible racing figures (£1.3 trillion).
 
 OpportunityFix live-event speed first. Repair or rebuild the racing liability view. Refresh laptops that can't carry the tool load.
 
 High**7. Getting access and getting trained is hard**
 
-What we heard57% say access isn't easy, the worst-rated survey question (56% in November). In November 67% say training prepared them, but only 40% find documentation easy to find. Onboarding depends on who your manager is. Traders who joined during the alert-only period struggle to spot bad bets. A tennis trader finds the monitor labels hard to explain to the many new starters.
+What we heard57% say access isn't easy, the worst-rated survey question (56% in November). In November 64% say training prepared them, but only 38% find documentation easy to find. Onboarding depends on who your manager is. Traders who joined during the alert-only period struggle to spot bad bets. A tennis trader finds the monitor labels hard to explain to the many new starters.
 
 OpportunityOne request that grants every tool for a role. Short video walkthroughs per tool. Practice on replayed historical monitor data.
 
@@ -519,7 +519,7 @@ OpportunityShow VIP status and combined-bet ID on demand. Keep error history. St
 
 Watch**10. People don't feel heard**
 
-What we heardOnly 16% think reported issues lead to change (27% in November, borderline). 36% say issues aren't fixed in reasonable time. Tools feel built 'in secrecy'.
+What we heardOnly 16% think reported issues lead to change (28% in November, likely a rise). 36% say issues aren't fixed in reasonable time. Tools feel built 'in secrecy'.
 
 OpportunityDemo big releases with the people who use them. Test before building. Publish 'you said, we did' updates.
 
@@ -543,7 +543,7 @@ OpportunityMake each repeated job a single step across brands. Copy the multi-ke
 
 High**14. Screens are hard to read at a glance**
 
-What we heardOnly 44% find interfaces clean and clear (47% in November, but those who disagree rose from 19% to 36%). UKI Central risk sees size only as an M or a K, can't filter out small combinations, and sees payouts of trillions where caps apply. The team built a browser extension to compensate.
+What we heardOnly 44% find interfaces clean and clear (48% in November, but those who disagree rose from 19% to 36%). UKI Central risk sees size only as an M or a K, can't filter out small combinations, and sees payouts of trillions where caps apply. The team built a browser extension to compensate.
 
 OpportunityAdd colour, size cues and filters to every liability list, and apply payout caps. The team's extension is a ready-made spec.
 
@@ -564,7 +564,7 @@ Research synthesis
 
 ## Fourteen themes, with the evidence behind them
 
-**Method:** interviews, survey and task walkthroughs. **Participants:** 30 people in 31 interview sessions, 96 April survey respondents plus 45 November respondents so far, 6 task walkthroughs with transcripts and screen recordings, and 3 workshop sessions. **Dates:** March to April 2026 (interviews, April survey), 16 October to 12 November 2026 (walkthroughs), 10 to 24 November 2026 (November survey, still open) and 24 to 25 November 2026 (workshops). Select a theme to open it.
+**Method:** interviews, survey and task walkthroughs. **Participants:** 30 people in 31 interview sessions, 96 April survey respondents plus 50 November respondents, 6 task walkthroughs with transcripts and screen recordings, and 3 workshop sessions. **Dates:** March to April 2026 (interviews, April survey), 16 October to 12 November 2026 (walkthroughs), 10 November to 1 December 2026 (November survey, closed) and 24 to 25 November 2026 (workshops). Select a theme to open it.
 
 4 min readFourteen themes, each backed by numbers and quotes.
 
@@ -574,7 +574,7 @@ Jump to1. Login and access friction2. Tool hopping3. Alert inbox versus live str
 
 Prevalence
 
-Survey: #1 unprompted complaint. 36% need 6+ logins. 57% disagree access is easy (26% strongly). November (45 so far): 58% need 6+ logins, 56% disagree access is easy.
+Survey: #1 unprompted complaint. 36% need 6+ logins. 57% disagree access is easy (26% strongly). November (50): 58% need 6+ logins, 56% disagree access is easy.
 
 Summary
 
@@ -596,7 +596,7 @@ Supporting evidence
 
 Prevalence
 
-Survey: 56% use 7+ tools daily, 66% lose 15+ min a day (switching, re-entering or searching), 40% see overlap. November: searching is the largest stated loss, 44% lose 30+ min. Interviews: 6 of 30. Tennis walkthrough: one trader keeps monitors, the Tennis UI, the alert monitor, MPM, Fieldbook, feed consoles, brand and competitor sites and Slack open at once. Global Sports walkthrough: price changes run across at least six providers, each with its own route, and the trader names 'not having it in the one place' as the toughest part. UKI racing: a right-click from the global bet monitors to Yoda is called a big time saver. UKI Central risk moves between the liabilities hub, Fieldbook, Yoda, OpenBet and MPM, and built browser extensions to add the links.
+Survey: 56% use 7+ tools daily, 66% lose 15+ min a day (switching, re-entering or searching), 40% see overlap. November: searching is the largest stated loss, 46% lose 30+ min. Interviews: 6 of 30. Tennis walkthrough: one trader keeps monitors, the Tennis UI, the alert monitor, MPM, Fieldbook, feed consoles, brand and competitor sites and Slack open at once. Global Sports walkthrough: price changes run across at least six providers, each with its own route, and the trader names 'not having it in the one place' as the toughest part. UKI racing: a right-click from the global bet monitors to Yoda is called a big time saver. UKI Central risk moves between the liabilities hub, Fieldbook, Yoda, OpenBet and MPM, and built browser extensions to add the links.
 
 Summary
 
@@ -664,7 +664,7 @@ Supporting evidence
 
 Prevalence
 
-Survey: 48% do repetitive manual steps, 31% say a significant part of their day goes to tasks that could be automated. November: 44% say routine tasks are automated enough (23% in April); 14 of 45 have built their own tool. Ops walkthrough lists at least eight manual recurring tasks. Tennis walkthrough: four more routines run by hand, the daily schedule, the weekly checklist, outrights and ticket chasing. Global Sports: re-timing about 40 golf markets after each round takes about an hour a shift. UKI racing: removing a popular multi takes about 10 minutes per brand, Rule 4 deductions are applied by hand, and the end-of-day report is pasted into Excel. UKI Central risk pulls popular bet builders by hand through Postman and GitHub most weekends, and builds a liability mail in Excel before kick-off on busy football nights.
+Survey: 48% do repetitive manual steps, 31% say a significant part of their day goes to tasks that could be automated. November: 44% say routine tasks are automated enough (23% in April); 18 of 50 say they built or set up an AI tool. Ops walkthrough lists at least eight manual recurring tasks. Tennis walkthrough: four more routines run by hand, the daily schedule, the weekly checklist, outrights and ticket chasing. Global Sports: re-timing about 40 golf markets after each round takes about an hour a shift. UKI racing: removing a popular multi takes about 10 minutes per brand, Rule 4 deductions are applied by hand, and the end-of-day report is pasted into Excel. UKI Central risk pulls popular bet builders by hand through Postman and GitHub most weekends, and builds a liability mail in Excel before kick-off on busy football nights.
 
 Summary
 
@@ -690,7 +690,7 @@ Supporting evidence
 
 Prevalence
 
-Survey: only 48% agree tools are reliably fast (22% disagree). November: 58% (no clear change). 58% name slow performance as the top stressor. UKI racing: the popular-multi removal tool would not load during the demo, possibly because of a VPN or recent updates. UKI Central risk: Fieldbook breaks, or loads slowly, when sorted by P&L.
+Survey: only 48% agree tools are reliably fast (22% disagree). November: 56% (no clear change). 58% name slow performance as the top stressor. UKI racing: the popular-multi removal tool would not load during the demo, possibly because of a VPN or recent updates. UKI Central risk: Fieldbook breaks, or loads slowly, when sorted by P&L.
 
 Summary
 
@@ -710,7 +710,7 @@ Supporting evidence
 
 Prevalence
 
-Interviews: nobody owns monitor setup, 4 of 30. Survey: 16% feel feedback leads to change. November: 27% (borderline rise). Tennis walkthrough: new starters find the monitor labels hard to learn, and experienced traders take the setup shift. Global Sports: new starters face many providers, and it takes 'a couple of years' to get used to it. UKI Central risk: one person knows how to pull a popular builder through Postman, and says he would be stuck if it broke.
+Interviews: nobody owns monitor setup, 4 of 30. Survey: 16% feel feedback leads to change. November: 28% (likely rise). Tennis walkthrough: new starters find the monitor labels hard to learn, and experienced traders take the setup shift. Global Sports: new starters face many providers, and it takes 'a couple of years' to get used to it. UKI Central risk: one person knows how to pull a popular builder through Postman, and says he would be stuck if it broke.
 
 Summary
 
@@ -732,7 +732,7 @@ Supporting evidence
 
 Prevalence
 
-Survey: 46% can't reliably access historical data (38% in November), 36% say issues aren't fixed in reasonable time. Both walkthroughs name a missing view.
+Survey: 46% can't reliably access historical data (36% in November), 36% say issues aren't fixed in reasonable time. Both walkthroughs name a missing view.
 
 Summary
 
@@ -864,7 +864,7 @@ Supporting evidence
 
 Prevalence
 
-Survey: only 44% find interfaces clean and clear. November: 47% agree, 36% disagree (19% in April). UKI Central risk walkthrough: size shows only as an M or a K, small combinations can't be filtered out, and payouts ignore caps.
+Survey: only 44% find interfaces clean and clear. November: 48% agree, 36% disagree (19% in April). UKI Central risk walkthrough: size shows only as an M or a K, small combinations can't be filtered out, and payouts ignore caps.
 
 Summary
 
@@ -1271,7 +1271,7 @@ Prices and trades markets. Median 7 to 9 tools a day, with 23% using 10 or more.
 
 ### Trader building with AI
 
-Across brands. 14 of 45 November respondents have built their own tool
+Across brands. 18 of 50 November respondents say they built or set up a tool
 
 Survey only
 
@@ -1285,7 +1285,7 @@ Uses ChatGPT, Codex or Cursor to build personal pricing tools and scrapers.
 
 * Unvetted code and inconsistent pricing logic
 * No central capture of what works
-* Only 40% say documentation is easy to find (November)
+* Only 38% say documentation is easy to find (November)
 
 ---
 
@@ -1744,7 +1744,7 @@ Methodology notes, open questions, and what to check before presenting.
 * Risk journey maps, synthesised from 13 interviews.
 * Bet monitor synthesis: 31 sessions with 30 people across FanDuel, UKI Central, UKI Racing, International and Sportsbet (March to April 2026).
 * R&T user experience survey, 96 respondents, April 2026 (the first 96 of 99 rows; three responses from 8 July were left out on purpose).
-* R&T user experience survey, November 2026 version, 45 respondents so far (10 to 24 November, still open). New and unvalidated; some questions differ from April.
+* R&T user experience survey, November 2026 version, 50 respondents (10 November to 1 December, closed). New and unvalidated; some questions differ from April.
 * Workshops, 24 and 25 November 2026: 13 keep, fix and kill sheets, 12 sketches, 7 paper cockpits, six desks. Source: the presentation 'Design is how we listen'. Raw sheets held by the research owner.
 * R&T redesign deck (August 2026), with the new org chart and team missions, and the risk tools matrix.
 * Who was in the walkthroughs: risk (FanDuel, NFL), 1 person, 7 tasks; operations (FanDuel), 1 person, 8 tasks; tennis, 1 person, 15 tasks; Global Sports (golf and MMA), 1 person, 14 tasks; UKI racing, 3 people, 19 tasks; UKI Central risk, 3 people, 14 tasks. In all, 10 people and 486 minutes.
@@ -1757,8 +1757,8 @@ Methodology notes, open questions, and what to check before presenting.
 
 * Interview pages are AI-generated summaries, not transcripts. Quotes marked 'interview note' are the summariser's wording. Check against recordings before showing senior stakeholders.
 * Walkthrough quotes come from automatic transcripts, which contain mis-hearings.
-* April survey mix, coded from free-text labels: about 54% FanDuel (up to 67% counting 12 responses with no brand named), 17% UKI, 11% International, Global Sports and Group functions, 5% Sportsbet. November mix: 11% FanDuel, 36% UKI, 24% Sportsbet, 27% International, Global and Group. November groups are small (UKI 16, Sportsbet 11, International and Global 12, FanDuel 5, 3 respondents in Brazil). Division-level claims are weaker than headline ones. The earlier '60% FanDuel and 19% UKI' could not be traced to the survey file and is no longer used.
-* The earlier AI adoption split by brand is not used: the coding of the April free text could not be found. The November survey asks a different question (who built or set up their own tool): 14 of 45 have, 22 more would like to, 9 do not plan to. Many of those tools are browser extensions or scripts, not AI. The two questions cannot be compared.
+* April survey mix, coded from free-text labels: about 54% FanDuel (up to 67% counting 12 responses with no brand named), 17% UKI, 11% International, Global Sports and Group functions, 5% Sportsbet. November mix: 16% FanDuel, 32% UKI, 26% Sportsbet, 24% International, Global and Group. November groups are small (UKI 16, Sportsbet 13, International and Global 12, FanDuel 8, 1 not given; 3 respondents are based in Brazil). Division-level claims are weaker than headline ones. The earlier '60% FanDuel and 19% UKI' could not be traced to the survey file and is no longer used.
+* The earlier AI adoption split by brand is not used: the coding of the April free text could not be found. The November survey asks a different question (who built or set up their own tool): 18 of 50 have (15 use it regularly), 23 more would like to, 9 do not plan to. At least 5 of the 18 describe browser extensions or plugins, not AI. The two questions cannot be compared.
 * Figures are observations. Readings such as 'the tool is badly designed' are interpretation.
 * For CXO, the operations walkthrough and its screen recording are the only source.
 * Operations replied in writing to the task list. It was 'broadly right', and the reply added compliance work, confirmed the Incident Reporter's owner and role, confirmed the UMR as a SQL script, and said request-driven work can't be given a frequency. The additions are reported, not observed.
@@ -1767,8 +1767,8 @@ Methodology notes, open questions, and what to check before presenting.
 * The Global Sports session covers one trader who specialises in golf and MMA and covers two operational shifts. Other Global Sports traders, and the sports not shown (rugby, table tennis, esports, cycling), may differ. The trader was not on a price management shift that day, so a few steps were described rather than done.
 * The tennis session covers one trader, three years in the team, who often takes the setup shift. Other tennis traders, and the other global sports, may differ.
 * Task counts depend on how finely each session was split into tasks, so 'x of y tasks' is a guide, not a rate. Compare desks with care. The ratings are one person's judgement.
-* Weighting: FanDuel is 2 of the 10 walkthrough participants but about 54% to 67% of April survey respondents (11% of November), and the two UKI desks are 6 of 10 against 17% of April respondents (36% of November). Findings that come mostly from UKI, such as brand-by-brand work, may weigh less on other desks.
-* November survey: anonymous, so we cannot tell whether the same people answered both waves. Still open, so numbers will change. Verdicts such as 'likely worse' come from a simple two-share comparison, unweighted, and about one in eighteen may be a false alarm. Time figures are stated, not measured.
+* Weighting: FanDuel is 2 of the 10 walkthrough participants but about 54% to 67% of April survey respondents (16% of November), and the two UKI desks are 6 of 10 against 17% of April respondents (32% of November). Findings that come mostly from UKI, such as brand-by-brand work, may weigh less on other desks.
+* November survey: anonymous, so we cannot tell whether the same people answered both waves. Closed on 1 December with 50 answers; the 45-answer snapshot is replaced. Verdicts such as 'likely worse' come from a simple two-share comparison, unweighted, and about one in eighteen may be a false alarm. Time figures are stated, not measured.
 * Workshops: drawn, not tested. Thirteen sheets from six desks, heavy on FanDuel and tennis. The trust gap reads from handwriting on a few canvases. What remote participants wanted was not captured.
 * The video review covers the shared screen only. Moments between samples were not seen. The gallery video, which shows faces, was not analysed, so nothing here rests on facial expression or tone.
 * Severity ratings (Critical, High, Watch), tool statuses and the reach and impact matrix are the researcher's judgement, not research findings. Green, amber and red bands on survey scores use fixed thresholds (70 and 40).
@@ -1793,7 +1793,7 @@ Methodology notes, open questions, and what to check before presenting.
 * Why does the alert-only model fail experienced traders, and could a hybrid work for newer ones?
 * Which of the 62 tools added from the walkthroughs matter most? More walkthroughs are due this week and will add more.
 * Who notices when automation is wrong? The workshop left this blank on all 7 canvases. Test it with a prototype before building recommendations 5 and 6.
-* What do the self-built tools do, and which should become shared? 14 of 45 November respondents have built one. The free text is not yet coded.
+* What do the self-built tools do, and which should become shared? 18 of 50 November respondents say they built or set up one. The free text is coded only for the survey synthesis (2026-12-01_ux-survey-november-2026).
 * Is 'frontline traders, 60% of survey' a role share? The April file, coded by title, gives about 79% trader titles (including senior and specialist) and 17% managers, leads and heads. Whoever coded the segment sizes can confirm. Not changed in this edition.
 * How were the earlier April brand split and AI adoption split coded? Neither can be traced to the survey file. Nobody is known to hold the coding.
 * Did the early-November move to new platforms lower ease of use? The timing matches, but it is untested. Compare with the rollout dates.

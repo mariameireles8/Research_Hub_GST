@@ -131,7 +131,7 @@ Survey
 
 Counted
 
-96 answers in April, 45 so far in November
+96 answers in April, 50 in November (closed)
 
 GOOD FOR
 
@@ -303,7 +303,7 @@ Borderline better
 
 Routine tasks automated.
 
-Preliminary: 45 answers so far against 99 in April, and who answered changed a lot. Gaps under about 15 points may be noise.
+50 answers in November against 99 in April, and who answered changed a lot. Gaps under about 15 points may be noise.
 
 7
 
@@ -333,7 +333,7 @@ have built their own tool
 
 49% want to. The most common one opens all the relevant tools from one ID.
 
-Stated, not measured, and preliminary (45 answers). Some of the tools people describe are browser extensions or scripts, not AI.
+Stated, not measured, (50 answers, survey closed). Some of the tools people describe are browser extensions or scripts, not AI.
 
 8
 

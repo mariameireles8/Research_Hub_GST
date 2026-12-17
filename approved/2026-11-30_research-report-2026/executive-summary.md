@@ -104,21 +104,21 @@ Colour-coded monitors, right-click links from a bet to the customer details, one
 
 ### Survey scorecard (April, 96 people)
 
-Share who agree. Red under 40%, amber 40 to 69%, green 70% and up. In brackets: the November check-in (45 answers so far, different people, preliminary). Colours use the April score.
+Share who agree. Red under 40%, amber 40 to 69%, green 70% and up. In brackets: the November check-in (50 answers, survey closed, different people). Colours use the April score.
 
-Reported issues lead to change16% (27%)
+Reported issues lead to change16% (28%)
 
 Easy to learn90% (84%)
 
 Getting tool access is easy20% (22%)
 
-Data accurate and current72% (69%)
+Data accurate and current72% (70%)
 
-Clean, clear interfaces44% (47%)
+Clean, clear interfaces44% (48%)
 
-Tools reliably fast48% (58%)
+Tools reliably fast48% (56%)
 
-November check-in: access is unchanged (22%). Routine tasks automated is the one clear improvement (23% to 44%). Layouts and ease of use look worse (more people disagree), and six or more logins a day rose from 36% to 58%. Searching for information is the largest stated time loss (44% lose 30+ minutes). Preliminary: see the Health check in the full report.
+November check-in: access is unchanged (22%). Routine tasks automated is the one clear improvement (23% to 44%). Layouts and ease of use look worse (more people disagree), and six or more logins a day rose from 36% to 58%. Searching for information is the largest stated time loss (46% lose 30+ minutes). See the Health check in the full report.
 
 ### Task friction, 77 tasks from six walkthroughs
 
@@ -250,7 +250,7 @@ Evidence
 
 | Source | What | How far to trust it |
 | --- | --- | --- |
-| Survey, two waves | 96 people in April 2026 and 45 so far in November 2026 (still open). | Strong for April headline scores. April mix, coded from free text: about 54% FanDuel (up to 67%), 17% UKI, 11% International and Global, 5% Sportsbet. November: 11% FanDuel, 36% UKI, 24% Sportsbet, 27% International and Global, but small groups. Different people and some different questions, so two snapshots, not a trend. |
+| Survey, two waves | 96 people in April 2026 and 50 in November 2026 (closed 1 December). | Strong for April headline scores. April mix, coded from free text: about 54% FanDuel (up to 67%), 17% UKI, 11% International and Global, 5% Sportsbet. November: 16% FanDuel, 32% UKI, 26% Sportsbet, 24% International and Global, but small groups. Different people and some different questions, so two snapshots, not a trend. |
 | Workshops | Three sessions on 24 and 25 November: 13 sheets, 12 sketches, 7 paper cockpits, six desks. | Drawn, not tested. Heavy on FanDuel and tennis. Whether people trust automation was talked through, not tested. |
 | Interviews | 31 sessions with 30 people across five desks. | Summarised, not word for word. |
 | Task walkthroughs | Six with transcripts: risk, operations, tennis, Global Sports, UKI racing and UKI Central risk, 486 minutes. | Strong. One person each, apart from the two UKI desks, groups of three. The Global Sports trader was not on a price management shift that day. |
@@ -262,7 +262,7 @@ Evidence
 * Friction ratings, impact and effort are the researcher's judgement, not measures.
 * Operations calls compliance filtering critical (test events, new tennis tournaments by state, launches), but it was reported in writing and not observed.
 * No usage data yet: time per task and alert volumes come from what people said.
-* Ten people were observed narrating their work, six of them in two group sessions. FanDuel is 2 of the 10, against about 54% to 67% of April survey respondents and 11% of November. Other desks and sports may differ.
+* Ten people were observed narrating their work, six of them in two group sessions. FanDuel is 2 of the 10, against about 54% to 67% of April survey respondents and 16% of November. Other desks and sports may differ.
 * Task counts depend on how finely each session was split, so 'x of y' is a guide.
 * Sessions were narrated at moderate pace, so real shifts may run faster.
 
