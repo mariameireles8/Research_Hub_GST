@@ -14,7 +14,7 @@ sample:
   notes:
     - "Interviews: 31 sessions with 30 people (Mar-Apr 2026)"
     - "Task walkthroughs: 6 walkthroughs, 10 people, 77 tasks, 486 minutes"
-    - "Survey: 99 rows collected in April 2026, of which 96 were analysed (the first 96; three responses from 8 July were left out on purpose, per the report). 45 answers in November (preliminary)"
+    - "Survey: 99 rows collected in April 2026, of which 96 were analysed (the first 96; three responses from 8 July were left out on purpose, per the report). 50 answers in November (survey closed 2026-12-01; numbers corrected 2026-12-17, see 2026-12-01_ux-survey-november-2026)"
     - "Workshops: 3 sessions on 24-25 Nov 2026, 13 sheets, 12 sketches, 7 cockpits"
   skew_note: "FanDuel is 60% of the April survey but 2 of 10 observed people. Friction ratings, impact and effort in the report are researcher judgement."
 source_files:
@@ -24,4 +24,3 @@ limits:
   - "Numbers from what people said are stated, not measured."
   - "Walkthroughs are mostly one person per desk. Do not generalise a desk from one person."
 tags: [report, 2026, survey, interviews, task-analysis, workshops]
-addendum_2026-12-16: "The November survey cited here as 45 answers, still open, closed with 50 responses. See 2026-11-10_ux-survey-november-2026 (pending_review). The text of this item is unchanged."

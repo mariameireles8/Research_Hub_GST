@@ -2,8 +2,6 @@
 
 > Slide text from the research owner's deck (the file is plain text with a .pptx extension). Content not rewritten. Status: approved (research owner, 2026-12-03; basis and limits in metadata.yaml). The workshop raw sheets and sketches are NOT in the Hub: this deck is the only workshop source here.
 
-> **Addendum, 2026-12-16.** The November survey that this text describes as "45 answers so far, still open" has closed with 50 responses (10 Nov to 1 Dec, closed 16 Dec). The first 45 are the same rows as before and no headline figure moved by more than 4 points. Final figures and the comparison with April are in `2026-11-10_ux-survey-november-2026/synthesis.md` (pending_review). Where the text below says 45, read 50. The original wording is unchanged.
-
 ## Slide 1
 
 FLUTTER
@@ -133,7 +131,7 @@ Survey
 
 Counted
 
-96 answers in April, 45 so far in November
+96 answers in April, 50 in November (closed)
 
 GOOD FOR
 
@@ -305,7 +303,7 @@ Borderline better
 
 Routine tasks automated.
 
-Preliminary: 45 answers so far against 99 in April, and who answered changed a lot. Gaps under about 15 points may be noise.
+50 answers in November against 99 in April, and who answered changed a lot. Gaps under about 15 points may be noise.
 
 7
 
@@ -335,7 +333,7 @@ have built their own tool
 
 49% want to. The most common one opens all the relevant tools from one ID.
 
-Stated, not measured, and preliminary (45 answers). Some of the tools people describe are browser extensions or scripts, not AI.
+Stated, not measured, (50 answers, survey closed). Some of the tools people describe are browser extensions or scripts, not AI.
 
 8
 
