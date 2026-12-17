@@ -1,5 +1,5 @@
 ---
-hub_content_as_of: 2026-12-16
+hub_content_as_of: 2026-12-17
 studies_approved: 11
 ---
 
