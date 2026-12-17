@@ -1,0 +1,54 @@
+title: "RT User Experience Survey, November 2026 (closed, 50 responses)"
+date: 2026-12-01
+date_note: "Survey open from 2026-11-10 to 2026-12-01 (last response 2026-12-01). The folder date is the closing date."
+method: "survey"
+evidence_type: survey
+collected_by: "a design colleague, via Microsoft Forms (assumed from the export format; role to confirm with the research owner)"
+recruitment: "Not documented in the files I can read. Anonymous link; the sample is self-selected. To confirm with the research owner: who the link went to and through which channels."
+interview_guide: "Not applicable. Question list is in the header row of responses-pseudonymised.xlsx (58 columns)."
+transcript: "Not applicable (survey)."
+synthesis_method: "Written by an AI assistant from the Excel export: counts and shares computed with a script; open-text themes coded by keyword and then read by the assistant. Not yet checked by a designer. Quotes were checked by script against the pseudonymised data file."
+status: pending_review
+reviewed_by: ""
+review_basis: ""
+reviewed_on: ""
+synthesis: written
+sample:
+  n: 50
+  brands: [FanDuel, UKI, Sportsbet, International and Global]
+  skew_note: "UKI 16, Sportsbet 13, International and Global 12, FanDuel 8, not given 1. Largest single group is UKI (32%). The April survey was about 54% one US brand (FanDuel); the two waves are not comparable by brand mix. Anonymous, so the same person may have answered both waves."
+  waves: "Responses 1 to 45 (10 to 25 Nov) are the 45-answer snapshot quoted in the 2026 report. Responses 46 to 50 (25 Nov to 1 Dec) are new. Rows 1 to 45 reproduce the report's November figures."
+tool_context:
+  tool_name: "Risk and trading tools (survey covers about 30 named tools)"
+  tool_type: "Internal tools, external tools and communication tools"
+  primary_users: "Traders and risk specialists, with some managers and operations staff"
+  user_expertise_level: "Not asked as such. Time in role: under 1 year 12, 1 to under 3 years 18, 3 to under 7 years 14, 7 years or more 6"
+  usage_frequency: "Not applicable"
+  time_pressure: "Not applicable"
+  risk_level: "Not applicable"
+participants: []
+research_questions:
+  - "How do traders and risk specialists rate the speed, ease, data quality, access and automation of the tools they use?"
+  - "How much time do they say they lose to switching tools, re-entering data and searching?"
+  - "What do they want from personalisation, training and documentation?"
+  - "Who has built their own tools, and why?"
+known_tasks: []
+known_pain_points:
+  - "Logins, re-authentication and access (named as the biggest slow-down by about 16 of 50, researcher coding)"
+  - "Same data copied or typed into several tools or brands"
+  - "GAM alerts (mentioned in free text by 11 of 50, not all negative)"
+related_studies:
+  - "2026-11-02_hub-page-ux-survey-april-2026 (April survey, 96 analysed). Different people, a partly different question list. Compare shares with care."
+  - "2026-11-30_research-report-2026 (quotes the 45-answer November snapshot; this file supersedes those numbers)"
+  - "2026-11-24_workshops-cockpit-lab (workshop asks overlap with the survey: one login, one customer view, saved screen set-ups)"
+source_files:
+  - "RT_User_Experience_Survey_NOV_2026 (1-50).xlsx, Excel export with 50 responses. Held by the research owner. Not copied here because it carries the free-text role, team and sport of each respondent."
+  - "approved/2026-12-01_ux-survey-november-2026/responses-pseudonymised.xlsx and .csv (copy in this folder: e-mail, name, timestamps, role, team, brand and sport text removed; brand group, country and role family added)"
+limits:
+  - "Self-selected, anonymous sample of 50. Not weighted. Brand mix differs from April, so April-to-November changes may reflect who answered, not a change in the tools."
+  - "Gaps under about 15 points between waves, or between brand groups of 8 to 16 people, may be noise."
+  - "Time lost, number of tools and number of logins are stated, not measured."
+  - "April asked one combined question about time lost; November asks three separate ones. They are not comparable."
+  - "Brand group, role family and the open-text themes were coded by the assistant. Borderline cases are listed in synthesis.md."
+  - "No second reviewer. Nobody has checked the coding."
+tags: [survey, november, 2026, logins, access, alerts, gam, personalisation, ai, self-built-tools]

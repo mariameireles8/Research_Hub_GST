@@ -1,5 +1,5 @@
 ---
-hub_content_as_of: 2026-12-10
+hub_content_as_of: 2026-12-17
 studies_approved: 11
 ---
 
@@ -9,6 +9,7 @@ Every item the Hub holds, newest first. Status is `pending_review` until a revie
 
 | Date | Item | Folder | Sample | Method | Evidence | Files | Status | Tags |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-01 | [RT User Experience Survey, November 2026 (closed)](./2026-12-01_ux-survey-november-2026/) | 2026-12-01_ux-survey-november-2026 | 50 responses (UKI 16, Sportsbet 13, International and Global 12, FanDuel 8, not given 1) | Survey | survey | synthesis, pseudonymised responses (xlsx and csv), metadata | pending_review | survey, november, 2026, logins, access, alerts, personalisation, self-built-tools |
 | 2026-11-30 | [Research Report 2026 (full report, summary, change log)](./2026-11-30_research-report-2026/) | 2026-11-30_research-report-2026 | All research | Report | synthesis_report | full text, summary, change log, metadata | approved | report, 2026, survey, interviews, task-analysis, workshops |
 | 2026-11-30 | [Task Analysis 2026](./2026-11-30_task-analysis-2026/) | 2026-11-30_task-analysis-2026 | 6 desks, 77 tasks | Task analysis report | synthesis_report | full text, metadata | approved | task-analysis, 2026 |
 | 2026-11-30 | [Service Blueprints 2026](./2026-11-30_service-blueprints-2026/) | 2026-11-30_service-blueprints-2026 | 6 desks | Service blueprints | synthesis_report | full text, metadata | approved | blueprints, 2026 |

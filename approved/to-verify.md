@@ -1,6 +1,6 @@
 ---
 title: "What still needs a person to check"
-as_of: 2026-12-09
+as_of: 2026-12-17
 kind: open_items
 ---
 
@@ -29,6 +29,7 @@ The Hub answers from approved files only. Everything below is unfinished. Until 
 | 7 | Review the two pending Hub pages | Research owner, then a second designer | Tools matrix (check the tool count of 27) and the survey page (99 collected, 96 analysed) | Tools and survey answers |
 | 8 | Find the lost transcripts | Research owner, asking the designer who left or the team that holds the recordings | Look in recordings and the old tool the transcripts came from | 26/05 interview and December task analysis |
 | 9 | Check 5 expected answers in the Hub tests against the sources | Any designer | Pick 5 rows of `tools/hubtest/questions.md` and check the expected answer in the source folder | Whether the tests are right |
+| 10 | Check the November survey (closed, 50 responses): brand and role coding, the 16 login and 18 copy-and-re-key theme codes, and the five answers added after the 45-answer snapshot | A designer who did not write the synthesis | Open `approved/2026-12-01_ux-survey-november-2026/`, re-code 10 free-text answers from `responses-pseudonymised.csv`, spot-check 3 percentages against the CSV, then set `second_reviewer` and the basis | November survey answers; the numbers the 2026 report quotes for the 45-answer snapshot |
 
 ## Detail
 
